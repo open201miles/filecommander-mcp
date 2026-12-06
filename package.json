@@ -68,12 +68,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ellmos-ai/ellmos-filecommander-mcp.git"
+    "url": "git+https://github.com/open201miles/filecommander-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/ellmos-ai/ellmos-filecommander-mcp/issues"
+    "url": "https://github.com/open201miles/filecommander-mcp/issues"
   },
-  "homepage": "https://github.com/ellmos-ai/ellmos-filecommander-mcp#readme",
+  "homepage": "https://github.com/open201miles/filecommander-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "@toon-format/toon": "^2.1.0",

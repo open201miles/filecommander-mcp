@@ -643,7 +643,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     const pkg = JSON.parse(readFileSync(pkgPath, 'utf-8'));
 
     expect(txt).toContain('THIRD-PARTY LICENSES & LEVEL 1 SBOM NOTICE');
-    expect(txt).toContain('Project: ellmos-ai/ellmos-filecommander-mcp (FileCommander)');
+    expect(txt).toContain('Project: open201miles/filecommander-mcp (FileCommander)');
     expect(txt).toContain('Audited: 2026-10-03');
     // Derived from package.json so the SBOM header cannot silently lag behind a release.
     expect(txt).toContain(`Repository Version: ${JSON.parse(readFileSync(pkgPath, 'utf-8')).version}`);
@@ -831,7 +831,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(feature).toContain('title: "[FEATURE] "');
     expect(feature).toContain('needs-triage');
     expect(config).toContain('blank_issues_enabled: true');
-    expect(config).toContain('https://github.com/ellmos-ai/ellmos-filecommander-mcp/security/advisories/new');
+    expect(config).toContain('https://github.com/open201miles/filecommander-mcp/security/advisories/new');
   });
 
   it('verifies multi-agent role lock ignores and absence of relative pytest --basetemp config', () => {

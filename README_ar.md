@@ -12,7 +12,7 @@
 *جزء من عائلة [ellmos-ai](https://github.com/ellmos-ai).*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CI](https://github.com/ellmos-ai/ellmos-filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-filecommander-mcp/actions/workflows/tests.yml)
+[![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
@@ -41,7 +41,7 @@
 
 **كلمات مفتاحية للاكتشاف:** خادم MCP لنظام الملفات المحلي، وMCP للبحث عن المحتوى عبر ملفات متعددة، وMCP للحذف الآمن، وخادم MCP لسلة المحذوفات، وMCP لإدارة العمليات، وصدفة MCP التفاعلية، والبحث غير المتزامن عن الملفات لوكلاء الذكاء الاصطناعي، وعمليات الملفات الآمنة من قفل السحابة، وMCP للتحويل من Markdown إلى PDF، وخادم MCP للتعرف الضوئي على الحروف، وMCP لأرشيفات ZIP.
 
-**حالة السجلات:** منشور على [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp)، ومفهرس في [jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp)، ومرئي على [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp)، ومدرج في [Glama](https://glama.ai/mcp/servers/ellmos-ai/ellmos-filecommander-mcp)، ومُعد للسجل الرسمي لـ MCP عبر [`server.json`](server.json). ما تزال بعض الأدلة التابعة لجهات خارجية تعرض بيانات وصفية قديمة تشير إلى 43 أداة، لذا ينبغي أن تبقى بيانات README وnpm المعتمدة هي المرجع حتى يكتمل إعادة الفهرسة لديها.
+**حالة السجلات:** منشور على [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp)، ومفهرس في [jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp)، ومرئي على [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp)، ومدرج في [Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp)، ومُعد للسجل الرسمي لـ MCP عبر [`server.json`](server.json). ما تزال بعض الأدلة التابعة لجهات خارجية تعرض بيانات وصفية قديمة تشير إلى 43 أداة، لذا ينبغي أن تبقى بيانات README وnpm المعتمدة هي المرجع حتى يكتمل إعادة الفهرسة لديها.
 
 > [!NOTE]
 > **لوكلاء الذكاء الاصطناعي وتكاملات LLM:**
@@ -284,7 +284,7 @@ npm install -g ellmos-filecommander-mcp
 ### الخيار 2: التثبيت من المصدر
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-filecommander-mcp.git
+git clone https://github.com/open201miles/filecommander-mcp.git
 cd ellmos-filecommander-mcp
 npm ci
 npm run build
@@ -610,28 +610,28 @@ npm install -g ellmos-filecommander-mcp
 
 | الخادم | الأدوات | التركيز | npm |
 |--------|---------|---------|-----|
-| **[FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp)** | **50** | **نظام الملفات، ومعاينة مضمّنة محدودة، والبحث في المحتوى، وفتح التطبيقات الافتراضية، وإدارة العمليات، والجلسات التفاعلية، وعمليات آمنة مع أقفال السحابة** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
-| [CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | 22 | تحليل الكود، وإصلاح JSON، والاستيراد، والفروقات، والتعابير النمطية | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | إصلاح الملفات، وتحويل الصيغ، والعمليات الدفعية | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 19 | إدارة سير عمل n8n عبر المساعدين الذكيين | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 31 | اكتشاف مكدس MCP، وإدارة الملفات الشخصية، ومستوى التحكم | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 45 | ذاكرة LLM المحلية أولاً، والمعرفة، والحالة، والتوجيه، وتنسيق السرب | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (ألفا) |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | عمليات الخوادم: فحوصات الصحة، وتحليل السجلات، وتجارب النشر الجافة، وتشخيص البريد | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (ألفا) |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 5 | ضمان جودة أصول Blender بدون واجهة رسومية والتحقق من إعادة استيراد FBX | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (ألفا) |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 16 | استخدام الحاسوب بشكل مستقل عن النموذج: الالتقاط، والإجراءات المحمية بضوابط السلامة، وUIA في Windows | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (ألفا) |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **50** | **نظام الملفات، ومعاينة مضمّنة محدودة، والبحث في المحتوى، وفتح التطبيقات الافتراضية، وإدارة العمليات، والجلسات التفاعلية، وعمليات آمنة مع أقفال السحابة** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | تحليل الكود، وإصلاح JSON، والاستيراد، والفروقات، والتعابير النمطية | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | إصلاح الملفات، وتحويل الصيغ، والعمليات الدفعية | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | إدارة سير عمل n8n عبر المساعدين الذكيين | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 31 | اكتشاف مكدس MCP، وإدارة الملفات الشخصية، ومستوى التحكم | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | ذاكرة LLM المحلية أولاً، والمعرفة، والحالة، والتوجيه، وتنسيق السرب | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (ألفا) |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | عمليات الخوادم: فحوصات الصحة، وتحليل السجلات، وتجارب النشر الجافة، وتشخيص البريد | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (ألفا) |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 5 | ضمان جودة أصول Blender بدون واجهة رسومية والتحقق من إعادة استيراد FBX | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (ألفا) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 16 | استخدام الحاسوب بشكل مستقل عن النموذج: الالتقاط، والإجراءات المحمية بضوابط السلامة، وUIA في Windows | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (ألفا) |
 
 ### البنية التحتية للذكاء الاصطناعي
 
 | المشروع | الوصف |
 |---------|-------|
 | [BACH](https://github.com/ellmos-ai/bach) | نظام تشغيل نصي محلي أولاً لوكلاء LLM — أكثر من 113 معالجاً، وأكثر من 550 أداة، وذاكرة SQLite |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | النواة المستقلة عن النموذج لاستخدام الحاسوب، والمشغّلة لخادم Open Compute MCP |
-| [clutch](https://github.com/ellmos-ai/clutch) | تنسيق LLM محايد تجاه المزوّد مع التوجيه التلقائي وتتبع الميزانية |
+| [open-compute](https://github.com/open201miles/open-compute) | النواة المستقلة عن النموذج لاستخدام الحاسوب، والمشغّلة لخادم Open Compute MCP |
+| [clutch](https://github.com/open201miles/clutch) | تنسيق LLM محايد تجاه المزوّد مع التوجيه التلقائي وتتبع الميزانية |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | ذاكرة وكلاء خفيفة، وموصّلات، وبنية أتمتة تحتية |
-| [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack) | مكدس بحث ذكاء اصطناعي مستضاف ذاتياً (Ollama + n8n + Rinnsal + KnowledgeDigest) |
-| [MarbleRun](https://github.com/ellmos-ai/MarbleRun) | إطار عمل لسلاسل وكلاء ذاتية التشغيل لـ Claude Code |
-| [gardener](https://github.com/ellmos-ai/gardener) | نموذج أولي لنظام تشغيل LLM بسيط قائم على قاعدة بيانات (4 دوال، جدول واحد) |
-| [ellmos-tests](https://github.com/ellmos-ai/ellmos-tests) | إطار اختبار لأنظمة تشغيل LLM (7 أبعاد) |
+| [ellmos-stack](https://github.com/open201miles/201miles-stack) | مكدس بحث ذكاء اصطناعي مستضاف ذاتياً (Ollama + n8n + Rinnsal + KnowledgeDigest) |
+| [MarbleRun](https://github.com/open201miles/marblerun) | إطار عمل لسلاسل وكلاء ذاتية التشغيل لـ Claude Code |
+| [gardener](https://github.com/open201miles/gardener) | نموذج أولي لنظام تشغيل LLM بسيط قائم على قاعدة بيانات (4 دوال، جدول واحد) |
+| [ellmos-tests](https://github.com/open201miles/201miles-tests) | إطار اختبار لأنظمة تشغيل LLM (7 أبعاد) |
 
 ### تطبيقات سطح المكتب والتطبيقات الشقيقة
 

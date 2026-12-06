@@ -12,7 +12,7 @@ README 导航会列出本仓库提供的文档语言。FileCommander 的运行�
 *属于 [ellmos-ai](https://github.com/ellmos-ai) 系列。*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CI](https://github.com/ellmos-ai/ellmos-filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-filecommander-mcp/actions/workflows/tests.yml)
+[![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
@@ -41,7 +41,7 @@ README 导航会列出本仓库提供的文档语言。FileCommander 的运行�
 
 **发现关键词：** 本地文件系统 MCP 服务器、多文件内容搜索 MCP、安全删除 MCP、回收站 MCP 服务器、进程管理 MCP、交互式 Shell MCP、面向 AI 智能体的异步文件搜索、云锁安全文件操作、Markdown 转 PDF MCP、OCR MCP 服务器、ZIP 压缩包 MCP。
 
-**注册状态：** 已发布于 [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp)，已被 [jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp) 索引，可在 [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp) 查看，已在 [Glama](https://glama.ai/mcp/servers/ellmos-ai/ellmos-filecommander-mcp) 上架，并已通过 [`server.json`](server.json) 为官方 MCP 注册表做好准备。部分第三方目录仍显示较早的 43 个工具元数据，因此在其重新索引完成之前，应以规范的 README/npm 元数据为准。
+**注册状态：** 已发布于 [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp)，已被 [jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp) 索引，可在 [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp) 查看，已在 [Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp) 上架，并已通过 [`server.json`](server.json) 为官方 MCP 注册表做好准备。部分第三方目录仍显示较早的 43 个工具元数据，因此在其重新索引完成之前，应以规范的 README/npm 元数据为准。
 
 > [!NOTE]
 > **面向 AI 智能体与 LLM 集成：**
@@ -284,7 +284,7 @@ npm install -g ellmos-filecommander-mcp
 ### 方式 2:从源代码安装
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-filecommander-mcp.git
+git clone https://github.com/open201miles/filecommander-mcp.git
 cd ellmos-filecommander-mcp
 npm ci
 npm run build
@@ -607,28 +607,28 @@ npm install -g ellmos-filecommander-mcp
 
 | 服务器 | 工具数 | 重点 | npm |
 |--------|-------|-------|-----|
-| **[FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp)** | **50** | **文件系统、有界内联预览、内容搜索、默认应用打开、进程管理、交互式会话、云锁安全操作** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
-| [CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | 22 | 代码分析、JSON 修复、导入、差异比较、正则表达式 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | 文件修复、格式转换、批量操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 19 | 通过 AI 助手管理 n8n 工作流 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 31 | MCP 栈发现、配置文件管理、控制平面 | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 45 | 本地优先的 LLM 记忆、知识、状态、路由、群体编排 | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（alpha） |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | 服务器运维：健康检查、日志分析、部署试运行、邮件诊断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（alpha） |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 5 | 无头 Blender 资产质量检查与 FBX 重新导入验证 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（alpha） |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 16 | 模型无关的计算机使用：捕获、安全门控操作、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（alpha） |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **50** | **文件系统、有界内联预览、内容搜索、默认应用打开、进程管理、交互式会话、云锁安全操作** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | 代码分析、JSON 修复、导入、差异比较、正则表达式 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | 文件修复、格式转换、批量操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | 通过 AI 助手管理 n8n 工作流 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 31 | MCP 栈发现、配置文件管理、控制平面 | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | 本地优先的 LLM 记忆、知识、状态、路由、群体编排 | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（alpha） |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | 服务器运维：健康检查、日志分析、部署试运行、邮件诊断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（alpha） |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 5 | 无头 Blender 资产质量检查与 FBX 重新导入验证 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（alpha） |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 16 | 模型无关的计算机使用：捕获、安全门控操作、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（alpha） |
 
 ### AI 基础设施
 
 | 项目 | 描述 |
 |---------|-------------|
 | [BACH](https://github.com/ellmos-ai/bach) | 面向 LLM 智能体的本地优先文本操作系统 — 113+ 处理器、550+ 工具、SQLite 记忆 |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | 为 Open Compute MCP 提供支持的模型无关计算机使用核心 |
-| [clutch](https://github.com/ellmos-ai/clutch) | 提供商中立的 LLM 编排，支持自动路由和预算跟踪 |
+| [open-compute](https://github.com/open201miles/open-compute) | 为 Open Compute MCP 提供支持的模型无关计算机使用核心 |
+| [clutch](https://github.com/open201miles/clutch) | 提供商中立的 LLM 编排，支持自动路由和预算跟踪 |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | 轻量级智能体记忆、连接器和自动化基础设施 |
-| [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack) | 自托管 AI 研究栈（Ollama + n8n + Rinnsal + KnowledgeDigest） |
-| [MarbleRun](https://github.com/ellmos-ai/MarbleRun) | 适用于 Claude Code 的自主智能体链框架 |
-| [gardener](https://github.com/ellmos-ai/gardener) | 极简数据库驱动的 LLM OS 原型（4 个函数，1 张表） |
-| [ellmos-tests](https://github.com/ellmos-ai/ellmos-tests) | 面向 LLM 操作系统的测试框架（7 个维度） |
+| [ellmos-stack](https://github.com/open201miles/201miles-stack) | 自托管 AI 研究栈（Ollama + n8n + Rinnsal + KnowledgeDigest） |
+| [MarbleRun](https://github.com/open201miles/marblerun) | 适用于 Claude Code 的自主智能体链框架 |
+| [gardener](https://github.com/open201miles/gardener) | 极简数据库驱动的 LLM OS 原型（4 个函数，1 张表） |
+| [ellmos-tests](https://github.com/open201miles/201miles-tests) | 面向 LLM 操作系统的测试框架（7 个维度） |
 
 ### 桌面软件与同级应用
 
