@@ -7,7 +7,7 @@
 <a id="english"></a>
 ## English
 
-Thank you for your interest in contributing to **ellmos-filecommander-mcp** (`ellmos-ai/ellmos-filecommander-mcp`), a production-grade 50-tool Model Context Protocol (MCP) server providing filesystem management, bounded multi-file content search, default-app path opening, process control, interactive REPL sessions, and format conversion over local stdio transport.
+Thank you for your interest in contributing to **ellmos-filecommander-mcp** (`open201miles/filecommander-mcp`), a production-grade 50-tool Model Context Protocol (MCP) server providing filesystem management, bounded multi-file content search, default-app path opening, process control, interactive REPL sessions, and format conversion over local stdio transport.
 
 ### 1. Architectural Principles & 10 Governance Invariants
 
@@ -30,7 +30,7 @@ In accordance with our cross-system architecture (Plan D), the local git reposit
 
 ```bash
 # Clone the canonical repository
-git clone https://github.com/ellmos-ai/ellmos-filecommander-mcp.git C:\_Local_DEV\repos\ellmos-filecommander-mcp
+git clone https://github.com/open201miles/filecommander-mcp.git C:\_Local_DEV\repos\ellmos-filecommander-mcp
 cd C:\_Local_DEV\repos\ellmos-filecommander-mcp
 
 # Install pinned dependencies
@@ -65,7 +65,7 @@ This software is provided free of charge as open-source software under the MIT L
 <a id="deutsch"></a>
 ## Deutsch
 
-Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-filecommander-mcp** (`ellmos-ai/ellmos-filecommander-mcp`), einem praxiserprobten 50-Tool Model Context Protocol (MCP) Server für Dateisystemverwaltung, begrenzte Mehrdatei-Inhaltssuche, Standard-App-Pfadöffnung, Prozesssteuerung, interaktive REPL-Sitzungen und Formatkonvertierung über lokalen stdio-Transport.
+Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-filecommander-mcp** (`open201miles/filecommander-mcp`), einem praxiserprobten 50-Tool Model Context Protocol (MCP) Server für Dateisystemverwaltung, begrenzte Mehrdatei-Inhaltssuche, Standard-App-Pfadöffnung, Prozesssteuerung, interaktive REPL-Sitzungen und Formatkonvertierung über lokalen stdio-Transport.
 
 ### 1. Architektur-Prinzipien & 10 Governance-Invarianten
 
@@ -88,7 +88,7 @@ Gemäß unserer systemweiten Architektur (Plan D) bildet das lokale Repository u
 
 ```bash
 # Kanonischen Klon verwenden
-git clone https://github.com/ellmos-ai/ellmos-filecommander-mcp.git C:\_Local_DEV\repos\ellmos-filecommander-mcp
+git clone https://github.com/open201miles/filecommander-mcp.git C:\_Local_DEV\repos\ellmos-filecommander-mcp
 cd C:\_Local_DEV\repos\ellmos-filecommander-mcp
 
 # Abhängigkeiten installieren

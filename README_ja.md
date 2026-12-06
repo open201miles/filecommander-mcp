@@ -12,7 +12,7 @@ README のナビゲーションには、このリポジトリで利用できる�
 *[ellmos-ai](https://github.com/ellmos-ai) ファミリーの一員です。*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CI](https://github.com/ellmos-ai/ellmos-filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-filecommander-mcp/actions/workflows/tests.yml)
+[![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
@@ -41,7 +41,7 @@ AI アシスタントに完全なファイルシステムアクセスを提供�
 
 **検索キーワード:** local filesystem MCP server, multi-file content search MCP, safe delete MCP, Recycle Bin MCP server, process management MCP, interactive shell MCP, async file search for AI agents, cloud-lock-safe file operations, Markdown to PDF MCP, OCR MCP server, ZIP archive MCP.
 
-**レジストリの状況:** [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp) に公開され、[jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp) にインデックスされ、[LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp) に掲載され、[Glama](https://glama.ai/mcp/servers/ellmos-ai/ellmos-filecommander-mcp) にリストされており、[`server.json`](server.json) を通じて公式 MCP Registry への登録が準備されています。一部のサードパーティディレクトリにはなお旧バージョンの 43 ツールのメタデータが表示されるため、再インデックスが完了するまでは、正規の README と npm のメタデータを正とみなしてください。
+**レジストリの状況:** [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp) に公開され、[jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp) にインデックスされ、[LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp) に掲載され、[Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp) にリストされており、[`server.json`](server.json) を通じて公式 MCP Registry への登録が準備されています。一部のサードパーティディレクトリにはなお旧バージョンの 43 ツールのメタデータが表示されるため、再インデックスが完了するまでは、正規の README と npm のメタデータを正とみなしてください。
 
 > [!NOTE]
 > **AI エージェントおよび LLM 統合向け:**
@@ -284,7 +284,7 @@ npm install -g ellmos-filecommander-mcp
 ### オプション2: ソースからインストール
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-filecommander-mcp.git
+git clone https://github.com/open201miles/filecommander-mcp.git
 cd ellmos-filecommander-mcp
 npm ci
 npm run build
@@ -607,28 +607,28 @@ npm install -g ellmos-filecommander-mcp
 
 | サーバー | ツール数 | 対象領域 | npm |
 |--------|-------|-------|-----|
-| **[FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp)** | **50** | **ファイルシステム、範囲制限付きインラインプレビュー、コンテンツ検索、既定アプリでの起動、プロセス管理、対話型セッション、クラウドロック対応の操作** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
-| [CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | 22 | コード解析、JSON 修復、インポート、差分、正規表現 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | ファイル修復、フォーマット変換、バッチ操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 19 | AI アシスタント経由の n8n ワークフロー管理 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 31 | MCP スタックの検出、プロファイル管理、コントロールプレーン | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 45 | ローカルファーストの LLM メモリ、ナレッジ、状態、ルーティング、スウォーム オーケストレーション | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（alpha） |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | サーバー運用：ヘルスチェック、ログ解析、デプロイのドライラン、メール診断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（alpha） |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 5 | ヘッドレス Blender によるアセット QA と FBX 再インポート検証 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（alpha） |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 16 | モデル非依存のコンピューター利用：キャプチャ、安全ゲート付きアクション、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（alpha） |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **50** | **ファイルシステム、範囲制限付きインラインプレビュー、コンテンツ検索、既定アプリでの起動、プロセス管理、対話型セッション、クラウドロック対応の操作** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | コード解析、JSON 修復、インポート、差分、正規表現 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | ファイル修復、フォーマット変換、バッチ操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | AI アシスタント経由の n8n ワークフロー管理 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 31 | MCP スタックの検出、プロファイル管理、コントロールプレーン | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | ローカルファーストの LLM メモリ、ナレッジ、状態、ルーティング、スウォーム オーケストレーション | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp)（alpha） |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | サーバー運用：ヘルスチェック、ログ解析、デプロイのドライラン、メール診断 | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp)（alpha） |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 5 | ヘッドレス Blender によるアセット QA と FBX 再インポート検証 | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp)（alpha） |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 16 | モデル非依存のコンピューター利用：キャプチャ、安全ゲート付きアクション、Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp)（alpha） |
 
 ### AI インフラ
 
 | プロジェクト | 説明 |
 |---------|-------------|
 | [BACH](https://github.com/ellmos-ai/bach) | LLM エージェント向けのローカルファーストなテキストベース OS — 113 以上のハンドラー、550 以上のツール、SQLite メモリ |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | Open Compute MCP を支える、モデル非依存のコンピューター利用コア |
-| [clutch](https://github.com/ellmos-ai/clutch) | 自動ルーティングと予算追跡を備えた、プロバイダー中立の LLM オーケストレーション |
+| [open-compute](https://github.com/open201miles/open-compute) | Open Compute MCP を支える、モデル非依存のコンピューター利用コア |
+| [clutch](https://github.com/open201miles/clutch) | 自動ルーティングと予算追跡を備えた、プロバイダー中立の LLM オーケストレーション |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | 軽量なエージェントメモリ、コネクター、自動化インフラ |
-| [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack) | セルフホスト型 AI 研究スタック（Ollama + n8n + Rinnsal + KnowledgeDigest） |
-| [MarbleRun](https://github.com/ellmos-ai/MarbleRun) | Claude Code 向けの自律エージェントチェーンフレームワーク |
-| [gardener](https://github.com/ellmos-ai/gardener) | 最小構成のデータベース駆動型 LLM OS プロトタイプ（関数 4 つ、テーブル 1 つ） |
-| [ellmos-tests](https://github.com/ellmos-ai/ellmos-tests) | LLM オペレーティングシステム向けのテストフレームワーク（7 次元） |
+| [ellmos-stack](https://github.com/open201miles/201miles-stack) | セルフホスト型 AI 研究スタック（Ollama + n8n + Rinnsal + KnowledgeDigest） |
+| [MarbleRun](https://github.com/open201miles/marblerun) | Claude Code 向けの自律エージェントチェーンフレームワーク |
+| [gardener](https://github.com/open201miles/gardener) | 最小構成のデータベース駆動型 LLM OS プロトタイプ（関数 4 つ、テーブル 1 つ） |
+| [ellmos-tests](https://github.com/open201miles/201miles-tests) | LLM オペレーティングシステム向けのテストフレームワーク（7 次元） |
 
 ### デスクトップソフトウェアおよび姉妹アプリケーション
 

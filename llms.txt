@@ -6,7 +6,7 @@
 
 Why it exists: most filesystem MCP servers only cover basic read/write. FileCommander goes further with Safe Delete (Recycle Bin on Windows, Trash on macOS/Linux instead of permanent deletion), a metadata-first 1 MiB-bounded remote preview using standard MCP content blocks (`fc_preview_file`), read-only literal or regex search across an explicit ordered list of files, validated local file/directory opening through the operating system default application (`fc_open_path`), interactive REPL sessions (Python, Node.js, shells) accessible through the MCP protocol, async search of large directory trees running in the background while the AI continues other work, process management (list, start, terminate), string-replace editing with context validation, format conversion across JSON / CSV / INI / YAML / TOML / XML / TOON, ZIP archive create/extract/list, SHA-256 / MD5 / SHA-1 / SHA-512 checksums with compare, optional tesseract.js OCR for image text extraction, runtime language selection and introspection (i18n de/en/es/zh/ja/ru), global safety mode to route all deletes through Recycle Bin / Trash, and Markdown-to-HTML/PDF export. Cross-platform with platform-specific optimizations.
 
-Node.js >= 20, MIT. Published as `ellmos-filecommander-mcp` on npm and indexed by jsDelivr; registries may briefly lag behind the current release. Visible on LobeHub as an MCP server. Listed on Glama at https://glama.ai/mcp/servers/ellmos-ai/ellmos-filecommander-mcp. README/package metadata are the canonical current 50-tool source for the repository. Official MCP Registry name: `io.github.ellmos-ai/ellmos-filecommander-mcp`. Discovery files: `server.json` for the MCP Registry, `glama.json` for Glama-compatible MCP directories, and this `llms.txt` for LLM/documentation crawlers.
+Node.js >= 20, MIT. Published as `ellmos-filecommander-mcp` on npm and indexed by jsDelivr; registries may briefly lag behind the current release. Visible on LobeHub as an MCP server. Listed on Glama at https://glama.ai/mcp/servers/open201miles/filecommander-mcp. README/package metadata are the canonical current 50-tool source for the repository. Official MCP Registry name: `io.github.ellmos-ai/ellmos-filecommander-mcp`. Discovery files: `server.json` for the MCP Registry, `glama.json` for Glama-compatible MCP directories, and this `llms.txt` for LLM/documentation crawlers.
 
 `fc_open_path` returns structured `launcher_accepted`, the invariant `user_visible: "unknown"`, and a machine-readable fallback. Files point to metadata-only `fc_preview_file`; directories point to `fc_list_directory`. `fc_preview_file` reads no file content by default and exposes an explicit `include_content=true` follow-up only for supported files at or below 1 MiB. Larger and unsupported files never enter the inline Base64 path.
 
@@ -14,19 +14,19 @@ Node.js >= 20, MIT. Published as `ellmos-filecommander-mcp` on npm and indexed b
 
 ## Docs
 
-- [README (English)](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/README.md): Tools, installation, configuration for Claude Desktop / Claude Code
-- [README (Deutsch)](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/README_de.md): German version
-- [SECURITY.md](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/SECURITY.md): Bilingual security policy for local stdio, explicit `fc_web_fetch` egress, process risks, and safe-mode boundaries
-- [CHANGELOG.md](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/CHANGELOG.md): Release history and audit log
-- [CONTRIBUTING.md](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/CONTRIBUTING.md): Bilingual development guide, quality gates, and Plan D workflow
-- [CODE_OF_CONDUCT.md](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/CODE_OF_CONDUCT.md): Bilingual community Code of Conduct (Contributor Covenant v2.1)
-- [THIRD_PARTY_LICENSES.md](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/THIRD_PARTY_LICENSES.md): Third-party dependencies and licensing review
-- [THIRD_PARTY_LICENSES.txt](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/THIRD_PARTY_LICENSES.txt): Plain-text Level 1 SBOM companion and invariant matrix
-- [NOTICE](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/NOTICE): Open-source legal attribution and open-bricks umbrella notice
-- [LICENSE](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/LICENSE): MIT license text
+- [README (English)](https://github.com/open201miles/filecommander-mcp/blob/master/README.md): Tools, installation, configuration for Claude Desktop / Claude Code
+- [README (Deutsch)](https://github.com/open201miles/filecommander-mcp/blob/master/README_de.md): German version
+- [SECURITY.md](https://github.com/open201miles/filecommander-mcp/blob/master/SECURITY.md): Bilingual security policy for local stdio, explicit `fc_web_fetch` egress, process risks, and safe-mode boundaries
+- [CHANGELOG.md](https://github.com/open201miles/filecommander-mcp/blob/master/CHANGELOG.md): Release history and audit log
+- [CONTRIBUTING.md](https://github.com/open201miles/filecommander-mcp/blob/master/CONTRIBUTING.md): Bilingual development guide, quality gates, and Plan D workflow
+- [CODE_OF_CONDUCT.md](https://github.com/open201miles/filecommander-mcp/blob/master/CODE_OF_CONDUCT.md): Bilingual community Code of Conduct (Contributor Covenant v2.1)
+- [THIRD_PARTY_LICENSES.md](https://github.com/open201miles/filecommander-mcp/blob/master/THIRD_PARTY_LICENSES.md): Third-party dependencies and licensing review
+- [THIRD_PARTY_LICENSES.txt](https://github.com/open201miles/filecommander-mcp/blob/master/THIRD_PARTY_LICENSES.txt): Plain-text Level 1 SBOM companion and invariant matrix
+- [NOTICE](https://github.com/open201miles/filecommander-mcp/blob/master/NOTICE): Open-source legal attribution and open-bricks umbrella notice
+- [LICENSE](https://github.com/open201miles/filecommander-mcp/blob/master/LICENSE): MIT license text
 - [npm package](https://www.npmjs.com/package/ellmos-filecommander-mcp): Published artifact
-- [server.json](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/server.json): Official MCP Registry metadata
-- [glama.json](https://github.com/ellmos-ai/ellmos-filecommander-mcp/blob/master/glama.json): Glama-compatible MCP directory metadata
+- [server.json](https://github.com/open201miles/filecommander-mcp/blob/master/server.json): Official MCP Registry metadata
+- [glama.json](https://github.com/open201miles/filecommander-mcp/blob/master/glama.json): Glama-compatible MCP directory metadata
 
 ## Governance & Runtime Invariants
 
@@ -77,21 +77,21 @@ FileCommander MCP
 
 ## ellmos MCP family (sibling servers)
 
-- [ellmos-codecommander-mcp](https://github.com/ellmos-ai/ellmos-codecommander-mcp): Code analysis, AST parsing, import management (22 tools)
-- [ellmos-clatcher-mcp](https://github.com/ellmos-ai/ellmos-clatcher-mcp): Utility tools -- repair, convert, detect, batch ops (12 tools)
-- [n8n-manager-mcp](https://github.com/ellmos-ai/n8n-manager-mcp): n8n workflow management via MCP (19 tools)
-- [ellmos-controlcenter-mcp](https://github.com/ellmos-ai/ellmos-controlcenter-mcp): MCP stack discovery, profile management, and control plane (31 tools)
-- [ellmos-homebase-mcp](https://github.com/ellmos-ai/ellmos-homebase-mcp): LLM memory, knowledge, state, routing, and orchestration (45 tools)
-- [ellmos-servercommander-mcp](https://github.com/ellmos-ai/ellmos-servercommander-mcp): Server deployment, health checks, and mail access tools (8 tools)
-- [ellmos-blender-use-mcp](https://github.com/ellmos-ai/ellmos-blender-use-mcp): Headless Blender asset QA and FBX reimport verification (5 tools)
-- [open-compute-mcp](https://github.com/ellmos-ai/open-compute-mcp): Model-agnostic computer use and OS interaction (16 tools)
+- [ellmos-codecommander-mcp](https://github.com/open201miles/codecommander-mcp): Code analysis, AST parsing, import management (22 tools)
+- [ellmos-clatcher-mcp](https://github.com/open201miles/clatcher-mcp): Utility tools -- repair, convert, detect, batch ops (12 tools)
+- [n8n-manager-mcp](https://github.com/open201miles/n8n-manager-mcp): n8n workflow management via MCP (19 tools)
+- [ellmos-controlcenter-mcp](https://github.com/open201miles/controlcenter-mcp): MCP stack discovery, profile management, and control plane (31 tools)
+- [ellmos-homebase-mcp](https://github.com/open201miles/homebase-mcp): LLM memory, knowledge, state, routing, and orchestration (45 tools)
+- [ellmos-servercommander-mcp](https://github.com/open201miles/servercommander-mcp): Server deployment, health checks, and mail access tools (8 tools)
+- [ellmos-blender-use-mcp](https://github.com/open201miles/blender-use-mcp): Headless Blender asset QA and FBX reimport verification (5 tools)
+- [open-compute-mcp](https://github.com/open201miles/open-compute-mcp): Model-agnostic computer use and OS interaction (16 tools)
 
 ## Broader ellmos ecosystem
 
 - [BACH](https://github.com/ellmos-ai/bach): Full text-based OS for LLMs -- primary consumer of the MCP servers
 - [Rinnsal](https://github.com/ellmos-ai/rinnsal): Lightweight LLM agent infrastructure
-- [clutch](https://github.com/ellmos-ai/clutch): Multi-provider AI routing and failover
-- [USMC](https://github.com/ellmos-ai/usmc): Shared memory primitive
+- [clutch](https://github.com/open201miles/clutch): Multi-provider AI routing and failover
+- [USMC](https://github.com/open201miles/usmc): Shared memory primitive
 
 ## open-bricks sibling applications
 
@@ -108,5 +108,5 @@ FileCommander MCP
 
 ## Optional
 
-- [GitHub Issues](https://github.com/ellmos-ai/ellmos-filecommander-mcp/issues): Bug reports and feature requests
+- [GitHub Issues](https://github.com/open201miles/filecommander-mcp/issues): Bug reports and feature requests
 - [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray): Optional Windows tool for checking orphaned MCP processes. FileCommander is a configured candidate when launched through the supported `node_modules/ellmos-filecommander-mcp/dist/index.js` entrypoint; eligibility and apply checks still apply.

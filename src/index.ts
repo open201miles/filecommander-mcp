@@ -4552,7 +4552,7 @@ server.registerTool(
 // Leichtgewichtig (Node fetch), ohne Screenshot. Mit SSRF-Schutz.
 // ============================================================================
 
-const FC_WEB_USER_AGENT = "Mozilla/5.0 (compatible; ellmos-filecommander/1.9; +https://github.com/ellmos-ai/ellmos-filecommander-mcp)";
+const FC_WEB_USER_AGENT = "Mozilla/5.0 (compatible; ellmos-filecommander/1.9; +https://github.com/open201miles/filecommander-mcp)";
 const FC_WEB_MAX_BYTES = 5_000_000;
 const FC_WEB_BODY_PREVIEW = 10_000;
 const FC_WEB_EXTRACT_PREVIEW = 20_000;

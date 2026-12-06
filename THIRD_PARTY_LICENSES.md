@@ -4,7 +4,7 @@ Dependency ranges refreshed 2026-11-04: SDK ^1.32.2, Zod ^4.6.7, Vitest ^4.1.12.
 
 Stand: 2026-10-03.
 
-> **Project:** `ellmos-ai/ellmos-filecommander-mcp` (FileCommander)<br>
+> **Project:** `open201miles/filecommander-mcp` (FileCommander)<br>
 > **Audited:** 2026-10-03 (Plain text companion: [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt))<br>
 > **Repository License:** [MIT License](LICENSE)<br>
 > **Architecture & Privacy:** 100% Local-First, Zero-Egress by default (explicit `fc_web_fetch` only), Unprivileged User-Mode (`RunAsInvoker`), Level 1 SBOM Transparency

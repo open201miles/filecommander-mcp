@@ -12,7 +12,7 @@ La navigation du README répertorie les langues de documentation disponibles dan
 *Fait partie de la famille [ellmos-ai](https://github.com/ellmos-ai).*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CI](https://github.com/ellmos-ai/ellmos-filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/ellmos-ai/ellmos-filecommander-mcp/actions/workflows/tests.yml)
+[![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
@@ -41,7 +41,7 @@ Un **serveur Model Context Protocol (MCP)** complet qui donne aux assistants IA 
 
 **Mots-clés de découvrabilité :** serveur MCP de système de fichiers local, MCP de recherche de contenu multi-fichiers, MCP de suppression sécurisée, serveur MCP de la Corbeille, MCP de gestion de processus, MCP de shell interactif, recherche de fichiers asynchrone pour agents IA, opérations sur fichiers sûres face aux verrous cloud, MCP de conversion Markdown vers PDF, serveur MCP OCR, MCP d'archives ZIP.
 
-**État des registres :** publié sur [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp), indexé par [jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp), visible sur [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp), référencé sur [Glama](https://glama.ai/mcp/servers/ellmos-ai/ellmos-filecommander-mcp) et préparé pour le registre officiel MCP via [`server.json`](server.json). Certains répertoires tiers affichent encore les anciennes métadonnées à 43 outils ; le README canonique et les métadonnées npm doivent donc rester la référence jusqu'à leur prochaine réindexation.
+**État des registres :** publié sur [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp), indexé par [jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp), visible sur [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp), référencé sur [Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp) et préparé pour le registre officiel MCP via [`server.json`](server.json). Certains répertoires tiers affichent encore les anciennes métadonnées à 43 outils ; le README canonique et les métadonnées npm doivent donc rester la référence jusqu'à leur prochaine réindexation.
 
 > [!NOTE]
 > **Pour les agents IA et les intégrations LLM :**
@@ -284,7 +284,7 @@ npm install -g ellmos-filecommander-mcp
 ### Option 2 : Installation depuis les sources
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-filecommander-mcp.git
+git clone https://github.com/open201miles/filecommander-mcp.git
 cd ellmos-filecommander-mcp
 npm ci
 npm run build
@@ -607,28 +607,28 @@ Ce serveur MCP fait partie de l'écosystème **[ellmos-ai](https://github.com/el
 
 | Serveur | Outils | Domaine | npm |
 |--------|-------|-----|-----|
-| **[FileCommander](https://github.com/ellmos-ai/ellmos-filecommander-mcp)** | **50** | **Système de fichiers, aperçu intégré borné, recherche de contenu, ouverture avec l'application par défaut, gestion des processus, sessions interactives, opérations sûres vis-à-vis des verrouillages cloud** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
-| [CodeCommander](https://github.com/ellmos-ai/ellmos-codecommander-mcp) | 22 | Analyse de code, réparation JSON, imports, diffs, regex | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
-| [Clatcher](https://github.com/ellmos-ai/ellmos-clatcher-mcp) | 12 | Réparation de fichiers, conversion de formats, opérations par lots | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
-| [n8n Manager](https://github.com/ellmos-ai/n8n-manager-mcp) | 19 | Gestion de workflows n8n via des assistants IA | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
-| [ControlCenter](https://github.com/ellmos-ai/ellmos-controlcenter-mcp) | 31 | Découverte de la pile MCP, gestion de profils, plan de contrôle | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
-| [Homebase](https://github.com/ellmos-ai/ellmos-homebase-mcp) | 45 | Mémoire, connaissances, état, routage et orchestration de swarm LLM en local d'abord | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
-| [ServerCommander](https://github.com/ellmos-ai/ellmos-servercommander-mcp) | 8 | Opérations serveur : contrôles de santé, analyse de journaux, simulations de déploiement, diagnostics de messagerie | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
-| [Blender Use](https://github.com/ellmos-ai/ellmos-blender-use-mcp) | 5 | Contrôle qualité d'assets Blender en mode headless et vérification de réimportation FBX | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
-| [Open Compute](https://github.com/ellmos-ai/open-compute-mcp) | 16 | Utilisation d'ordinateur indépendante du modèle : capture, actions soumises à des contrôles de sécurité, Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **50** | **Système de fichiers, aperçu intégré borné, recherche de contenu, ouverture avec l'application par défaut, gestion des processus, sessions interactives, opérations sûres vis-à-vis des verrouillages cloud** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | Analyse de code, réparation JSON, imports, diffs, regex | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
+| [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | Réparation de fichiers, conversion de formats, opérations par lots | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
+| [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | Gestion de workflows n8n via des assistants IA | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
+| [ControlCenter](https://github.com/open201miles/controlcenter-mcp) | 31 | Découverte de la pile MCP, gestion de profils, plan de contrôle | [`ellmos-controlcenter-mcp`](https://www.npmjs.com/package/ellmos-controlcenter-mcp) |
+| [Homebase](https://github.com/open201miles/homebase-mcp) | 45 | Mémoire, connaissances, état, routage et orchestration de swarm LLM en local d'abord | [`ellmos-homebase-mcp`](https://www.npmjs.com/package/ellmos-homebase-mcp) (alpha) |
+| [ServerCommander](https://github.com/open201miles/servercommander-mcp) | 8 | Opérations serveur : contrôles de santé, analyse de journaux, simulations de déploiement, diagnostics de messagerie | [`ellmos-servercommander-mcp`](https://www.npmjs.com/package/ellmos-servercommander-mcp) (alpha) |
+| [Blender Use](https://github.com/open201miles/blender-use-mcp) | 5 | Contrôle qualité d'assets Blender en mode headless et vérification de réimportation FBX | [`ellmos-blender-use-mcp`](https://www.npmjs.com/package/ellmos-blender-use-mcp) (alpha) |
+| [Open Compute](https://github.com/open201miles/open-compute-mcp) | 16 | Utilisation d'ordinateur indépendante du modèle : capture, actions soumises à des contrôles de sécurité, Windows UIA | [`open-compute-mcp`](https://www.npmjs.com/package/open-compute-mcp) (alpha) |
 
 ### Infrastructure d'IA
 
 | Projet | Description |
 |---------|-------------|
 | [BACH](https://github.com/ellmos-ai/bach) | OS textuel local d'abord pour agents LLM — plus de 113 gestionnaires, plus de 550 outils, mémoire SQLite |
-| [open-compute](https://github.com/ellmos-ai/open-compute) | Cœur d'utilisation d'ordinateur indépendant du modèle alimentant Open Compute MCP |
-| [clutch](https://github.com/ellmos-ai/clutch) | Orchestration LLM neutre vis-à-vis des fournisseurs, avec routage automatique et suivi du budget |
+| [open-compute](https://github.com/open201miles/open-compute) | Cœur d'utilisation d'ordinateur indépendant du modèle alimentant Open Compute MCP |
+| [clutch](https://github.com/open201miles/clutch) | Orchestration LLM neutre vis-à-vis des fournisseurs, avec routage automatique et suivi du budget |
 | [rinnsal](https://github.com/ellmos-ai/rinnsal) | Mémoire d'agent légère, connecteurs et infrastructure d'automatisation |
-| [ellmos-stack](https://github.com/ellmos-ai/ellmos-stack) | Pile de recherche en IA auto-hébergée (Ollama + n8n + Rinnsal + KnowledgeDigest) |
-| [MarbleRun](https://github.com/ellmos-ai/MarbleRun) | Framework de chaînes d'agents autonomes pour Claude Code |
-| [gardener](https://github.com/ellmos-ai/gardener) | Prototype d'OS LLM minimaliste piloté par base de données (4 fonctions, 1 table) |
-| [ellmos-tests](https://github.com/ellmos-ai/ellmos-tests) | Framework de tests pour systèmes d'exploitation LLM (7 dimensions) |
+| [ellmos-stack](https://github.com/open201miles/201miles-stack) | Pile de recherche en IA auto-hébergée (Ollama + n8n + Rinnsal + KnowledgeDigest) |
+| [MarbleRun](https://github.com/open201miles/marblerun) | Framework de chaînes d'agents autonomes pour Claude Code |
+| [gardener](https://github.com/open201miles/gardener) | Prototype d'OS LLM minimaliste piloté par base de données (4 fonctions, 1 table) |
+| [ellmos-tests](https://github.com/open201miles/201miles-tests) | Framework de tests pour systèmes d'exploitation LLM (7 dimensions) |
 
 ### Applications de bureau et applications sœurs
 
