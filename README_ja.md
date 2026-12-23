@@ -248,7 +248,7 @@ FileCommander は、4 つの中核的な開発者、エージェント、運用�
   - テレメトリがまったくなく、ネットワーク待ち受けポートを一切開かない、ローカルのstdioトランスポート。
   - 呼び出し元が明示的に起動した`fc_web_fetch`に厳密に限定された、明示的な外向きネットワーク通信(内部/プライベートIPはデフォルトでブロック)。
   - 検索の抜粋における自動的なシークレットおよびベアラートークンのマスキング(`INV-MASK-06`)。
-  - 厳格な非特権ユーザーでの実行(`INV-PROC-09`)と、拘束力のある48時間の脆弱性対応SLA(`security@open-bricks.org`、`security@ellmos.ai`)。
+  - 厳格な非特権ユーザーでの実行(`INV-PROC-09`)と、目標とする48時間の脆弱性対応SLA(`kontakt@lukas-geiger-ai.de`)。
 
 ### [PERSONA-04] エンタープライズ・プラットフォーム・アーキテクトおよびデータパイプライン開発者
 - **プロファイル:** ローカルファイルを統合し、異種の設定形式を正規化し、暗号学的ハッシュを検証し、レポートを生成するソリューションアーキテクトおよびデータエンジニア。
@@ -474,7 +474,7 @@ FileCommanderは、ファイルシステム操作、範囲を限定した検索�
 | **自己修復とデータ修復** `[INV-DIAG-04]` | **組み込み**の文字化け修正（27 以上のパターン）および JSON 修復 | 非対応 | 非対応 | 手動の `iconv` / `sed` パイプライン | カスタムのエラー回復コード |
 | **多形式変換** `[INV-PREV-07]` | **宣言的変換**（JSON、YAML、TOML、XML、CSV、INI、TOON） | 非対応 | 非対応 | 外部の `jq` / `yq` / `xmlstarlet` が必要 | サードパーティの Python ライブラリ |
 | **ドキュメントおよびアーカイブユーティリティ** `[INV-PREV-07]` | **組み込み**の ZIP ライフサイクル、OCR（Tesseract）、Markdown から HTML/PDF への変換 | 非対応 | Excel/PDF はデスクトップアプリ経由 | `pandoc`、`zip`、`tesseract` が必要 | 断片化されたユーティリティへの依存 |
-| **ガバナンスとセキュリティの SLA** `[INV-LOCAL-01 / INV-SLA-10]` | **ローカル stdio**、テレメトリなし、明示的な外部送信、拘束力のある 48 時間 SLA | 標準 stdio、コミュニティ SLA | Stdio、検証されていないテレメトリ/ログ | 制限のない権限昇格とスクリプト注入のリスク | アドホックな SaaS によるクラウドへの露出 |
+| **ガバナンスとセキュリティの SLA** `[INV-LOCAL-01 / INV-SLA-10]` | **ローカル stdio**、テレメトリなし、明示的な外部送信、目標とする 48 時間 SLA | 標準 stdio、コミュニティ SLA | Stdio、検証されていないテレメトリ/ログ | 制限のない権限昇格とスクリプト注入のリスク | アドホックな SaaS によるクラウドへの露出 |
 
 **主な差別化要素:**
 - **復元可能な削除**（ごみ箱）とグローバルな **セーフティモード**を備えた唯一の MCP サーバー
@@ -509,7 +509,7 @@ FileCommanderは、ファイルシステム操作、範囲を限定した検索�
 | **INV-PREV-07** | **境界付きインラインプレビューと安全な開く操作** | `fc_preview_file` はメタデータ優先で、厳格な 1 MiB のインラインコンテンツ上限を持つ。`fc_open_path` はシェル安全な OS ランチャー経由で既定のアプリケーションを呼び出す。 | UI のフリーズやペイロードの肥大化なしに、リモートおよびローカルのファイルを安全に確認できる。 |
 | **INV-REPL-08** | **対話型 REPL とセッション隔離** | ステートフルな対話セッション（`fc_start_session`、`fc_send_input`、`fc_read_output`）は、境界付きの循環リングバッファを採用する。 | ゾンビプロセスの蓄積を防ぎつつ、複数ターンの REPL デバッグを可能にする。 |
 | **INV-PROC-09** | **非特権・非昇格の実行** | 標準の非特権ユーザーモードで完全に実行され、管理者権限やルート権限を要求または必要としない。 | 攻撃対象領域を最小化し、最小権限の原則を厳格に遵守する。 |
-| **INV-SLA-10** | **48 時間のセキュリティ対応および 5 日間のトリアージ SLA** | 複数チャネルの連絡先（`security@open-bricks.org`、`security@ellmos.ai`）を備えた正式な脆弱性対応の約束。 | 予測可能で企業向けのインシデント対応およびトリアージのライフサイクル。 |
+| **INV-SLA-10** | **48 時間のセキュリティ対応および 5 日間のトリアージ SLA** | 複数チャネルの連絡先（`kontakt@lukas-geiger-ai.de`）を備えた正式な脆弱性対応の約束。 | 予測可能で企業向けのインシデント対応およびトリアージのライフサイクル。 |
 
 ---
 
@@ -659,8 +659,8 @@ npm install -g ellmos-filecommander-mcp
 
 利用は自己の責任において行ってください。保守の約束、可用性の保証、欠陥がないことや特定目的への適合性に関する保証は一切ありません。
 
-セキュリティに関連するインシデントおよび脆弱性は、拘束力のある**48時間のSLA**に基づき、`security@open-bricks.org`および`security@ellmos.ai`を通じて受け付け、5営業日以内に正式にトリアージされます。
+セキュリティに関連するインシデントおよび脆弱性は、目標とする**48時間のSLA**に基づき、`kontakt@lukas-geiger-ai.de`を通じて受け付け、5営業日以内に正式にトリアージされます。
 
 This project is an unpaid open-source donation under German law (§§ 516 et seq. BGB). Liability is strictly limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer applies complementarily. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed.
 
-Security incidents and vulnerabilities are handled under a binding **48-hour response SLA** via `security@open-bricks.org` and `security@ellmos.ai` with formal triage within 5 business days.
+Security incidents and vulnerabilities are handled under a targeted **48-hour response SLA** via `kontakt@lukas-geiger-ai.de` with formal triage within 5 business days.

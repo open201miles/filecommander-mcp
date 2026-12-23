@@ -248,7 +248,7 @@ FileCommander 专为四类核心用户画像而构建并经过验证:开发者�
   - 本地 stdio 传输,严格零遥测且零开放网络监听端口。
   - 显式出站网络出口,严格限制为调用方主动调用的 `fc_web_fetch`(默认阻止内部/私有 IP)。
   - 在搜索摘录中自动屏蔽机密信息与 Bearer 令牌(`INV-MASK-06`)。
-  - 严格的非特权用户执行(`INV-PROC-09`),以及具有约束力的 48 小时漏洞响应 SLA(`security@open-bricks.org`、`security@ellmos.ai`)。
+  - 严格的非特权用户执行(`INV-PROC-09`),以及目标 48 小时漏洞响应 SLA(`kontakt@lukas-geiger-ai.de`)。
 
 ### [PERSONA-04] 企业平台架构师与数据管道开发人员
 - **概述:** 解决方案架构师与数据工程师,负责集成本地文件、规范化异构配置格式、校验加密哈希并生成报告。
@@ -474,7 +474,7 @@ FileCommander 将文件系统操作、有界搜索、进程控制、数据修复
 | **自愈与数据修复** `[INV-DIAG-04]` | **内置** 乱码修复（27+ 种模式）与 JSON 修复 | 不支持 | 不支持 | 手动 `iconv` / `sed` 流水线 | 自定义错误恢复代码 |
 | **多格式转换** `[INV-PREV-07]` | **声明式转换**（JSON、YAML、TOML、XML、CSV、INI、TOON） | 不支持 | 不支持 | 需要外部 `jq` / `yq` / `xmlstarlet` | 第三方 Python 库 |
 | **文档与归档工具** `[INV-PREV-07]` | **内置** ZIP 生命周期、OCR（Tesseract）、Markdown 转 HTML/PDF | 不支持 | 通过桌面应用处理 Excel/PDF | 需要 `pandoc`、`zip`、`tesseract` | 零散的工具依赖 |
-| **治理与安全 SLA** `[INV-LOCAL-01 / INV-SLA-10]` | **本地 stdio**、零遥测、显式出站、具有约束力的 48 小时 SLA | 标准 stdio、社区 SLA | Stdio，遥测/日志未经审核 | 不受限制的提权与脚本注入风险 | 临时 SaaS 云暴露 |
+| **治理与安全 SLA** `[INV-LOCAL-01 / INV-SLA-10]` | **本地 stdio**、零遥测、显式出站、目标 48 小时 SLA | 标准 stdio、社区 SLA | Stdio，遥测/日志未经审核 | 不受限制的提权与脚本注入风险 | 临时 SaaS 云暴露 |
 
 **主要差异点：**
 - 唯一具备**可恢复删除**（回收站 / 废纸篓）和全局**安全模式**的 MCP 服务器
@@ -509,7 +509,7 @@ FileCommander 将文件系统操作、有界搜索、进程控制、数据修复
 | **INV-PREV-07** | **有界内联预览与安全打开** | `fc_preview_file` 以元数据优先,并设有严格的 1 MiB 内联内容上限;`fc_open_path` 通过shell 安全的操作系统启动器调用默认应用程序。 | 安全检查远程与本地文件,避免界面冻结与负载膨胀。 |
 | **INV-REPL-08** | **交互式 REPL 与会话隔离** | 有状态交互会话(`fc_start_session`、`fc_send_input`、`fc_read_output`)采用有界循环环形缓冲区。 | 支持多轮 REPL 调试,同时防止僵尸进程堆积。 |
 | **INV-PROC-09** | **非特权、非提权执行** | 完全以标准非特权用户模式执行;从不请求或要求管理员提权或 root 权限。 | 攻击面最小;严格遵循最小权限原则。 |
-| **INV-SLA-10** | **48 小时安全响应与 5 日分诊 SLA** | 正式的漏洞承诺,提供多渠道联系方式(`security@open-bricks.org`、`security@ellmos.ai`)。 | 可预测的、适用于企业的事件响应与分诊生命周期。 |
+| **INV-SLA-10** | **48 小时安全响应与 5 日分诊 SLA** | 正式的漏洞承诺,提供多渠道联系方式(`kontakt@lukas-geiger-ai.de`)。 | 可预测的、适用于企业的事件响应与分诊生命周期。 |
 
 ---
 
@@ -659,8 +659,8 @@ npm install -g ellmos-filecommander-mcp
 
 使用风险自负。不提供维护承诺、可用性保证，也不保证无缺陷或适用于特定用途。
 
-安全相关事件与漏洞将根据具有约束力的 **48 小时响应 SLA**，通过 `security@open-bricks.org` 和 `security@ellmos.ai` 接收，并在 5 个工作日内完成正式分级处理。
+安全相关事件与漏洞将根据目标 **48 小时响应 SLA**，通过 `kontakt@lukas-geiger-ai.de` 接收，并在 5 个工作日内完成正式分级处理。
 
 This project is an unpaid open-source donation under German law (§§ 516 et seq. BGB). Liability is strictly limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer applies complementarily. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed.
 
-Security incidents and vulnerabilities are handled under a binding **48-hour response SLA** via `security@open-bricks.org` and `security@ellmos.ai` with formal triage within 5 business days.
+Security incidents and vulnerabilities are handled under a targeted **48-hour response SLA** via `kontakt@lukas-geiger-ai.de` with formal triage within 5 business days.

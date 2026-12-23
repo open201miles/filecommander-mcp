@@ -39,7 +39,7 @@ Node.js >= 20, MIT. Published as `ellmos-filecommander-mcp` on npm and indexed b
 - **INV-PREV-07: Bounded Inline Preview & Safe Open** — `fc_preview_file` is metadata-first with an explicit 1 MiB inline content boundary; `fc_open_path` invokes default application via shell-safe OS launchers.
 - **INV-REPL-08: Interactive REPL & Session Isolation** — Stateful interactive sessions (`fc_start_session`, `fc_send_input`, `fc_read_output`) employ bounded circular ring buffers to prevent memory exhaustion.
 - **INV-PROC-09: Unprivileged RunAsInvoker Non-Elevation** — Executes entirely in standard unprivileged user-mode; zero administrative elevation or root rights required.
-- **INV-SLA-10: 48h Security Response, 5-Day Triage & 30-Day Remediation SLA** — Enforces formal security response, triage, and 30-day remediation commitments with multi-channel contacts (`security@open-bricks.org`, `security@ellmos.ai`).
+- **INV-SLA-10: 48h Security Response, 5-Day Triage & 30-Day Remediation SLA** — Enforces formal security response, triage, and 30-day remediation commitments with multi-channel contacts (`kontakt@lukas-geiger-ai.de`).
 
 ## Audience
 

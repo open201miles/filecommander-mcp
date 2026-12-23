@@ -248,7 +248,7 @@ O FileCommander foi desenvolvido e validado especificamente para quatro personas
   - Transporte stdio local com telemetria estritamente zero e zero portas de escuta de rede abertas.
   - Saída de rede explícita estritamente restrita à `fc_web_fetch` invocada pelo chamador (IPs internos/privados bloqueados por padrão).
   - Mascaramento automatizado de segredos e tokens bearer em trechos de busca (`INV-MASK-06`).
-  - Execução estrita por usuário sem privilégios (`INV-PROC-09`) e SLA vinculante de 48 horas para resposta a vulnerabilidades (`security@open-bricks.org`, `security@ellmos.ai`).
+  - Execução estrita por usuário sem privilégios (`INV-PROC-09`) e SLA orientativo de 48 horas para resposta a vulnerabilidades (`kontakt@lukas-geiger-ai.de`).
 
 ### [PERSONA-04] Arquitetos de Plataforma Corporativa e Desenvolvedores de Pipelines de Dados
 - **Perfil:** Arquitetos de soluções e engenheiros de dados que integram arquivos locais, normalizam formatos de configuração heterogêneos, validam hashes criptográficos e geram relatórios.
@@ -474,7 +474,7 @@ O FileCommander combina manipulação do sistema de ficheiros, pesquisa limitada
 | **Autorreparação e Reparo de Dados** `[INV-DIAG-04]` | **Nativo**: correção de Mojibake (27+ padrões) e reparo de JSON | Não suportado | Não suportado | Pipeline manual `iconv` / `sed` | Código personalizado de recuperação de erros |
 | **Transformação Multiformato** `[INV-PREV-07]` | **Conversão declarativa** (JSON, YAML, TOML, XML, CSV, INI, TOON) | Não suportado | Não suportado | Requer `jq` / `yq` / `xmlstarlet` externos | Bibliotecas Python de terceiros |
 | **Utilitários de Documentos e Arquivos** `[INV-PREV-07]` | **Nativo**: ciclo de vida de ZIP, OCR (Tesseract), Markdown para HTML/PDF | Não suportado | Excel/PDF via aplicativo de desktop | Requer `pandoc`, `zip`, `tesseract` | Dependências de utilitários fragmentadas |
-| **Governança e SLAs de Segurança** `[INV-LOCAL-01 / INV-SLA-10]` | **stdio local**, zero telemetria, saída explícita de dados, SLA vinculante de 48h | stdio padrão, SLA comunitário | stdio, telemetria/logs não verificados | Elevação irrestrita e risco de injeção de scripts | Exposição ad-hoc a SaaS na nuvem |
+| **Governança e SLAs de Segurança** `[INV-LOCAL-01 / INV-SLA-10]` | **stdio local**, zero telemetria, saída explícita de dados, SLA orientativo de 48h | stdio padrão, SLA comunitário | stdio, telemetria/logs não verificados | Elevação irrestrita e risco de injeção de scripts | Exposição ad-hoc a SaaS na nuvem |
 
 **Diferenciais principais:**
 - Único servidor MCP com **exclusão recuperável** (Lixeira / Lixo) e **Modo de Segurança** global
@@ -509,7 +509,7 @@ O servidor aplica 10 invariantes rigorosas de execução que garantem segurança
 | **INV-PREV-07** | **Pré-visualização inline limitada e abertura segura** | `fc_preview_file` é orientada a metadados, com um limite estrito de 1 MiB para conteúdo inline; `fc_open_path` invoca o aplicativo padrão por meio de lançadores seguros do SO. | Inspeção segura de arquivos remotos e locais sem travamento da interface ou inchaço de carga útil. |
 | **INV-REPL-08** | **REPL interativo e isolamento de sessão** | Sessões interativas com estado (`fc_start_session`, `fc_send_input`, `fc_read_output`) empregam buffers circulares limitados. | Permite depuração REPL em múltiplas etapas, evitando o acúmulo de processos zumbis. |
 | **INV-PROC-09** | **Execução sem privilégios e sem elevação** | Executa inteiramente em modo de usuário padrão, sem privilégios; nunca solicita nem exige elevação administrativa ou direitos de root. | Superfície de ataque mínima; adere estritamente ao princípio do menor privilégio. |
-| **INV-SLA-10** | **SLA de resposta de segurança em 48h e triagem em 5 dias** | Compromisso formal de tratamento de vulnerabilidades com contatos multicanal (`security@open-bricks.org`, `security@ellmos.ai`). | Ciclo previsível e pronto para empresas de resposta a incidentes e triagem. |
+| **INV-SLA-10** | **SLA de resposta de segurança em 48h e triagem em 5 dias** | Compromisso formal de tratamento de vulnerabilidades com contatos multicanal (`kontakt@lukas-geiger-ai.de`). | Ciclo previsível e pronto para empresas de resposta a incidentes e triagem. |
 
 ---
 
@@ -659,8 +659,8 @@ Este projeto é uma **doação de código aberto não remunerada** nos termos do
 
 Uso por conta e risco. Sem compromisso de manutenção, sem garantia de disponibilidade e sem garantia de ausência de erros ou de adequação a uma finalidade específica.
 
-Incidentes de segurança e vulnerabilidades são recebidos através do **SLA vinculante de 48 horas** em `security@open-bricks.org` e `security@ellmos.ai`, e triados formalmente no prazo de 5 dias úteis.
+Incidentes de segurança e vulnerabilidades são recebidos através do **SLA orientativo de 48 horas** em `kontakt@lukas-geiger-ai.de`, e triados formalmente no prazo de 5 dias úteis.
 
 This project is an unpaid open-source donation under German law (§§ 516 et seq. BGB). Liability is strictly limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer applies complementarily. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed.
 
-Security incidents and vulnerabilities are handled under a binding **48-hour response SLA** via `security@open-bricks.org` and `security@ellmos.ai` with formal triage within 5 business days.
+Security incidents and vulnerabilities are handled under a targeted **48-hour response SLA** via `kontakt@lukas-geiger-ai.de` with formal triage within 5 business days.

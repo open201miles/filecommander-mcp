@@ -125,10 +125,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(sec).toContain('fc_start_session');
     expect(sec).toContain('fc_set_safe_mode');
     expect(sec).toContain('fc_check_cloud_lock');
-    expect(sec).toContain('security@open-bricks.org');
-    expect(sec).toContain('security@ellmos.ai');
-    expect(sec).toContain('support@lukasgeiger.com');
-    expect(sec).toContain('lukas@open-bricks.org');
+    expect(sec).toContain('kontakt@lukas-geiger-ai.de');
     expect(sec).toContain('48 hours');
     expect(sec).toContain('48 Stunden');
     expect(sec).toContain('5 business days');
@@ -632,9 +629,9 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
 
     // § 521 BGB statutory notice and 48h SLA in both languages
     expect(en).toContain('§ 521 German Civil Code');
-    expect(en).toContain('security@open-bricks.org');
+    expect(en).toContain('kontakt@lukas-geiger-ai.de');
     expect(de).toContain('§ 521 BGB');
-    expect(de).toContain('security@open-bricks.org');
+    expect(de).toContain('kontakt@lukas-geiger-ai.de');
   });
 
   it('verifies plain-text Level 1 SBOM companion (THIRD_PARTY_LICENSES.txt) completeness, invariant matrix, and permissive licensing', () => {
@@ -760,8 +757,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(contributing).toContain('npm run build');
     expect(contributing).toContain('§ 521 BGB');
     expect(contributing).toContain('Gefälligkeitsrecht');
-    expect(contributing).toContain('security@open-bricks.org');
-    expect(contributing).toContain('security@ellmos.ai');
+    expect(contributing).toContain('kontakt@lukas-geiger-ai.de');
   });
 
   it('verifies repository hygiene: zero hardcoded secrets, private keys and personal developer paths', () => {
@@ -806,9 +802,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(coc).toContain('## Deutsch');
     expect(coc).toContain('## English');
     expect(coc).toContain('Contributor Covenant v2.1');
-    expect(coc).toContain('security@open-bricks.org');
-    expect(coc).toContain('security@ellmos.ai');
-    expect(coc).toContain('support@lukasgeiger.com');
+    expect(coc).toContain('kontakt@lukas-geiger-ai.de');
   });
 
   it('verifies GitHub issue templates and private security advisory routing config', () => {

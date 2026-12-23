@@ -256,7 +256,7 @@ FileCommander ist für vier zentrale Entwickler-, Agenten- und Betriebs-Zielgrup
   - Lokaler stdio-Transport mit null Telemetrie und null offenen Netzwerk-Ports.
   - Expliziter Egress ausschließlich bei Client-Aufruf von `fc_web_fetch` (private/interne IP-Adressen standardmäßig blockiert).
   - Automatische Geheimnis- und Bearer-Token-Schwärzung in Suchergebnissen (`INV-MASK-06`).
-  - Strikte unprivilegierte Benutzer-Ausführung (`INV-PROC-09`) und verbindliche 48h-Sicherheits-SLA (`security@open-bricks.org`, `security@ellmos.ai`).
+  - Strikte unprivilegierte Benutzer-Ausführung (`INV-PROC-09`) und angestrebte 48h-Sicherheits-SLA (`kontakt@lukas-geiger-ai.de`).
 
 ### [PERSONA-04] Enterprise-Plattform-Architekten & Daten-Pipeline-Entwickler
 - **Profil:** Software-Architekten und Dateningenieure, die heterogene Datenformate vereinheitlichen, Archivintegrität sichern und automatisierte Berichte erzeugen.
@@ -569,7 +569,7 @@ Der Server erzwingt 10 strikte Laufzeit-Invarianten, die Sicherheit, Vorhersehba
 | **INV-PREV-07** | **Begrenzte Inline-Vorschau & Sicheres Öffnen** | `fc_preview_file` arbeitet metadatenbasiert mit striktem 1-MiB-Limit; `fc_open_path` nutzt sichere native Betriebssystem-Handler. | Sichere Dateivorschau ohne UI-Blockaden oder unkontrollierte Payloads. |
 | **INV-REPL-08** | **Interaktive REPL- & Sitzungsisolation** | Zustandsbehaftete Sitzungen (`fc_start_session`, `fc_send_input`, `fc_read_output`) nutzen begrenzte Ringpuffer. | Multiturn-Debugging ohne Gefahr akkumulierter Zombie-Prozesse. |
 | **INV-PROC-09** | **Unprivilegierter Non-Elevation-Betrieb** | Läuft vollständig im Standard-Benutzerkontext; benötigt niemals Administrator- oder Root-Rechte. | Minimale Angriffsfläche nach dem Prinzip der geringsten Rechte. |
-| **INV-SLA-10** | **48h Sicherheitsreaktion & 5-Tage-Triage-SLA** | Verbindliche Reaktions- und Triage-Zusage mit Multi-Channel-Sicherheitskontakten (`security@open-bricks.org`, `security@ellmos.ai`). | Zuverlässige Sicherheitsgovernance nach Open-Bricks-Standards. |
+| **INV-SLA-10** | **48h Sicherheitsreaktion & 5-Tage-Triage-SLA** | Verbindliche Reaktions- und Triage-Zusage mit Multi-Channel-Sicherheitskontakten (`kontakt@lukas-geiger-ai.de`). | Zuverlässige Sicherheitsgovernance nach Open-Bricks-Standards. |
 
 ---
 
@@ -716,6 +716,6 @@ Unsere Partnerorganisation **[open-bricks](https://github.com/open-bricks)** und
 
 Dieses Projekt ist eine **unentgeltliche Open-Source-Schenkung** im Sinne der §§ 516 ff. BGB. Die Haftung des Urhebers ist gemäß **§ 521 BGB** auf **Vorsatz und grobe Fahrlässigkeit** beschränkt. Ergänzend gilt der Haftungsausschluss der MIT-Lizenz.
 
-Nutzung auf eigenes Risiko. Keine Wartungszusage, keine Verfügbarkeitsgarantie, keine Gewähr für Fehlerfreiheit oder Eignung für einen bestimmten Zweck. Sicherheitsvorfälle werden verbindlich innerhalb von **48 Stunden** über `security@open-bricks.org` und `security@ellmos.ai` gemäß unserer Sicherheitsrichtlinie bearbeitet.
+Nutzung auf eigenes Risiko. Keine Wartungszusage, keine Verfügbarkeitsgarantie, keine Gewähr für Fehlerfreiheit oder Eignung für einen bestimmten Zweck. Sicherheitsvorfälle werden möglichst innerhalb von **48 Stunden** über `kontakt@lukas-geiger-ai.de` gemäß unserer Sicherheitsrichtlinie bearbeitet.
 
-This project is an unpaid open-source donation. Liability is limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer also applies. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed. Security reports receive a binding 48-hour SLA response via `security@open-bricks.org` and `security@ellmos.ai`.
+This project is an unpaid open-source donation. Liability is limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer also applies. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed. Security reports receive a targeted 48-hour SLA response via `kontakt@lukas-geiger-ai.de`.

@@ -248,7 +248,7 @@ FileCommander est spécialement conçu et validé pour quatre personas principau
   - Transport stdio local avec une télémétrie strictement nulle et aucun port d'écoute réseau ouvert.
   - Sortie réseau sortante explicite strictement limitée à `fc_web_fetch` invoqué par l'appelant (adresses IP internes/privées bloquées par défaut).
   - Masquage automatique des secrets et des jetons porteurs dans les extraits de recherche (`INV-MASK-06`).
-  - Exécution stricte par un utilisateur non privilégié (`INV-PROC-09`) et engagement contraignant de réponse aux vulnérabilités sous 48 heures (`security@open-bricks.org`, `security@ellmos.ai`).
+  - Exécution stricte par un utilisateur non privilégié (`INV-PROC-09`) et objectif de réponse aux vulnérabilités sous 48 heures (`kontakt@lukas-geiger-ai.de`).
 
 ### [PERSONA-04] Architectes de plateformes d'entreprise et développeurs de pipelines de données
 - **Profil :** Architectes de solutions et ingénieurs de données qui intègrent des fichiers locaux, normalisent des formats de configuration hétérogènes, valident des empreintes cryptographiques et génèrent des rapports.
@@ -474,7 +474,7 @@ FileCommander combine la manipulation du système de fichiers, la recherche born
 | **Auto-réparation et réparation des données** `[INV-DIAG-04]` | **Intégrée** : correction du mojibake (plus de 27 motifs) et réparation JSON | Non pris en charge | Non pris en charge | Pipeline manuel `iconv` / `sed` | Code de récupération d'erreurs personnalisé |
 | **Transformation multi-format** `[INV-PREV-07]` | **Conversion déclarative** (JSON, YAML, TOML, XML, CSV, INI, TOON) | Non pris en charge | Non pris en charge | Nécessite `jq` / `yq` / `xmlstarlet` externes | Bibliothèques Python tierces |
 | **Utilitaires de documents et d'archives** `[INV-PREV-07]` | **Intégrés** : cycle de vie ZIP, OCR (Tesseract), Markdown vers HTML/PDF | Non pris en charge | Excel/PDF via l'application de bureau | Nécessite `pandoc`, `zip`, `tesseract` | Dépendances utilitaires fragmentées |
-| **Gouvernance et SLA de sécurité** `[INV-LOCAL-01 / INV-SLA-10]` | **stdio local**, zéro télémétrie, sortie réseau explicite, SLA contraignant de 48 h | stdio standard, SLA communautaire | stdio, télémétrie et journaux non vérifiés | Élévation sans restriction et risque d'injection de scripts | Exposition à un cloud SaaS ad hoc |
+| **Gouvernance et SLA de sécurité** `[INV-LOCAL-01 / INV-SLA-10]` | **stdio local**, zéro télémétrie, sortie réseau explicite, SLA indicatif de 48 h | stdio standard, SLA communautaire | stdio, télémétrie et journaux non vérifiés | Élévation sans restriction et risque d'injection de scripts | Exposition à un cloud SaaS ad hoc |
 
 **Principaux différenciateurs :**
 - Seul serveur MCP avec **suppression récupérable** (Corbeille) et **mode sécurisé** global
@@ -509,7 +509,7 @@ Le serveur applique 10 invariants stricts d'exécution garantissant la sécurit�
 | **INV-PREV-07** | **Aperçu intégré borné et ouverture sécurisée** | `fc_preview_file` privilégie les métadonnées avec un plafond strict de contenu intégré de 1 MiB ; `fc_open_path` invoque l'application par défaut via des lanceurs du système d'exploitation sûrs vis-à-vis du shell. | Inspection sûre des fichiers distants et locaux sans blocage de l'interface ni gonflement de la charge utile. |
 | **INV-REPL-08** | **REPL interactif et isolation de session** | Les sessions interactives avec état (`fc_start_session`, `fc_send_input`, `fc_read_output`) utilisent des tampons circulaires bornés. | Permet le débogage REPL multi-tours tout en empêchant l'accumulation de processus zombies. |
 | **INV-PROC-09** | **Exécution non privilégiée sans élévation** | S'exécute entièrement en mode utilisateur standard non privilégié ; ne demande ni ne requiert jamais de droits d'administrateur ou de root. | Surface d'attaque minimale ; respecte strictement le principe du moindre privilège. |
-| **INV-SLA-10** | **Réponse de sécurité sous 48 h et SLA de tri sous 5 jours** | Engagement formel de traitement des vulnérabilités avec des contacts multicanaux (`security@open-bricks.org`, `security@ellmos.ai`). | Cycle de réponse aux incidents et de tri prévisible et adapté aux entreprises. |
+| **INV-SLA-10** | **Réponse de sécurité sous 48 h et SLA de tri sous 5 jours** | Engagement formel de traitement des vulnérabilités avec des contacts multicanaux (`kontakt@lukas-geiger-ai.de`). | Cycle de réponse aux incidents et de tri prévisible et adapté aux entreprises. |
 
 ---
 
@@ -659,8 +659,8 @@ Ce projet est une **donation open source non rémunérée** au sens des §§ 516
 
 Utilisation à vos propres risques. Aucun engagement de maintenance, aucune garantie de disponibilité, aucune garantie d'absence d'erreurs ni d'aptitude à un usage particulier.
 
-Les incidents et vulnérabilités liés à la sécurité sont pris en charge dans le cadre d'un **SLA contraignant de 48 heures** via `security@open-bricks.org` et `security@ellmos.ai`, avec un tri formel dans un délai de 5 jours ouvrés.
+Les incidents et vulnérabilités liés à la sécurité sont pris en charge dans le cadre d'un **SLA indicatif de 48 heures** via `kontakt@lukas-geiger-ai.de`, avec un tri formel dans un délai de 5 jours ouvrés.
 
 This project is an unpaid open-source donation under German law (§§ 516 et seq. BGB). Liability is strictly limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer applies complementarily. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed.
 
-Security incidents and vulnerabilities are handled under a binding **48-hour response SLA** via `security@open-bricks.org` and `security@ellmos.ai` with formal triage within 5 business days.
+Security incidents and vulnerabilities are handled under a targeted **48-hour response SLA** via `kontakt@lukas-geiger-ai.de` with formal triage within 5 business days.

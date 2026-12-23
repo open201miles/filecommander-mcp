@@ -109,7 +109,7 @@ standalone i18n checks, 323 in total.
 - [x] Resolve `vitest` / `@vitest/mocker` (GHSA-82fw-gwwq-j7x9) by upgrading to `^4.1.11`.
 - [x] Un-ignore `TODO.md` in `.gitignore` and restore git tracking.
 - [x] Harden `.gitignore` against SSL certificates (`*.crt`, `*.cert`, `*.csr`), packaging credentials (`.pypirc`), tokens/secrets (`*.token`, `*.secret`, `credentials.json`), wildcard SSH keys (`id_rsa*`, `id_ed25519*`, `id_ecdsa*`, `id_dsa*`), and patch artifacts (`*.orig`, `*.rej`).
-- [x] Codify binding 30-day remediation SLA in `SECURITY.md` (EN & DE).
+- [x] Codify targeted 30-day remediation SLA in `SECURITY.md` (EN & DE).
 - [x] Synchronize `THIRD_PARTY_LICENSES.md` inventory date (`2026-09-19`) and version ranges.
 - [x] Add automated Vitest contract tests for 0 vulnerabilities, version 1.11.3 parity, and hardened gitignore patterns.
 

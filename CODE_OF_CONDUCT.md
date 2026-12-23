@@ -35,8 +35,7 @@ Inakzeptables Verhalten umfasst:
 ### Meldung und Durchsetzung
 
 Wenn Sie problematisches Verhalten beobachten, melden Sie es bitte über die im
-Repository vorgesehenen Kontaktkanäle (`security@open-bricks.org`,
-`security@ellmos.ai` oder `support@lukasgeiger.com`) oder nehmen Sie direkt mit
+Repository vorgesehenen Kontaktkanäle (`kontakt@lukas-geiger-ai.de`) oder nehmen Sie direkt mit
 den Projektverantwortlichen Kontakt auf. Sensible Meldungen sollen nicht in
 öffentlichen Issues gepostet werden.
 
@@ -74,8 +73,7 @@ Unacceptable behavior includes:
 ### Reporting and Enforcement
 
 If you observe abusive behavior, please report it via the project's
-maintainer contact channels (`security@open-bricks.org`, `security@ellmos.ai`,
-or `support@lukasgeiger.com`) or contact the maintainers directly. Sensitive
+maintainer contact channels (`kontakt@lukas-geiger-ai.de`) or contact the maintainers directly. Sensitive
 reports should not be posted in public issues.
 
 All complaints will be reviewed and handled appropriately.
