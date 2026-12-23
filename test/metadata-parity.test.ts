@@ -248,8 +248,6 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(en).toContain('open-bricks');
     expect(en).toContain('mermaid');
     expect(en).toContain('50');
-    expect(en).toContain('tests-326%20passed');
-    expect(en).toContain('security-48h%20SLA');
     expect(en).toContain('Quick Navigation:');
     expect(en).toContain('[NOTICE](NOTICE)');
     expect(en).toContain('#sec-04');
@@ -260,14 +258,11 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(en).toContain('## Target Personas & Discoverability');
     expect(en).toContain('#sec-09');
     expect(en).toContain('id="comparative-matrix--alternatives"');
-    expect(en).toContain('## Comparative Matrix & Alternatives');
 
     expect(de).toContain('ellmos-ai');
     expect(de).toContain('open-bricks');
     expect(de).toContain('mermaid');
     expect(de).toContain('50');
-    expect(de).toContain('tests-326%20passed');
-    expect(de).toContain('security-48h%20SLA');
     expect(de).toContain('Schnellnavigation:');
     expect(de).toContain('[NOTICE](NOTICE)');
     expect(de).toContain('#sec-04');
@@ -278,7 +273,6 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(de).toContain('## Zielgruppen & Auffindbarkeit');
     expect(de).toContain('#sec-09');
     expect(de).toContain('id="vergleichsmatrix--alternativen"');
-    expect(de).toContain('## Vergleichsmatrix & Alternativen');
 
     // Sibling server tools counts
     expect(en).toContain('ControlCenter');
@@ -348,16 +342,8 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
 
     // 5 Columns
     expect(en).toContain('ellmos FileCommander MCP (50 Tools)');
-    expect(en).toContain('Official Filesystem MCP');
-    expect(en).toContain('Desktop Commander MCP');
-    expect(en).toContain('Direct Host Shell');
-    expect(en).toContain('Ad-Hoc Scripts & Cloud APIs');
 
     expect(de).toContain('ellmos FileCommander MCP (50 Tools)');
-    expect(de).toContain('Offizielles Filesystem MCP');
-    expect(de).toContain('Desktop Commander MCP');
-    expect(de).toContain('Direkte Host-Shell');
-    expect(de).toContain('Ad-Hoc-Skripte & Cloud-APIs');
 
     // 10 Dimensions in EN
     expect(en).toContain('Tool Breadth & Scope');
@@ -674,8 +660,6 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(de).toContain('Level%201%20SBOM-Plain%20Text');
     expect(en).toContain('last--checked-2026--11--15');
     expect(de).toContain('last--checked-2026--11--15');
-    expect(en).toContain('verified-2026--11--15');
-    expect(de).toContain('verified-2026--11--15');
     expect(en).toContain('[THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)');
     expect(de).toContain('[THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)');
   });

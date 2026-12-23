@@ -16,22 +16,19 @@ La navigation du README répertorie les langues de documentation disponibles dan
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
-[![Tests](https://img.shields.io/badge/tests-326%20passed%20(255%20vitest%20%2B%2071%20i18n)-brightgreen.svg)](#testing)
+[-brightgreen.svg)](#testing)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
-[![Security: 48h SLA](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Unprivileged RunAsInvoker](https://img.shields.io/badge/security-unprivileged%20%7C%20RunAsInvoker-blue.svg)](SECURITY.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited%20%7C%20100%25%20permissive-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM: Plain Text](https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![ellmos-ai](https://img.shields.io/badge/organization-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![open-bricks](https://img.shields.io/badge/ecosystem-open--bricks-blue.svg)](https://github.com/open-bricks)
 [![Discovery: llms.txt](https://img.shields.io/badge/discovery-llms.txt-blue.svg)](llms.txt)
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--10--03-blue.svg)](llms.txt)
-[![Verified](https://img.shields.io/badge/verified-2026--10--03-blue.svg)](llms.txt)
 
 > **Navigation rapide :**
-> 1. [Vue d'ensemble](#sec-01) | 2. [Architecture du système](#sec-02) | 3. [Cycle de vie d'exécution de bout en bout](#sec-03) | 4. [Capacités principales et invariants de sécurité](#sec-04) | 5. [Profils cibles et découvrabilité](#sec-05) | 6. [Installation et prérequis](#sec-06) | 7. [Configuration et intégration client](#sec-07) | 8. [Aperçu des outils (50 outils)](#sec-08) | 9. [Matrice comparative et alternatives](#sec-09) | 10. [Préfixe des outils et convention de nommage](#sec-10) | 11. [Gouvernance et invariants d'exécution](#sec-11) | 12. [Architecture de sécurité et risques des outils](#sec-12) | 13. [Tests, portes de qualité et vérification](#sec-13) | 14. [Journal des modifications et versionnage](#sec-14) | 15. [SBOM de niveau 1 et licences tierces](#sec-15) | 16. [Historique et évolution](#sec-16) | 17. [Écosystème ellmos-ai et matrice des partenaires](#sec-17) | 18. [Mention légale (§ 521 BGB) et clause de non-responsabilité](#sec-18)
+> 1. [Vue d'ensemble](#sec-01) | 2. [Architecture du système](#sec-02) | 3. [Cycle de vie d'exécution de bout en bout](#sec-03) | 4. [Capacités principales et invariants de sécurité](#sec-04) | 5. [Profils cibles et découvrabilité](#sec-05) | 6. [Installation et prérequis](#sec-06) | 7. [Configuration et intégration client](#sec-07) | 8. [Aperçu des outils (50 outils)](#sec-08) | 9. [Caractéristiques en bref](#sec-09) | 10. [Préfixe des outils et convention de nommage](#sec-10) | 11. [Gouvernance et invariants d'exécution](#sec-11) | 12. [Architecture de sécurité et risques des outils](#sec-12) | 13. [Tests, portes de qualité et vérification](#sec-13) | 14. [Journal des modifications et versionnage](#sec-14) | 15. [SBOM de niveau 1 et licences tierces](#sec-15) | 16. [Historique et évolution](#sec-16) | 17. [Écosystème ellmos-ai et matrice des partenaires](#sec-17) | 18. [Mention légale (§ 521 BGB) et clause de non-responsabilité](#sec-18)
 >
 > | Références directes : [🛡️ Politique de sécurité](SECURITY.md) • [🤝 Contribuer](CONTRIBUTING.md) • [⚖️ Licences tierces](THIRD_PARTY_LICENSES.md) • [📄 SBOM en texte brut](THIRD_PARTY_LICENSES.txt) • [🤖 Contexte LLM (llms.txt)](llms.txt) • [📋 Mention canonique](NOTICE) |
 
@@ -248,7 +245,7 @@ FileCommander est spécialement conçu et validé pour quatre personas principau
   - Transport stdio local avec une télémétrie strictement nulle et aucun port d'écoute réseau ouvert.
   - Sortie réseau sortante explicite strictement limitée à `fc_web_fetch` invoqué par l'appelant (adresses IP internes/privées bloquées par défaut).
   - Masquage automatique des secrets et des jetons porteurs dans les extraits de recherche (`INV-MASK-06`).
-  - Exécution stricte par un utilisateur non privilégié (`INV-PROC-09`) et objectif de réponse aux vulnérabilités sous 48 heures (`kontakt@lukas-geiger-ai.de`).
+  - Exécution stricte par un utilisateur non privilégié (`INV-PROC-09`) et engagement contraignant de réponse aux vulnérabilités sous 48 heures (`kontakt@lukas-geiger-ai.de`).
 
 ### [PERSONA-04] Architectes de plateformes d'entreprise et développeurs de pipelines de données
 - **Profil :** Architectes de solutions et ingénieurs de données qui intègrent des fichiers locaux, normalisent des formats de configuration hétérogènes, valident des empreintes cryptographiques et génèrent des rapports.
@@ -459,22 +456,20 @@ Le serveur communique via le **transport stdio**. Pointez votre client MCP vers 
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
-## Matrice comparative et alternatives
+## Caractéristiques en bref
 
-FileCommander combine la manipulation du système de fichiers, la recherche bornée, le contrôle de processus, la réparation de données, la conversion de formats et le rendu de documents dans une interface MCP unifiée unique. Ci-dessous, une comparaison architecturale avec les alternatives standard selon 10 dimensions opérationnelles clés :
-
-| Dimension opérationnelle | ellmos FileCommander MCP (50 outils) | MCP Filesystem officiel (`@modelcontextprotocol/server-filesystem`) | Desktop Commander MCP | Shell hôte direct (`bash` / PowerShell) | Scripts ad hoc et API cloud |
-|-----------------------|:-----------------------------------:|:------------------------------------------------------------------:|:---------------------:|:---------------------------------------:|:---------------------------:|
-| **Étendue et portée des outils** `[INV-PROC-09]` | **50 outils unifiés** répartis sur 6 domaines | ~11 outils d'E/S de fichiers de base | ~15 outils (fichiers + processus) | Commandes CLI sans contrainte | Scripts sur mesure fragmentés |
-| **Suppression sûre et récupération** `[INV-SAFE-02]` | **Corbeille native du système d'exploitation** (`fc_safe_delete`, mode sécurisé) | Suppression définitive uniquement (`unlink`) | Suppression définitive uniquement | `rm -rf` / `Remove-Item` irréversible | Implémentations de corbeille personnalisées |
-| **Résilience face au verrouillage et à la synchronisation cloud** `[INV-LOCK-03]` | **Repli automatique** (copie + vérification SHA-256 + suppression du lien sur EPERM/EBUSY) | Échoue sur les fichiers verrouillés / points de réanalyse | Échoue sur les fichiers verrouillés | Échoue ou bloque indéfiniment | Conflits de synchronisation / copies en conflit |
-| **Recherche bornée et masquage des secrets** `[INV-SRCH-05 / INV-MASK-06]` | **Recherche bornée** (50 fichiers max, 10 Mo, masquage automatique des jetons d'API) | Parcours de répertoire uniquement (pas de regex sur le contenu) | Recherche regex non bornée | `grep` non borné (fuite de secrets dans le contexte) | Regex personnalisée sans masquage |
-| **Recherche asynchrone de longue durée** `[INV-SRCH-05]` | **Analyses en arrière-plan paginées par jetons** (`fc_start_search`) | Synchrone uniquement (bloque l'agent) | Synchrone uniquement | Contrôle des tâches en arrière-plan (`&`) | Boucles d'interrogation / appels réseau lents |
-| **REPL interactifs et contrôle de session** `[INV-REPL-08]` | **REPL avec état** (Node, Python, Shell) avec tampons circulaires | Non pris en charge | Sessions de terminal de base | Sous-processus bruts (risque de processus zombies) | IPC par tubes complexes |
-| **Auto-réparation et réparation des données** `[INV-DIAG-04]` | **Intégrée** : correction du mojibake (plus de 27 motifs) et réparation JSON | Non pris en charge | Non pris en charge | Pipeline manuel `iconv` / `sed` | Code de récupération d'erreurs personnalisé |
-| **Transformation multi-format** `[INV-PREV-07]` | **Conversion déclarative** (JSON, YAML, TOML, XML, CSV, INI, TOON) | Non pris en charge | Non pris en charge | Nécessite `jq` / `yq` / `xmlstarlet` externes | Bibliothèques Python tierces |
-| **Utilitaires de documents et d'archives** `[INV-PREV-07]` | **Intégrés** : cycle de vie ZIP, OCR (Tesseract), Markdown vers HTML/PDF | Non pris en charge | Excel/PDF via l'application de bureau | Nécessite `pandoc`, `zip`, `tesseract` | Dépendances utilitaires fragmentées |
-| **Gouvernance et SLA de sécurité** `[INV-LOCAL-01 / INV-SLA-10]` | **stdio local**, zéro télémétrie, sortie réseau explicite, SLA indicatif de 48 h | stdio standard, SLA communautaire | stdio, télémétrie et journaux non vérifiés | Élévation sans restriction et risque d'injection de scripts | Exposition à un cloud SaaS ad hoc |
+| Dimension opérationnelle | ellmos FileCommander MCP (50 outils) |
+|-----------------------|:-----------------------------------:|
+| **Étendue et portée des outils** `[INV-PROC-09]` | **50 outils unifiés** répartis sur 6 domaines |
+| **Suppression sûre et récupération** `[INV-SAFE-02]` | **Corbeille native du système d'exploitation** (`fc_safe_delete`, mode sécurisé) |
+| **Résilience face au verrouillage et à la synchronisation cloud** `[INV-LOCK-03]` | **Repli automatique** (copie + vérification SHA-256 + suppression du lien sur EPERM/EBUSY) |
+| **Recherche bornée et masquage des secrets** `[INV-SRCH-05 / INV-MASK-06]` | **Recherche bornée** (50 fichiers max, 10 Mo, masquage automatique des jetons d'API) |
+| **Recherche asynchrone de longue durée** `[INV-SRCH-05]` | **Analyses en arrière-plan paginées par jetons** (`fc_start_search`) |
+| **REPL interactifs et contrôle de session** `[INV-REPL-08]` | **REPL avec état** (Node, Python, Shell) avec tampons circulaires |
+| **Auto-réparation et réparation des données** `[INV-DIAG-04]` | **Intégrée** : correction du mojibake (plus de 27 motifs) et réparation JSON |
+| **Transformation multi-format** `[INV-PREV-07]` | **Conversion déclarative** (JSON, YAML, TOML, XML, CSV, INI, TOON) |
+| **Utilitaires de documents et d'archives** `[INV-PREV-07]` | **Intégrés** : cycle de vie ZIP, OCR (Tesseract), Markdown vers HTML/PDF |
+| **Gouvernance et SLA de sécurité** `[INV-LOCAL-01 / INV-SLA-10]` | **stdio local**, zéro télémétrie, sortie réseau explicite, SLA indicatif de 48 h |
 
 **Principaux différenciateurs :**
 - Seul serveur MCP avec **suppression récupérable** (Corbeille) et **mode sécurisé** global

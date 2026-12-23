@@ -15,22 +15,19 @@ The README navigation lists the documentation languages available in this reposi
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
-[![Tests](https://img.shields.io/badge/tests-326%20passed%20(255%20vitest%20%2B%2071%20i18n)-brightgreen.svg)](#testing)
+[-brightgreen.svg)](#testing)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
-[![Security: 48h SLA](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Unprivileged RunAsInvoker](https://img.shields.io/badge/security-unprivileged%20%7C%20RunAsInvoker-blue.svg)](SECURITY.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited%20%7C%20100%25%20permissive-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM: Plain Text](https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![ellmos-ai](https://img.shields.io/badge/organization-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![open-bricks](https://img.shields.io/badge/ecosystem-open--bricks-blue.svg)](https://github.com/open-bricks)
 [![Discovery: llms.txt](https://img.shields.io/badge/discovery-llms.txt-blue.svg)](llms.txt)
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--11--15-blue.svg)](llms.txt)
-[![Verified](https://img.shields.io/badge/verified-2026--11--15-blue.svg)](llms.txt)
 
 > **Quick Navigation:**
-> 1. [Overview](#sec-01) | 2. [System Architecture](#sec-02) | 3. [End-to-End Execution Lifecycle](#sec-03) | 4. [Core Capabilities & Safety Invariants](#sec-04) | 5. [Target Personas & Discoverability](#sec-05) | 6. [Installation & Prerequisites](#sec-06) | 7. [Configuration & Client Setup](#sec-07) | 8. [Tools Overview (50 Tools)](#sec-08) | 9. [Comparative Matrix & Alternatives](#sec-09) | 10. [Tool Prefix & Naming Convention](#sec-10) | 11. [Governance & Runtime Invariants](#sec-11) | 12. [Security Architecture & Tool Risks](#sec-12) | 13. [Testing, Quality Gates & Verification](#sec-13) | 14. [Changelog & Versioning](#sec-14) | 15. [Level 1 SBOM & Third-Party Licenses](#sec-15) | 16. [History & Evolution](#sec-16) | 17. [ellmos-ai Ecosystem & Partner Matrix](#sec-17) | 18. [Statutory Notice (§ 521 BGB) & Liability Disclaimer](#sec-18)
+> 1. [Overview](#sec-01) | 2. [System Architecture](#sec-02) | 3. [End-to-End Execution Lifecycle](#sec-03) | 4. [Core Capabilities & Safety Invariants](#sec-04) | 5. [Target Personas & Discoverability](#sec-05) | 6. [Installation & Prerequisites](#sec-06) | 7. [Configuration & Client Setup](#sec-07) | 8. [Tools Overview (50 Tools)](#sec-08) | 9. [At a glance](#sec-09) | 10. [Tool Prefix & Naming Convention](#sec-10) | 11. [Governance & Runtime Invariants](#sec-11) | 12. [Security Architecture & Tool Risks](#sec-12) | 13. [Testing, Quality Gates & Verification](#sec-13) | 14. [Changelog & Versioning](#sec-14) | 15. [Level 1 SBOM & Third-Party Licenses](#sec-15) | 16. [History & Evolution](#sec-16) | 17. [ellmos-ai Ecosystem & Partner Matrix](#sec-17) | 18. [Statutory Notice (§ 521 BGB) & Liability Disclaimer](#sec-18)
 >
 > | Direct References: [🛡️ Security Policy](SECURITY.md) • [🤝 Contributing](CONTRIBUTING.md) • [📜 Code of Conduct](CODE_OF_CONDUCT.md) • [⚖️ Third-Party Licenses](THIRD_PARTY_LICENSES.md) • [📄 Plain Text SBOM](THIRD_PARTY_LICENSES.txt) • [🤖 LLM Context (llms.txt)](llms.txt) • [📋 Canonical Notice](NOTICE) |
 
@@ -269,12 +266,6 @@ FileCommander is purpose-built and validated for four core developer, agentic, a
   - Lossless declarative conversion across 7 structured formats (`fc_convert_format`: JSON, YAML, TOML, XML, CSV, INI, TOON).
   - Built-in file repair engines (`fc_fix_encoding`, `fc_fix_json`, `fc_cleanup_file`) for self-healing pipelines.
   - Cryptographic checksums (`fc_checksum`: SHA-256, SHA-512, MD5, SHA-1) and Markdown to PDF/HTML rendering (`fc_md_to_pdf`, `fc_md_to_html`).
-
-### High-Intent Search Queries & Discoverability Vectors
-
-- **Primary Search Queries:** `ellmos-filecommander-mcp`, `FileCommander MCP`, `filesystem MCP server`, `multi-file content search MCP`, `safe delete MCP`, `async file search MCP`, `process management MCP`, `Markdown PDF MCP`.
-- **Machine-Readable Metadata:** Structured context for AI agents is maintained in [`llms.txt`](llms.txt), [`server.json`](server.json), and [`glama.json`](glama.json).
-- **Compliance & Attribution:** Validated against [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) and [`NOTICE`](NOTICE).
 
 ---
 
@@ -522,22 +513,20 @@ The server communicates via **stdio transport**. Point your MCP client to the `d
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
-## Comparative Matrix & Alternatives
+## At a glance
 
-FileCommander combines filesystem manipulation, bounded search, process control, data repair, format conversion, and document rendering into a single unified MCP interface. Below is an architectural comparison against standard alternatives across 10 key operational dimensions:
-
-| Operational Dimension | ellmos FileCommander MCP (50 Tools) | Official Filesystem MCP (`@modelcontextprotocol/server-filesystem`) | Desktop Commander MCP | Direct Host Shell (`bash` / PowerShell) | Ad-Hoc Scripts & Cloud APIs |
-|-----------------------|:-----------------------------------:|:------------------------------------------------------------------:|:---------------------:|:---------------------------------------:|:---------------------------:|
-| **Tool Breadth & Scope** `[INV-PROC-09]` | **50 unified tools** across 6 domains | ~11 basic file I/O tools | ~15 tools (file + process) | Unconstrained CLI commands | Fragmented bespoke scripts |
-| **Safe Deletion & Recovery** `[INV-SAFE-02]` | **Native OS Recycle Bin / Trash** (`fc_safe_delete`, Safety Mode) | Permanent deletion only (`unlink`) | Permanent deletion only | Irreversible `rm -rf` / `Remove-Item` | Custom trash implementations |
-| **Cloud-Lock & Sync Resilience** `[INV-LOCK-03]` | **Automatic fallback** (copy + SHA-256 verify + unlink on EPERM/EBUSY) | Fails on locked files / reparse points | Fails on locked files | Fails or blocks indefinitely | Sync collision / conflict copies |
-| **Bounded Search & Secret Redaction** `[INV-SRCH-05 / INV-MASK-06]` | **Bounded search** (max 50 files, 10 MB, auto API token redaction) | Directory walk only (no content regex) | Unbounded regex search | Unbounded `grep` (leaks secrets in context) | Custom regex without redaction |
-| **Async Long-Running Search** `[INV-SRCH-05]` | **Token-paginated background scans** (`fc_start_search`) | Synchronous only (blocks agent) | Synchronous only | Background job control (`&`) | Polling loops / slow network calls |
-| **Interactive REPL & Session Control** `[INV-REPL-08]` | **Stateful REPLs** (Node, Python, Shell) with circular buffers | Not supported | Basic terminal sessions | Raw subprocesses (zombie process risk) | Complex IPC piping |
-| **Self-Healing & Data Repair** `[INV-DIAG-04]` | **Built-in** Mojibake fix (27+ patterns) & JSON repair | Not supported | Not supported | Manual `iconv` / `sed` pipeline | Custom error recovery code |
-| **Multi-Format Transformation** `[INV-PREV-07]` | **Declarative conversion** (JSON, YAML, TOML, XML, CSV, INI, TOON) | Not supported | Not supported | Requires external `jq` / `yq` / `xmlstarlet` | Third-party Python libraries |
-| **Document & Archive Utilities** `[INV-PREV-07]` | **Built-in** ZIP lifecycle, OCR (Tesseract), Markdown to HTML/PDF | Not supported | Excel/PDF via desktop app | Requires `pandoc`, `zip`, `tesseract` | Fragmented utility dependencies |
-| **Governance & Security SLAs** `[INV-LOCAL-01 / INV-SLA-10]` | **Local stdio**, zero telemetry, explicit egress, targeted 48h SLA | Standard stdio, community SLA | Stdio, unvetted telemetry/logs | Unrestricted elevation & script injection risk | Ad-hoc SaaS cloud exposure |
+| Operational Dimension | ellmos FileCommander MCP (50 Tools) |
+|-----------------------|:-----------------------------------:|
+| **Tool Breadth & Scope** `[INV-PROC-09]` | **50 unified tools** across 6 domains |
+| **Safe Deletion & Recovery** `[INV-SAFE-02]` | **Native OS Recycle Bin / Trash** (`fc_safe_delete`, Safety Mode) |
+| **Cloud-Lock & Sync Resilience** `[INV-LOCK-03]` | **Automatic fallback** (copy + SHA-256 verify + unlink on EPERM/EBUSY) |
+| **Bounded Search & Secret Redaction** `[INV-SRCH-05 / INV-MASK-06]` | **Bounded search** (max 50 files, 10 MB, auto API token redaction) |
+| **Async Long-Running Search** `[INV-SRCH-05]` | **Token-paginated background scans** (`fc_start_search`) |
+| **Interactive REPL & Session Control** `[INV-REPL-08]` | **Stateful REPLs** (Node, Python, Shell) with circular buffers |
+| **Self-Healing & Data Repair** `[INV-DIAG-04]` | **Built-in** Mojibake fix (27+ patterns) & JSON repair |
+| **Multi-Format Transformation** `[INV-PREV-07]` | **Declarative conversion** (JSON, YAML, TOML, XML, CSV, INI, TOON) |
+| **Document & Archive Utilities** `[INV-PREV-07]` | **Built-in** ZIP lifecycle, OCR (Tesseract), Markdown to HTML/PDF |
+| **Governance & Security SLAs** `[INV-LOCAL-01 / INV-SLA-10]` | **Local stdio**, zero telemetry, explicit egress, targeted 48h SLA |
 
 **Key differentiators:**
 - Only MCP server with **recoverable delete** (Recycle Bin / Trash) and global **Safety Mode**

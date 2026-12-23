@@ -16,22 +16,19 @@ README नेविगेशन इस रिपॉज़िटरी में 
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
-[![Tests](https://img.shields.io/badge/tests-326%20passed%20(255%20vitest%20%2B%2071%20i18n)-brightgreen.svg)](#testing)
+[-brightgreen.svg)](#testing)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
-[![Security: 48h SLA](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Unprivileged RunAsInvoker](https://img.shields.io/badge/security-unprivileged%20%7C%20RunAsInvoker-blue.svg)](SECURITY.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited%20%7C%20100%25%20permissive-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM: Plain Text](https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![ellmos-ai](https://img.shields.io/badge/organization-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![open-bricks](https://img.shields.io/badge/ecosystem-open--bricks-blue.svg)](https://github.com/open-bricks)
 [![Discovery: llms.txt](https://img.shields.io/badge/discovery-llms.txt-blue.svg)](llms.txt)
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--10--03-blue.svg)](llms.txt)
-[![Verified](https://img.shields.io/badge/verified-2026--10--03-blue.svg)](llms.txt)
 
 > **त्वरित नेविगेशन:**
-> 1. [अवलोकन](#sec-01) | 2. [सिस्टम आर्किटेक्चर](#sec-02) | 3. [एंड-टू-एंड निष्पादन जीवनचक्र](#sec-03) | 4. [मुख्य क्षमताएँ और सुरक्षा अपरिवर्तनीय](#sec-04) | 5. [लक्षित व्यक्तित्व और खोजने योग्यता](#sec-05) | 6. [इंस्टॉलेशन और पूर्वापेक्षाएँ](#sec-06) | 7. [कॉन्फ़िगरेशन और क्लाइंट सेटअप](#sec-07) | 8. [टूल्स अवलोकन (50 टूल्स)](#sec-08) | 9. [तुलनात्मक मैट्रिक्स और विकल्प](#sec-09) | 10. [टूल प्रीफ़िक्स और नामकरण परंपरा](#sec-10) | 11. [गवर्नेंस और रनटाइम अपरिवर्तनीय](#sec-11) | 12. [सुरक्षा आर्किटेक्चर और टूल जोखिम](#sec-12) | 13. [परीक्षण, गुणवत्ता गेट और सत्यापन](#sec-13) | 14. [चेंजलॉग और संस्करण](#sec-14) | 15. [लेवल 1 SBOM और थर्ड-पार्टी लाइसेंस](#sec-15) | 16. [इतिहास और विकास](#sec-16) | 17. [ellmos-ai इकोसिस्टम और पार्टनर मैट्रिक्स](#sec-17) | 18. [वैधानिक सूचना (§ 521 BGB) और दायित्व अस्वीकरण](#sec-18)
+> 1. [अवलोकन](#sec-01) | 2. [सिस्टम आर्किटेक्चर](#sec-02) | 3. [एंड-टू-एंड निष्पादन जीवनचक्र](#sec-03) | 4. [मुख्य क्षमताएँ और सुरक्षा अपरिवर्तनीय](#sec-04) | 5. [लक्षित व्यक्तित्व और खोजने योग्यता](#sec-05) | 6. [इंस्टॉलेशन और पूर्वापेक्षाएँ](#sec-06) | 7. [कॉन्फ़िगरेशन और क्लाइंट सेटअप](#sec-07) | 8. [टूल्स अवलोकन (50 टूल्स)](#sec-08) | 9. [विशेषताएँ एक नज़र में](#sec-09) | 10. [टूल प्रीफ़िक्स और नामकरण परंपरा](#sec-10) | 11. [गवर्नेंस और रनटाइम अपरिवर्तनीय](#sec-11) | 12. [सुरक्षा आर्किटेक्चर और टूल जोखिम](#sec-12) | 13. [परीक्षण, गुणवत्ता गेट और सत्यापन](#sec-13) | 14. [चेंजलॉग और संस्करण](#sec-14) | 15. [लेवल 1 SBOM और थर्ड-पार्टी लाइसेंस](#sec-15) | 16. [इतिहास और विकास](#sec-16) | 17. [ellmos-ai इकोसिस्टम और पार्टनर मैट्रिक्स](#sec-17) | 18. [वैधानिक सूचना (§ 521 BGB) और दायित्व अस्वीकरण](#sec-18)
 >
 > | प्रत्यक्ष संदर्भ: [🛡️ सुरक्षा नीति](SECURITY.md) • [🤝 योगदान](CONTRIBUTING.md) • [⚖️ थर्ड-पार्टी लाइसेंस](THIRD_PARTY_LICENSES.md) • [📄 सादा पाठ SBOM](THIRD_PARTY_LICENSES.txt) • [🤖 LLM संदर्भ (llms.txt)](llms.txt) • [📋 प्रामाणिक सूचना](NOTICE) |
 
@@ -459,22 +456,20 @@ npm run build
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
-## तुलनात्मक मैट्रिक्स और विकल्प
+## विशेषताएँ एक नज़र में
 
-FileCommander फ़ाइल सिस्टम में हेरफेर, सीमित खोज, प्रक्रिया नियंत्रण, डेटा मरम्मत, प्रारूप रूपांतरण और दस्तावेज़ रेंडरिंग को एक एकीकृत MCP इंटरफ़ेस में जोड़ता है। नीचे 10 प्रमुख परिचालन आयामों में मानक विकल्पों के विरुद्ध एक वास्तुशिल्पीय तुलना दी गई है:
-
-| परिचालन आयाम | ellmos FileCommander MCP (50 टूल) | आधिकारिक Filesystem MCP (`@modelcontextprotocol/server-filesystem`) | Desktop Commander MCP | प्रत्यक्ष होस्ट शेल (`bash` / PowerShell) | Ad-Hoc स्क्रिप्ट्स और Cloud APIs |
-|-----------------------|:-----------------------------------:|:------------------------------------------------------------------:|:---------------------:|:---------------------------------------:|:---------------------------:|
-| **टूल की व्यापकता और दायरा** `[INV-PROC-09]` | **6 डोमेन में 50 एकीकृत टूल** | लगभग 11 बुनियादी फ़ाइल I/O टूल | लगभग 15 टूल (फ़ाइल + प्रक्रिया) | प्रतिबंधरहित CLI कमांड | बिखरी हुई कस्टम स्क्रिप्ट्स |
-| **सुरक्षित हटाना और पुनर्प्राप्ति** `[INV-SAFE-02]` | **मूल OS Recycle Bin / Trash** (`fc_safe_delete`, Safety Mode) | केवल स्थायी हटाना (`unlink`) | केवल स्थायी हटाना | अपरिवर्तनीय `rm -rf` / `Remove-Item` | कस्टम ट्रैश कार्यान्वयन |
-| **Cloud-Lock और Sync की मज़बूती** `[INV-LOCK-03]` | **स्वचालित फ़ॉलबैक** (copy + SHA-256 verify + EPERM/EBUSY पर unlink) | लॉक्ड फ़ाइलों और reparse points पर विफल | लॉक्ड फ़ाइलों पर विफल | विफल या अनिश्चित काल तक अवरुद्ध | Sync टकराव / conflict copies |
-| **सीमित खोज और गोपनीय डेटा रिडैक्शन** `[INV-SRCH-05 / INV-MASK-06]` | **सीमित खोज** (अधिकतम 50 फ़ाइलें, 10 MB, स्वचालित API token रिडैक्शन) | केवल डायरेक्टरी वॉक (कंटेंट regex नहीं) | असीमित regex खोज | असीमित `grep` (संदर्भ में गोपनीय डेटा लीक करता है) | बिना रिडैक्शन के कस्टम regex |
-| **असिंक्रोनस दीर्घकालिक खोज** `[INV-SRCH-05]` | **Token-paginated पृष्ठभूमि स्कैन** (`fc_start_search`) | केवल सिंक्रोनस (एजेंट को अवरुद्ध करता है) | केवल सिंक्रोनस | पृष्ठभूमि जॉब नियंत्रण (`&`) | Polling loops / धीमी नेटवर्क कॉल |
-| **इंटरैक्टिव REPL और सत्र नियंत्रण** `[INV-REPL-08]` | **Circular buffers के साथ स्टेटफ़ुल REPLs** (Node, Python, Shell) | समर्थित नहीं | बुनियादी terminal sessions | कच्चे subprocesses (zombie process जोखिम) | जटिल IPC पाइपिंग |
-| **स्व-उपचार और डेटा मरम्मत** `[INV-DIAG-04]` | **अंतर्निर्मित** Mojibake सुधार (27+ पैटर्न) और JSON मरम्मत | समर्थित नहीं | समर्थित नहीं | मैनुअल `iconv` / `sed` पाइपलाइन | कस्टम त्रुटि-पुनर्प्राप्ति कोड |
-| **बहु-प्रारूप रूपांतरण** `[INV-PREV-07]` | **घोषणात्मक रूपांतरण** (JSON, YAML, TOML, XML, CSV, INI, TOON) | समर्थित नहीं | समर्थित नहीं | बाहरी `jq` / `yq` / `xmlstarlet` आवश्यक | तृतीय-पक्ष Python लाइब्रेरी |
-| **दस्तावेज़ और आर्काइव उपयोगिताएँ** `[INV-PREV-07]` | **अंतर्निर्मित** ZIP lifecycle, OCR (Tesseract), Markdown से HTML/PDF | समर्थित नहीं | desktop ऐप के माध्यम से Excel/PDF | `pandoc`, `zip`, `tesseract` आवश्यक | बिखरी हुई उपयोगिता निर्भरताएँ |
-| **शासन और सुरक्षा SLAs** `[INV-LOCAL-01 / INV-SLA-10]` | **स्थानीय stdio, शून्य telemetry, स्पष्ट egress, लक्षित 48 घंटे SLA** | मानक stdio, सामुदायिक SLA | Stdio, अप्रमाणित telemetry/logs | अप्रतिबंधित elevation और script injection जोखिम | Ad-hoc SaaS cloud एक्सपोज़र |
+| परिचालन आयाम | ellmos FileCommander MCP (50 टूल) |
+|-----------------------|:-----------------------------------:|
+| **टूल की व्यापकता और दायरा** `[INV-PROC-09]` | **6 डोमेन में 50 एकीकृत टूल** |
+| **सुरक्षित हटाना और पुनर्प्राप्ति** `[INV-SAFE-02]` | **मूल OS Recycle Bin / Trash** (`fc_safe_delete`, Safety Mode) |
+| **Cloud-Lock और Sync की मज़बूती** `[INV-LOCK-03]` | **स्वचालित फ़ॉलबैक** (copy + SHA-256 verify + EPERM/EBUSY पर unlink) |
+| **सीमित खोज और गोपनीय डेटा रिडैक्शन** `[INV-SRCH-05 / INV-MASK-06]` | **सीमित खोज** (अधिकतम 50 फ़ाइलें, 10 MB, स्वचालित API token रिडैक्शन) |
+| **असिंक्रोनस दीर्घकालिक खोज** `[INV-SRCH-05]` | **Token-paginated पृष्ठभूमि स्कैन** (`fc_start_search`) |
+| **इंटरैक्टिव REPL और सत्र नियंत्रण** `[INV-REPL-08]` | **Circular buffers के साथ स्टेटफ़ुल REPLs** (Node, Python, Shell) |
+| **स्व-उपचार और डेटा मरम्मत** `[INV-DIAG-04]` | **अंतर्निर्मित** Mojibake सुधार (27+ पैटर्न) और JSON मरम्मत |
+| **बहु-प्रारूप रूपांतरण** `[INV-PREV-07]` | **घोषणात्मक रूपांतरण** (JSON, YAML, TOML, XML, CSV, INI, TOON) |
+| **दस्तावेज़ और आर्काइव उपयोगिताएँ** `[INV-PREV-07]` | **अंतर्निर्मित** ZIP lifecycle, OCR (Tesseract), Markdown से HTML/PDF |
+| **शासन और सुरक्षा SLAs** `[INV-LOCAL-01 / INV-SLA-10]` | **स्थानीय stdio, शून्य telemetry, स्पष्ट egress, लक्षित 48 घंटे SLA** |
 
 **मुख्य विशेषताएँ:**
 - एकमात्र MCP सर्वर जिसमें **पुनर्प्राप्ति योग्य हटाना** (Recycle Bin / Trash) और वैश्विक **Safety Mode** है

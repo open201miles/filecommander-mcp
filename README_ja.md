@@ -16,22 +16,19 @@ README のナビゲーションには、このリポジトリで利用できる�
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
-[![Tests](https://img.shields.io/badge/tests-326%20passed%20(255%20vitest%20%2B%2071%20i18n)-brightgreen.svg)](#testing)
+[-brightgreen.svg)](#testing)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
-[![Security: 48h SLA](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Unprivileged RunAsInvoker](https://img.shields.io/badge/security-unprivileged%20%7C%20RunAsInvoker-blue.svg)](SECURITY.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited%20%7C%20100%25%20permissive-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM: Plain Text](https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![ellmos-ai](https://img.shields.io/badge/organization-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![open-bricks](https://img.shields.io/badge/ecosystem-open--bricks-blue.svg)](https://github.com/open-bricks)
 [![Discovery: llms.txt](https://img.shields.io/badge/discovery-llms.txt-blue.svg)](llms.txt)
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--10--03-blue.svg)](llms.txt)
-[![Verified](https://img.shields.io/badge/verified-2026--10--03-blue.svg)](llms.txt)
 
 > **クイックナビゲーション:**
-> 1. [概要](#sec-01) | 2. [システムアーキテクチャ](#sec-02) | 3. [エンドツーエンド実行ライフサイクル](#sec-03) | 4. [主要機能と安全性の不変条件](#sec-04) | 5. [想定ペルソナと検索性](#sec-05) | 6. [インストールと前提条件](#sec-06) | 7. [設定とクライアントセットアップ](#sec-07) | 8. [ツール概要（50 ツール）](#sec-08) | 9. [比較マトリクスと代替案](#sec-09) | 10. [ツールプレフィックスと命名規則](#sec-10) | 11. [ガバナンスと実行時の不変条件](#sec-11) | 12. [セキュリティアーキテクチャとツールのリスク](#sec-12) | 13. [テスト、品質ゲート、検証](#sec-13) | 14. [変更履歴とバージョニング](#sec-14) | 15. [Level 1 SBOM とサードパーティライセンス](#sec-15) | 16. [履歴と進化](#sec-16) | 17. [ellmos-ai エコシステムとパートナーマトリクス](#sec-17) | 18. [法定表示（ドイツ民法 § 521）と責任の免責](#sec-18)
+> 1. [概要](#sec-01) | 2. [システムアーキテクチャ](#sec-02) | 3. [エンドツーエンド実行ライフサイクル](#sec-03) | 4. [主要機能と安全性の不変条件](#sec-04) | 5. [想定ペルソナと検索性](#sec-05) | 6. [インストールと前提条件](#sec-06) | 7. [設定とクライアントセットアップ](#sec-07) | 8. [ツール概要（50 ツール）](#sec-08) | 9. [特徴の一覧](#sec-09) | 10. [ツールプレフィックスと命名規則](#sec-10) | 11. [ガバナンスと実行時の不変条件](#sec-11) | 12. [セキュリティアーキテクチャとツールのリスク](#sec-12) | 13. [テスト、品質ゲート、検証](#sec-13) | 14. [変更履歴とバージョニング](#sec-14) | 15. [Level 1 SBOM とサードパーティライセンス](#sec-15) | 16. [履歴と進化](#sec-16) | 17. [ellmos-ai エコシステムとパートナーマトリクス](#sec-17) | 18. [法定表示（ドイツ民法 § 521）と責任の免責](#sec-18)
 >
 > | 直接参照: [🛡️ セキュリティポリシー](SECURITY.md) • [🤝 コントリビューション](CONTRIBUTING.md) • [⚖️ サードパーティライセンス](THIRD_PARTY_LICENSES.md) • [📄 プレーンテキスト SBOM](THIRD_PARTY_LICENSES.txt) • [🤖 LLM コンテキスト（llms.txt）](llms.txt) • [📋 正式な表示](NOTICE) |
 
@@ -259,12 +256,6 @@ FileCommander は、4 つの中核的な開発者、エージェント、運用�
   - 自己修復型パイプラインのための組み込みのファイル修復エンジン(`fc_fix_encoding`、`fc_fix_json`、`fc_cleanup_file`)。
   - 暗号学的チェックサム(`fc_checksum`: SHA-256、SHA-512、MD5、SHA-1)およびMarkdownからPDF/HTMLへのレンダリング(`fc_md_to_pdf`、`fc_md_to_html`)。
 
-### 高意図の検索クエリと発見可能性のベクトル
-
-- **主要な検索クエリ:** `ellmos-filecommander-mcp`、`FileCommander MCP`、`filesystem MCP server`、`multi-file content search MCP`、`safe delete MCP`、`async file search MCP`、`process management MCP`、`Markdown PDF MCP`。
-- **機械可読メタデータ:** AIエージェント向けの構造化コンテキストは、[`llms.txt`](llms.txt)、[`server.json`](server.json)、および[`glama.json`](glama.json)で管理されています。
-- **コンプライアンスと帰属表示:** [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md)および[`NOTICE`](NOTICE)に対して検証済み。
-
 ---
 
 <a id="sec-06"></a><a id="installation"></a><a id="installation-prerequisites"></a>
@@ -459,22 +450,20 @@ npm run build
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
-## 比較マトリックスと代替案
+## 特徴の一覧
 
-FileCommanderは、ファイルシステム操作、範囲を限定した検索、プロセス制御、データ修復、形式変換、ドキュメントレンダリングを、単一の統合MCPインターフェースにまとめています。以下は、10の主要な運用の観点から、標準的な代替手段とアーキテクチャを比較したものです。
-
-| 運用上の観点 | ellmos FileCommander MCP（50ツール） | 公式 Filesystem MCP（`@modelcontextprotocol/server-filesystem`） | Desktop Commander MCP | ホスト直接シェル（`bash` / PowerShell） | アドホックスクリプトおよびクラウド API |
-|-----------------------|:-----------------------------------:|:------------------------------------------------------------------:|:---------------------:|:---------------------------------------:|:---------------------------:|
-| **ツールの幅と範囲** `[INV-PROC-09]` | 6 つのドメインにまたがる **50 の統合ツール** | 約 11 の基本的なファイル I/O ツール | 約 15 ツール（ファイル + プロセス） | 制約のない CLI コマンド | 断片化された個別スクリプト |
-| **安全な削除と復元** `[INV-SAFE-02]` | **ネイティブ OS のごみ箱**（`fc_safe_delete`、セーフティモード） | 完全削除のみ（`unlink`） | 完全削除のみ | 取り消し不可能な `rm -rf` / `Remove-Item` | カスタムのごみ箱実装 |
-| **クラウドロックと同期の耐障害性** `[INV-LOCK-03]` | **自動フォールバック**（コピー + SHA-256 検証 + EPERM/EBUSY 時のリンク解除） | ロックされたファイルやリパースポイントで失敗 | ロックされたファイルで失敗 | 失敗するか、無期限にブロックされる | 同期の衝突・競合コピー |
-| **有界検索と機密情報の秘匿化** `[INV-SRCH-05 / INV-MASK-06]` | **有界検索**（最大 50 ファイル、10 MB、API トークンの自動秘匿化） | ディレクトリ走査のみ（内容の正規表現検索なし） | 無制限の正規表現検索 | 無制限の `grep`（コンテキスト内で機密情報が漏えい） | 秘匿化のないカスタム正規表現 |
-| **非同期の長時間実行検索** `[INV-SRCH-05]` | **トークンによるページネーション付きのバックグラウンドスキャン**（`fc_start_search`） | 同期のみ（エージェントをブロックする） | 同期のみ | バックグラウンドジョブの制御（`&`） | ポーリングループ / 低速なネットワーク呼び出し |
-| **対話型 REPL とセッション制御** `[INV-REPL-08]` | 循環バッファを備えた **ステートフル REPL**（Node、Python、Shell） | 非対応 | 基本的なターミナルセッション | 生のサブプロセス（ゾンビプロセスのリスク） | 複雑な IPC パイピング |
-| **自己修復とデータ修復** `[INV-DIAG-04]` | **組み込み**の文字化け修正（27 以上のパターン）および JSON 修復 | 非対応 | 非対応 | 手動の `iconv` / `sed` パイプライン | カスタムのエラー回復コード |
-| **多形式変換** `[INV-PREV-07]` | **宣言的変換**（JSON、YAML、TOML、XML、CSV、INI、TOON） | 非対応 | 非対応 | 外部の `jq` / `yq` / `xmlstarlet` が必要 | サードパーティの Python ライブラリ |
-| **ドキュメントおよびアーカイブユーティリティ** `[INV-PREV-07]` | **組み込み**の ZIP ライフサイクル、OCR（Tesseract）、Markdown から HTML/PDF への変換 | 非対応 | Excel/PDF はデスクトップアプリ経由 | `pandoc`、`zip`、`tesseract` が必要 | 断片化されたユーティリティへの依存 |
-| **ガバナンスとセキュリティの SLA** `[INV-LOCAL-01 / INV-SLA-10]` | **ローカル stdio**、テレメトリなし、明示的な外部送信、目標とする 48 時間 SLA | 標準 stdio、コミュニティ SLA | Stdio、検証されていないテレメトリ/ログ | 制限のない権限昇格とスクリプト注入のリスク | アドホックな SaaS によるクラウドへの露出 |
+| 運用上の観点 | ellmos FileCommander MCP（50ツール） |
+|-----------------------|:-----------------------------------:|
+| **ツールの幅と範囲** `[INV-PROC-09]` | 6 つのドメインにまたがる **50 の統合ツール** |
+| **安全な削除と復元** `[INV-SAFE-02]` | **ネイティブ OS のごみ箱**（`fc_safe_delete`、セーフティモード） |
+| **クラウドロックと同期の耐障害性** `[INV-LOCK-03]` | **自動フォールバック**（コピー + SHA-256 検証 + EPERM/EBUSY 時のリンク解除） |
+| **有界検索と機密情報の秘匿化** `[INV-SRCH-05 / INV-MASK-06]` | **有界検索**（最大 50 ファイル、10 MB、API トークンの自動秘匿化） |
+| **非同期の長時間実行検索** `[INV-SRCH-05]` | **トークンによるページネーション付きのバックグラウンドスキャン**（`fc_start_search`） |
+| **対話型 REPL とセッション制御** `[INV-REPL-08]` | 循環バッファを備えた **ステートフル REPL**（Node、Python、Shell） |
+| **自己修復とデータ修復** `[INV-DIAG-04]` | **組み込み**の文字化け修正（27 以上のパターン）および JSON 修復 |
+| **多形式変換** `[INV-PREV-07]` | **宣言的変換**（JSON、YAML、TOML、XML、CSV、INI、TOON） |
+| **ドキュメントおよびアーカイブユーティリティ** `[INV-PREV-07]` | **組み込み**の ZIP ライフサイクル、OCR（Tesseract）、Markdown から HTML/PDF への変換 |
+| **ガバナンスとセキュリティの SLA** `[INV-LOCAL-01 / INV-SLA-10]` | **ローカル stdio**、テレメトリなし、明示的な外部送信、目標とする 48 時間 SLA |
 
 **主な差別化要素:**
 - **復元可能な削除**（ごみ箱）とグローバルな **セーフティモード**を備えた唯一の MCP サーバー

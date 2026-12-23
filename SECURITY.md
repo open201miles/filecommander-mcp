@@ -49,10 +49,10 @@ By design, `ellmos-filecommander-mcp` provides AI assistants and MCP clients wit
 ### Reporting Vulnerabilities
 
 If you discover a security vulnerability, please report it responsibly:
-- **Email**: [kontakt@lukas-geiger-ai.de](mailto:kontakt@lukas-geiger-ai.de) (Umbrella Security), [kontakt@lukas-geiger-ai.de](mailto:kontakt@lukas-geiger-ai.de)
+- **Email**: [kontakt@lukas-geiger-ai.de](mailto:kontakt@lukas-geiger-ai.de)
 - **GitHub**: [GitHub Security Advisories](https://github.com/open201miles/filecommander-mcp/security/advisories)
 
-We aim for a targeted initial response SLA within 48 hours and a formal triage assessment within 5 business days. Confirmed critical and high-severity security vulnerabilities are patched and released within a 30-calendar-day remediation window.
+We aim for an initial response SLA within 48 hours and a formal triage assessment within 5 business days. For confirmed critical and high-severity vulnerabilities, the goal is a patched release within 30 calendar days.
 
 ### Supported Versions
 
@@ -104,10 +104,10 @@ We aim for a targeted initial response SLA within 48 hours and a formal triage a
 ### Schwachstellen melden
 
 Bitte melden Sie gefundene Sicherheitslücken direkt an:
-- **E-Mail**: [kontakt@lukas-geiger-ai.de](mailto:kontakt@lukas-geiger-ai.de) (Dachorganisation Security), [kontakt@lukas-geiger-ai.de](mailto:kontakt@lukas-geiger-ai.de)
+- **E-Mail**: [kontakt@lukas-geiger-ai.de](mailto:kontakt@lukas-geiger-ai.de)
 - **GitHub**: [GitHub Security Advisories](https://github.com/open201miles/filecommander-mcp/security/advisories)
 
-Wir garantieren eine angestrebte Eingangsbestätigung (Initial Response SLA) innerhalb von 48 Stunden sowie eine strukturierte Triage-Rückmeldung innerhalb von 5 Werktagen. Bestätigte kritische und hochgradige Sicherheitslücken werden innerhalb einer Frist von 30 Kalendertagen behoben und bereitgestellt (30-Tage-Remediation-SLA).
+Unser Ziel ist eine Eingangsbestätigung (Initial Response SLA) innerhalb von 48 Stunden sowie eine strukturierte Triage-Rückmeldung innerhalb von 5 Werktagen. Bei bestätigten kritischen und hochgradigen Sicherheitslücken ist das Ziel eine korrigierte Fassung innerhalb von 30 Kalendertagen.
 
 ### Unterstützte Versionen
 
