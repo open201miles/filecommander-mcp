@@ -16,7 +16,6 @@ La navigation du README répertorie les langues de documentation disponibles dan
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
-[-brightgreen.svg)](#testing)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -245,7 +244,7 @@ FileCommander est spécialement conçu et validé pour quatre personas principau
   - Transport stdio local avec une télémétrie strictement nulle et aucun port d'écoute réseau ouvert.
   - Sortie réseau sortante explicite strictement limitée à `fc_web_fetch` invoqué par l'appelant (adresses IP internes/privées bloquées par défaut).
   - Masquage automatique des secrets et des jetons porteurs dans les extraits de recherche (`INV-MASK-06`).
-  - Exécution stricte par un utilisateur non privilégié (`INV-PROC-09`) et engagement contraignant de réponse aux vulnérabilités sous 48 heures (`kontakt@lukas-geiger-ai.de`).
+  - Exécution stricte par un utilisateur non privilégié (`INV-PROC-09`) et objectif de réponse aux vulnérabilités sous 48 heures (`kontakt@lukas-geiger-ai.de`).
 
 ### [PERSONA-04] Architectes de plateformes d'entreprise et développeurs de pipelines de données
 - **Profil :** Architectes de solutions et ingénieurs de données qui intègrent des fichiers locaux, normalisent des formats de configuration hétérogènes, valident des empreintes cryptographiques et génèrent des rapports.
@@ -504,7 +503,7 @@ Le serveur applique 10 invariants stricts d'exécution garantissant la sécurit�
 | **INV-PREV-07** | **Aperçu intégré borné et ouverture sécurisée** | `fc_preview_file` privilégie les métadonnées avec un plafond strict de contenu intégré de 1 MiB ; `fc_open_path` invoque l'application par défaut via des lanceurs du système d'exploitation sûrs vis-à-vis du shell. | Inspection sûre des fichiers distants et locaux sans blocage de l'interface ni gonflement de la charge utile. |
 | **INV-REPL-08** | **REPL interactif et isolation de session** | Les sessions interactives avec état (`fc_start_session`, `fc_send_input`, `fc_read_output`) utilisent des tampons circulaires bornés. | Permet le débogage REPL multi-tours tout en empêchant l'accumulation de processus zombies. |
 | **INV-PROC-09** | **Exécution non privilégiée sans élévation** | S'exécute entièrement en mode utilisateur standard non privilégié ; ne demande ni ne requiert jamais de droits d'administrateur ou de root. | Surface d'attaque minimale ; respecte strictement le principe du moindre privilège. |
-| **INV-SLA-10** | **Réponse de sécurité sous 48 h et SLA de tri sous 5 jours** | Engagement formel de traitement des vulnérabilités avec des contacts multicanaux (`kontakt@lukas-geiger-ai.de`). | Cycle de réponse aux incidents et de tri prévisible et adapté aux entreprises. |
+| **INV-SLA-10** | **Réponse de sécurité sous 48 h et SLA de tri sous 5 jours** | Objectif publié de traitement des vulnérabilités avec des contacts multicanaux (`kontakt@lukas-geiger-ai.de`). | Cycle de réponse aux incidents et de tri prévisible et adapté aux entreprises. |
 
 ---
 

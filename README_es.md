@@ -16,7 +16,6 @@ La navegación del README enumera los idiomas de documentación disponibles en e
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
-[-brightgreen.svg)](#testing)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -498,7 +497,7 @@ El servidor aplica 10 invariantes estrictos de ejecución que garantizan segurid
 | **INV-PREV-07** | **Vista previa en línea acotada y apertura segura** | `fc_preview_file` se basa primero en metadatos, con un límite estricto de 1 MiB de contenido en línea; `fc_open_path` invoca la aplicación predeterminada mediante lanzadores del SO seguros frente a shell. | Inspección segura de archivos remotos y locales sin bloqueos de la interfaz ni cargas útiles excesivas. |
 | **INV-REPL-08** | **REPL interactivos y aislamiento de sesiones** | Las sesiones interactivas con estado (`fc_start_session`, `fc_send_input`, `fc_read_output`) emplean búferes circulares acotados. | Permite depurar REPL en múltiples turnos evitando la acumulación de procesos zombis. |
 | **INV-PROC-09** | **Ejecución sin privilegios ni elevación** | Se ejecuta íntegramente en modo usuario estándar sin privilegios; nunca solicita ni requiere elevación administrativa ni derechos de root. | Superficie de ataque mínima; cumple estrictamente el principio de mínimo privilegio. |
-| **INV-SLA-10** | **Respuesta de seguridad en 48 h y SLA de triaje en 5 días** | Compromiso formal de gestión de vulnerabilidades con contactos multicanal (`kontakt@lukas-geiger-ai.de`). | Ciclo de respuesta ante incidentes y de triaje predecible y apto para empresas. |
+| **INV-SLA-10** | **Respuesta de seguridad en 48 h y SLA de triaje en 5 días** | Objetivo publicado de respuesta a vulnerabilidades con contactos multicanal (`kontakt@lukas-geiger-ai.de`). | Ciclo de respuesta ante incidentes y de triaje predecible y apto para empresas. |
 
 ---
 

@@ -15,7 +15,6 @@ The README navigation lists the documentation languages available in this reposi
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
-[-brightgreen.svg)](#testing)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -561,7 +560,7 @@ The server enforces 10 strict runtime invariants guaranteeing safety, predictabi
 | **INV-PREV-07** | **Bounded Inline Preview & Safe Open** | `fc_preview_file` is metadata-first with a strict 1 MiB inline content ceiling; `fc_open_path` invokes default application via shell-safe OS launchers. | Safe inspection of remote and local files without UI freeze or payload bloat. |
 | **INV-REPL-08** | **Interactive REPL & Session Isolation** | Stateful interactive sessions (`fc_start_session`, `fc_send_input`, `fc_read_output`) employ bounded circular ring buffers. | Enables multi-turn REPL debugging while preventing zombie process buildup. |
 | **INV-PROC-09** | **Unprivileged Non-Elevation Execution** | Executes entirely in standard unprivileged user-mode; never requests or requires administrative elevation or root rights. | Minimal attack surface; adheres strictly to the principle of least privilege. |
-| **INV-SLA-10** | **48h Security Response & 5-Day Triage SLA** | Formal vulnerability commitment with multi-channel contacts (`kontakt@lukas-geiger-ai.de`). | Predictable, enterprise-ready incident response and triage lifecycle. |
+| **INV-SLA-10** | **48h Security Response & 5-Day Triage SLA** | Published vulnerability response target with multi-channel contacts (`kontakt@lukas-geiger-ai.de`). | Predictable, enterprise-ready incident response and triage lifecycle. |
 
 ---
 

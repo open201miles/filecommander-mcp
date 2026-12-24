@@ -16,7 +16,6 @@ A navegação do README lista os idiomas de documentação disponíveis neste re
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
-[-brightgreen.svg)](#testing)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -245,7 +244,7 @@ O FileCommander foi desenvolvido e validado especificamente para quatro personas
   - Transporte stdio local com telemetria estritamente zero e zero portas de escuta de rede abertas.
   - Saída de rede explícita estritamente restrita à `fc_web_fetch` invocada pelo chamador (IPs internos/privados bloqueados por padrão).
   - Mascaramento automatizado de segredos e tokens bearer em trechos de busca (`INV-MASK-06`).
-  - Execução estrita por usuário sem privilégios (`INV-PROC-09`) e SLA vinculante de 48 horas para resposta a vulnerabilidades (`kontakt@lukas-geiger-ai.de`).
+  - Execução estrita por usuário sem privilégios (`INV-PROC-09`) e objetivo de resposta a vulnerabilidades em 48 horas (`kontakt@lukas-geiger-ai.de`).
 
 ### [PERSONA-04] Arquitetos de Plataforma Corporativa e Desenvolvedores de Pipelines de Dados
 - **Perfil:** Arquitetos de soluções e engenheiros de dados que integram arquivos locais, normalizam formatos de configuração heterogêneos, validam hashes criptográficos e geram relatórios.
