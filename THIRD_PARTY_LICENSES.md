@@ -63,7 +63,7 @@ All Node.js built-in modules are part of the Node.js runtime and licensed under 
 | `INV-PREV-07` | **Bounded Inline Preview & Safe Open** | `src/tools/preview_file.ts`, `src/tools/open_path.ts` | Metadata-first inspection with 1 MiB inline ceiling; shell-safe native OS default launcher |
 | `INV-REPL-08` | **Interactive REPL & Session Isolation** | `src/tools/session.ts` | Stateful interactive sessions with bounded circular ring buffers to prevent memory exhaustion |
 | `INV-PROC-09` | **Unprivileged Non-Elevation Execution** | `package.json`, `dist/index.js` | Operates strictly in standard user mode (`RunAsInvoker`); zero administrative elevation |
-| `INV-SLA-10` | **48h Security Response & 5-Day Triage SLA** | `SECURITY.md`, `README.md` | Binding 48h initial response, 5-day triage assessment, and 30-day remediation commitment |
+| `INV-SLA-10` | **48h Security Response & 5-Day Triage SLA** | `SECURITY.md`, `README.md` | Targeted 48h initial response, 5-day triage assessment, and 30-day remediation goal |
 
 ## License Compatibility
 

@@ -42,7 +42,7 @@ INV-MASK-06   | Automated Secret & Token Redaction  | src/tools/search_content.t
 INV-PREV-07   | Bounded Inline Preview & Safe Open  | src/tools/preview_file.ts, open_path.ts| MIT
 INV-REPL-08   | Interactive REPL & Session Isolation| src/tools/session.ts                   | MIT
 INV-PROC-09   | Unprivileged Non-Elevation Execution| package.json, dist/index.js            | MIT
-INV-SLA-10    | 48h Security & 5-Day Triage SLA     | SECURITY.md (security@open-bricks.org) | MIT
+INV-SLA-10    | 48h Security & 5-Day Triage SLA     | SECURITY.md (kontakt@lukas-geiger-ai.de) | MIT
 
 ================================================================================
 3. ZERO-COPYLEFT ISOLATION GUARANTEE & RUNASINVOKER CERTIFICATION

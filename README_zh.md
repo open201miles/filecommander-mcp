@@ -16,22 +16,18 @@ README 导航会列出本仓库提供的文档语言。FileCommander 的运行�
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
-[![Tests](https://img.shields.io/badge/tests-326%20passed%20(255%20vitest%20%2B%2071%20i18n)-brightgreen.svg)](#testing)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
-[![Security: 48h SLA](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Unprivileged RunAsInvoker](https://img.shields.io/badge/security-unprivileged%20%7C%20RunAsInvoker-blue.svg)](SECURITY.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited%20%7C%20100%25%20permissive-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM: Plain Text](https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![ellmos-ai](https://img.shields.io/badge/organization-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![open-bricks](https://img.shields.io/badge/ecosystem-open--bricks-blue.svg)](https://github.com/open-bricks)
 [![Discovery: llms.txt](https://img.shields.io/badge/discovery-llms.txt-blue.svg)](llms.txt)
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--10--03-blue.svg)](llms.txt)
-[![Verified](https://img.shields.io/badge/verified-2026--10--03-blue.svg)](llms.txt)
 
 > **快速导航：**
-> 1. [概述](#sec-01) | 2. [系统架构](#sec-02) | 3. [端到端执行生命周期](#sec-03) | 4. [核心能力与安全不变量](#sec-04) | 5. [目标用户画像与可发现性](#sec-05) | 6. [安装与前置条件](#sec-06) | 7. [配置与客户端设置](#sec-07) | 8. [工具概览（50 个工具）](#sec-08) | 9. [对比矩阵与替代方案](#sec-09) | 10. [工具前缀与命名约定](#sec-10) | 11. [治理与运行时不变量](#sec-11) | 12. [安全架构与工具风险](#sec-12) | 13. [测试、质量门禁与验证](#sec-13) | 14. [变更日志与版本控制](#sec-14) | 15. [一级 SBOM 与第三方许可证](#sec-15) | 16. [历史与演进](#sec-16) | 17. [ellmos-ai 生态系统与合作伙伴矩阵](#sec-17) | 18. [法定声明（德国民法典第 521 条）与责任免责声明](#sec-18)
+> 1. [概述](#sec-01) | 2. [系统架构](#sec-02) | 3. [端到端执行生命周期](#sec-03) | 4. [核心能力与安全不变量](#sec-04) | 5. [目标用户画像与可发现性](#sec-05) | 6. [安装与前置条件](#sec-06) | 7. [配置与客户端设置](#sec-07) | 8. [工具概览（50 个工具）](#sec-08) | 9. [特性一览](#sec-09) | 10. [工具前缀与命名约定](#sec-10) | 11. [治理与运行时不变量](#sec-11) | 12. [安全架构与工具风险](#sec-12) | 13. [测试、质量门禁与验证](#sec-13) | 14. [变更日志与版本控制](#sec-14) | 15. [一级 SBOM 与第三方许可证](#sec-15) | 16. [历史与演进](#sec-16) | 17. [ellmos-ai 生态系统与合作伙伴矩阵](#sec-17) | 18. [法定声明（德国民法典第 521 条）与责任免责声明](#sec-18)
 >
 > | 直接链接：[🛡️ 安全政策](SECURITY.md) • [🤝 贡献指南](CONTRIBUTING.md) • [⚖️ 第三方许可证](THIRD_PARTY_LICENSES.md) • [📄 纯文本 SBOM](THIRD_PARTY_LICENSES.txt) • [🤖 LLM 上下文（llms.txt）](llms.txt) • [📋 标准声明](NOTICE) |
 
@@ -248,7 +244,7 @@ FileCommander 专为四类核心用户画像而构建并经过验证:开发者�
   - 本地 stdio 传输,严格零遥测且零开放网络监听端口。
   - 显式出站网络出口,严格限制为调用方主动调用的 `fc_web_fetch`(默认阻止内部/私有 IP)。
   - 在搜索摘录中自动屏蔽机密信息与 Bearer 令牌(`INV-MASK-06`)。
-  - 严格的非特权用户执行(`INV-PROC-09`),以及具有约束力的 48 小时漏洞响应 SLA(`security@open-bricks.org`、`security@ellmos.ai`)。
+  - 严格的非特权用户执行(`INV-PROC-09`),以及目标 48 小时漏洞响应 SLA(`kontakt@lukas-geiger-ai.de`)。
 
 ### [PERSONA-04] 企业平台架构师与数据管道开发人员
 - **概述:** 解决方案架构师与数据工程师,负责集成本地文件、规范化异构配置格式、校验加密哈希并生成报告。
@@ -258,12 +254,6 @@ FileCommander 专为四类核心用户画像而构建并经过验证:开发者�
   - 跨 7 种结构化格式(`fc_convert_format`:JSON、YAML、TOML、XML、CSV、INI、TOON)的无损声明式转换。
   - 用于自愈流水线的内置文件修复引擎(`fc_fix_encoding`、`fc_fix_json`、`fc_cleanup_file`)。
   - 加密校验和(`fc_checksum`:SHA-256、SHA-512、MD5、SHA-1)以及 Markdown 到 PDF/HTML 的渲染(`fc_md_to_pdf`、`fc_md_to_html`)。
-
-### 高意图搜索查询与可发现性入口
-
-- **主要搜索查询:** `ellmos-filecommander-mcp`、`FileCommander MCP`、`filesystem MCP server`、`multi-file content search MCP`、`safe delete MCP`、`async file search MCP`、`process management MCP`、`Markdown PDF MCP`。
-- **机器可读元数据:** 面向 AI 代理的结构化上下文维护于 [`llms.txt`](llms.txt)、[`server.json`](server.json) 与 [`glama.json`](glama.json)。
-- **合规与署名:** 已对照 [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) 与 [`NOTICE`](NOTICE) 进行校验。
 
 ---
 
@@ -459,22 +449,20 @@ npm run build
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
-## 对比矩阵与替代方案
+## 特性一览
 
-FileCommander 将文件系统操作、有界搜索、进程控制、数据修复、格式转换和文档渲染整合到单一的统一 MCP 接口中。下面是在 10 个关键操作维度上与标准替代方案的架构对比:
-
-| 操作维度 | ellmos FileCommander MCP（50 个工具） | 官方 Filesystem MCP（`@modelcontextprotocol/server-filesystem`） | Desktop Commander MCP | 直接宿主 Shell（`bash` / PowerShell） | 临时脚本与云 API |
-|-----------------------|:-----------------------------------:|:------------------------------------------------------------------:|:---------------------:|:---------------------------------------:|:---------------------------:|
-| **工具广度与范围** `[INV-PROC-09]` | **跨 6 个领域的 50 个统一工具** | 约 11 个基础文件 I/O 工具 | 约 15 个工具（文件 + 进程） | 不受限制的 CLI 命令 | 零散的定制脚本 |
-| **安全删除与恢复** `[INV-SAFE-02]` | **原生操作系统回收站 / 废纸篓**（`fc_safe_delete`，安全模式） | 仅支持永久删除（`unlink`） | 仅支持永久删除 | 不可逆 `rm -rf` / `Remove-Item` | 自定义回收站实现 |
-| **云锁定与同步韧性** `[INV-LOCK-03]` | **自动回退**（复制 + SHA-256 校验 + 在 EPERM/EBUSY 时解除链接） | 遇到锁定文件或重解析点时失败 | 遇到锁定文件时失败 | 失败或无限期阻塞 | 同步冲突 / 冲突副本 |
-| **有界搜索与密钥脱敏** `[INV-SRCH-05 / INV-MASK-06]` | **有界搜索**（最多 50 个文件、10 MB，自动脱敏 API 令牌） | 仅目录遍历（不支持内容正则） | 无界正则搜索 | 无界 `grep`（会将密钥泄露到上下文中） | 不带脱敏的自定义正则 |
-| **异步长时间运行搜索** `[INV-SRCH-05]` | **基于令牌分页的后台扫描**（`fc_start_search`） | 仅同步（会阻塞代理） | 仅同步 | 后台作业控制（`&`） | 轮询循环 / 缓慢的网络调用 |
-| **交互式 REPL 与会话控制** `[INV-REPL-08]` | **带循环缓冲区的有状态 REPL**（Node、Python、Shell） | 不支持 | 基础终端会话 | 原始子进程（存在僵尸进程风险） | 复杂的 IPC 管道 |
-| **自愈与数据修复** `[INV-DIAG-04]` | **内置** 乱码修复（27+ 种模式）与 JSON 修复 | 不支持 | 不支持 | 手动 `iconv` / `sed` 流水线 | 自定义错误恢复代码 |
-| **多格式转换** `[INV-PREV-07]` | **声明式转换**（JSON、YAML、TOML、XML、CSV、INI、TOON） | 不支持 | 不支持 | 需要外部 `jq` / `yq` / `xmlstarlet` | 第三方 Python 库 |
-| **文档与归档工具** `[INV-PREV-07]` | **内置** ZIP 生命周期、OCR（Tesseract）、Markdown 转 HTML/PDF | 不支持 | 通过桌面应用处理 Excel/PDF | 需要 `pandoc`、`zip`、`tesseract` | 零散的工具依赖 |
-| **治理与安全 SLA** `[INV-LOCAL-01 / INV-SLA-10]` | **本地 stdio**、零遥测、显式出站、具有约束力的 48 小时 SLA | 标准 stdio、社区 SLA | Stdio，遥测/日志未经审核 | 不受限制的提权与脚本注入风险 | 临时 SaaS 云暴露 |
+| 操作维度 | ellmos FileCommander MCP（50 个工具） |
+|-----------------------|:-----------------------------------:|
+| **工具广度与范围** `[INV-PROC-09]` | **跨 6 个领域的 50 个统一工具** |
+| **安全删除与恢复** `[INV-SAFE-02]` | **原生操作系统回收站 / 废纸篓**（`fc_safe_delete`，安全模式） |
+| **云锁定与同步韧性** `[INV-LOCK-03]` | **自动回退**（复制 + SHA-256 校验 + 在 EPERM/EBUSY 时解除链接） |
+| **有界搜索与密钥脱敏** `[INV-SRCH-05 / INV-MASK-06]` | **有界搜索**（最多 50 个文件、10 MB，自动脱敏 API 令牌） |
+| **异步长时间运行搜索** `[INV-SRCH-05]` | **基于令牌分页的后台扫描**（`fc_start_search`） |
+| **交互式 REPL 与会话控制** `[INV-REPL-08]` | **带循环缓冲区的有状态 REPL**（Node、Python、Shell） |
+| **自愈与数据修复** `[INV-DIAG-04]` | **内置** 乱码修复（27+ 种模式）与 JSON 修复 |
+| **多格式转换** `[INV-PREV-07]` | **声明式转换**（JSON、YAML、TOML、XML、CSV、INI、TOON） |
+| **文档与归档工具** `[INV-PREV-07]` | **内置** ZIP 生命周期、OCR（Tesseract）、Markdown 转 HTML/PDF |
+| **治理与安全 SLA** `[INV-LOCAL-01 / INV-SLA-10]` | **本地 stdio**、零遥测、显式出站、目标 48 小时 SLA |
 
 **主要差异点：**
 - 唯一具备**可恢复删除**（回收站 / 废纸篓）和全局**安全模式**的 MCP 服务器
@@ -509,7 +497,7 @@ FileCommander 将文件系统操作、有界搜索、进程控制、数据修复
 | **INV-PREV-07** | **有界内联预览与安全打开** | `fc_preview_file` 以元数据优先,并设有严格的 1 MiB 内联内容上限;`fc_open_path` 通过shell 安全的操作系统启动器调用默认应用程序。 | 安全检查远程与本地文件,避免界面冻结与负载膨胀。 |
 | **INV-REPL-08** | **交互式 REPL 与会话隔离** | 有状态交互会话(`fc_start_session`、`fc_send_input`、`fc_read_output`)采用有界循环环形缓冲区。 | 支持多轮 REPL 调试,同时防止僵尸进程堆积。 |
 | **INV-PROC-09** | **非特权、非提权执行** | 完全以标准非特权用户模式执行;从不请求或要求管理员提权或 root 权限。 | 攻击面最小;严格遵循最小权限原则。 |
-| **INV-SLA-10** | **48 小时安全响应与 5 日分诊 SLA** | 正式的漏洞承诺,提供多渠道联系方式(`security@open-bricks.org`、`security@ellmos.ai`)。 | 可预测的、适用于企业的事件响应与分诊生命周期。 |
+| **INV-SLA-10** | **48 小时安全响应与 5 日分诊 SLA** | 公开的漏洞响应目标,提供多渠道联系方式(`kontakt@lukas-geiger-ai.de`)。 | 可预测的、适用于企业的事件响应与分诊生命周期。 |
 
 ---
 
@@ -659,8 +647,8 @@ npm install -g ellmos-filecommander-mcp
 
 使用风险自负。不提供维护承诺、可用性保证，也不保证无缺陷或适用于特定用途。
 
-安全相关事件与漏洞将根据具有约束力的 **48 小时响应 SLA**，通过 `security@open-bricks.org` 和 `security@ellmos.ai` 接收，并在 5 个工作日内完成正式分级处理。
+安全相关事件与漏洞将根据目标 **48 小时响应 SLA**，通过 `kontakt@lukas-geiger-ai.de` 接收，并在 5 个工作日内完成正式分级处理。
 
 This project is an unpaid open-source donation under German law (§§ 516 et seq. BGB). Liability is strictly limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer applies complementarily. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed.
 
-Security incidents and vulnerabilities are handled under a binding **48-hour response SLA** via `security@open-bricks.org` and `security@ellmos.ai` with formal triage within 5 business days.
+Security incidents and vulnerabilities are handled under a targeted **48-hour response SLA** via `kontakt@lukas-geiger-ai.de` with formal triage within 5 business days.

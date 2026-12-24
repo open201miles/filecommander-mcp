@@ -15,19 +15,15 @@ Die README-Navigation listet die in diesem Repository verfügbaren Dokumentation
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-übersicht)
-[![Tests](https://img.shields.io/badge/tests-326%20passed%20(255%20vitest%20%2B%2071%20i18n)-brightgreen.svg)](#entwicklung)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
-[![Security: 48h SLA](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-papierkorb%20%7C%20trash-blue.svg)](#warum-filecommander)
 [![Notice](https://img.shields.io/badge/NOTICE-open--bricks%20umbrella-blue.svg)](NOTICE)
 [![Security: RunAsInvoker](https://img.shields.io/badge/security-unprivileged%20RunAsInvoker-green.svg)](SECURITY.md)
-[![SBOM: Audited](https://img.shields.io/badge/SBOM-Level%201%20audited-success.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM: Plain Text](https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--11--15-blue.svg)](llms.txt)
-[![Verified](https://img.shields.io/badge/verified-2026--11--15-blue.svg)](llms.txt)
 
 > **Schnellnavigation:**
-> 1. [Überblick](#sec-01) | 2. [Systemarchitektur](#sec-02) | 3. [End-to-End Ausführungszyklus](#sec-03) | 4. [Kernfähigkeiten & Sicherheitsinvarianten](#sec-04) | 5. [Zielgruppen & Auffindbarkeit](#sec-05) | 6. [Installation & Voraussetzungen](#sec-06) | 7. [Konfiguration & Client-Einrichtung](#sec-07) | 8. [Tools-Übersicht (50 Tools)](#sec-08) | 9. [Vergleichsmatrix & Alternativen](#sec-09) | 10. [Tool-Präfix & Namenskonvention](#sec-10) | 11. [Governance & Laufzeit-Invarianten](#sec-11) | 12. [Sicherheitsarchitektur & Risiken](#sec-12) | 13. [Entwicklung, Tests & Verifikation](#sec-13) | 14. [Changelog & Versionierung](#sec-14) | 15. [Level 1 SBOM & Drittanbieter-Lizenzen](#sec-15) | 16. [Historie & Evolution](#sec-16) | 17. [ellmos-ai Ökosystem & Partnermatrix](#sec-17) | 18. [Gesetzlicher Hinweis (§ 521 BGB) & Haftung](#sec-18)
+> 1. [Überblick](#sec-01) | 2. [Systemarchitektur](#sec-02) | 3. [End-to-End Ausführungszyklus](#sec-03) | 4. [Kernfähigkeiten & Sicherheitsinvarianten](#sec-04) | 5. [Zielgruppen & Auffindbarkeit](#sec-05) | 6. [Installation & Voraussetzungen](#sec-06) | 7. [Konfiguration & Client-Einrichtung](#sec-07) | 8. [Tools-Übersicht (50 Tools)](#sec-08) | 9. [Eigenschaften im Überblick](#sec-09) | 10. [Tool-Präfix & Namenskonvention](#sec-10) | 11. [Governance & Laufzeit-Invarianten](#sec-11) | 12. [Sicherheitsarchitektur & Risiken](#sec-12) | 13. [Entwicklung, Tests & Verifikation](#sec-13) | 14. [Changelog & Versionierung](#sec-14) | 15. [Level 1 SBOM & Drittanbieter-Lizenzen](#sec-15) | 16. [Historie & Evolution](#sec-16) | 17. [ellmos-ai Ökosystem & Partnermatrix](#sec-17) | 18. [Gesetzlicher Hinweis (§ 521 BGB) & Haftung](#sec-18)
 >
 > | Direkte Referenzen: [🛡️ Sicherheitsrichtlinie](SECURITY.md) • [🤝 Mitwirken](CONTRIBUTING.md) • [📜 Verhaltenskodex](CODE_OF_CONDUCT.md) • [⚖️ Drittanbieter-Lizenzen](THIRD_PARTY_LICENSES.md) • [📄 Level 1 SBOM Text](THIRD_PARTY_LICENSES.txt) • [🤖 LLM-Kontext (llms.txt)](llms.txt) • [📋 Kanonischer Hinweis](NOTICE) |
 
@@ -256,7 +252,7 @@ FileCommander ist für vier zentrale Entwickler-, Agenten- und Betriebs-Zielgrup
   - Lokaler stdio-Transport mit null Telemetrie und null offenen Netzwerk-Ports.
   - Expliziter Egress ausschließlich bei Client-Aufruf von `fc_web_fetch` (private/interne IP-Adressen standardmäßig blockiert).
   - Automatische Geheimnis- und Bearer-Token-Schwärzung in Suchergebnissen (`INV-MASK-06`).
-  - Strikte unprivilegierte Benutzer-Ausführung (`INV-PROC-09`) und verbindliche 48h-Sicherheits-SLA (`security@open-bricks.org`, `security@ellmos.ai`).
+  - Strikte unprivilegierte Benutzer-Ausführung (`INV-PROC-09`) und angestrebte 48h-Sicherheits-SLA (`kontakt@lukas-geiger-ai.de`).
 
 ### [PERSONA-04] Enterprise-Plattform-Architekten & Daten-Pipeline-Entwickler
 - **Profil:** Software-Architekten und Dateningenieure, die heterogene Datenformate vereinheitlichen, Archivintegrität sichern und automatisierte Berichte erzeugen.
@@ -266,12 +262,6 @@ FileCommander ist für vier zentrale Entwickler-, Agenten- und Betriebs-Zielgrup
   - Verlustfreie 7-Format-Transformation (`fc_convert_format`: JSON, YAML, TOML, XML, CSV, INI, TOON).
   - Integrierte Dateireparatur-Engines (`fc_fix_encoding`, `fc_fix_json`, `fc_cleanup_file`) für selbstheilende Pipelines.
   - Kryptografische Hash-Prüfungen (`fc_checksum`: SHA-256, SHA-512, MD5, SHA-1) und Markdown-zu-PDF/HTML-Export (`fc_md_to_pdf`, `fc_md_to_html`).
-
-### High-Intent-Suchbegriffe & Auffindbarkeit
-
-- **Primäre Suchbegriffe:** `ellmos-filecommander-mcp`, `FileCommander MCP`, `filesystem MCP server`, `multi-file content search MCP`, `safe delete MCP`, `async file search MCP`, `process management MCP`, `Markdown PDF MCP`.
-- **Maschinenlesbare Metadaten:** Strukturierter Kontext für KI-Agenten wird in [`llms.txt`](llms.txt), [`server.json`](server.json) und [`glama.json`](glama.json) gepflegt.
-- **Compliance & Attribution:** Geprüft gemäß [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) und [`NOTICE`](NOTICE).
 
 ---
 
@@ -519,22 +509,20 @@ Der Server kommuniziert über **stdio transport**. Verweisen Sie Ihren MCP-Clien
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
-## Vergleichsmatrix & Alternativen
+## Eigenschaften im Überblick
 
-FileCommander vereint Dateisystem-Manipulation, begrenzte Suche, Prozesssteuerung, Datenreparatur, Formatkonvertierung und Dokumenten-Rendering in einer einzigen einheitlichen MCP-Schnittstelle. Die folgende Architekturmatrix stellt FileCommander gängigen Alternativen über 10 zentrale operationale Dimensionen gegenüber:
-
-| Operationale Dimension | ellmos FileCommander MCP (50 Tools) | Offizielles Filesystem MCP (`@modelcontextprotocol/server-filesystem`) | Desktop Commander MCP | Direkte Host-Shell (`bash` / PowerShell) | Ad-Hoc-Skripte & Cloud-APIs |
-|------------------------|:-----------------------------------:|:---------------------------------------------------------------------:|:---------------------:|:---------------------------------------:|:---------------------------:|
-| **Werkzeug-Breite & Umfang** [INV-PROC-09] | **50 einheitliche Tools** in 6 Domänen | ~11 Basis-Datei-Tools | ~15 Tools (Datei + Prozess) | Unbegrenzte CLI-Befehle | Fragmentierte Einzellösungen |
-| **Sicheres Löschen & Recovery** [INV-SAFE-02] | **Nativer Papierkorb** (`fc_safe_delete`, Sicherheitsmodus) | Nur permanente Löschung (`unlink`) | Nur permanente Löschung | Irreversibles `rm -rf` / `Remove-Item` | Eigene Papierkorb-Routinen |
-| **Cloud-Lock- & Sync-Resilienz** [INV-LOCK-03] | **Automatischer Fallback** (Kopieren + SHA-256 + Löschen bei EPERM) | Schlägt bei gesperrten Dateien fehl | Schlägt bei Sperren fehl | Bricht ab oder blockiert | Synchronisationskonflikte |
-| **Begrenzte Suche & Token-Schwärzung** [INV-SRCH-05 / INV-MASK-06] | **Begrenzte Suche** (max 50 Dateien, 10 MB, Auto-Token-Schwärzung) | Nur Verzeichnisauflistung | Unbegrenzte Regex-Suche | Unbegrenztes `grep` (Gefahr von Token-Leaks) | Eigene Regex ohne Maskierung |
-| **Asynchrone Hintergrundsuche** [INV-SRCH-05] | **Token-paginierte Hintergrundscans** (`fc_start_search`) | Nur synchron (blockiert Agenten) | Nur synchron | Hintergrundjobs (`&`) | Polling-Schleifen |
-| **Interaktive REPL & Sitzungssteuerung** [INV-REPL-08] | **Zustandsbehaftete REPLs** (Node, Python, Shell) mit Ringpuffer | Nicht unterstützt | Einfache Terminalsitzungen | Rohe Subprozesse (Zombie-Risiko) | Komplexe IPC-Pipes |
-| **Selbstheilung & Datenreparatur** [INV-DIAG-04] | **Integrierter** Mojibake-Fix (27+ Muster) & JSON-Reparatur | Nicht unterstützt | Nicht unterstützt | Manuelle `iconv`- / `sed`-Pipelines | Eigener Reparaturcode |
-| **Multi-Format-Transformation** [INV-PREV-07] | **Deklarative Konvertierung** (JSON, YAML, TOML, XML, CSV, INI, TOON) | Nicht unterstützt | Nicht unterstützt | Erfordert externe `jq` / `yq` CLI-Tools | Externe Python-Pakete |
-| **Dokument- & Archiv-Werkzeuge** [INV-PREV-07] | **Integriert:** ZIP, OCR (Tesseract), Markdown zu HTML/PDF | Nicht unterstützt | Excel/PDF über Desktop-App | Erfordert `pandoc`, `zip`, `tesseract` | Fragmentierte Bibliotheken |
-| **Governance & Sicherheits-SLAs** [INV-LOCAL-01 / INV-SLA-10] | **Lokales stdio**, null Telemetrie, expliziter Egress, 48h SLA | Standard-stdio, Community-SLA | Stdio ohne formale SLA | Uneingeschränktes Ausführungsrisiko | Ad-hoc Cloud-Datenabfluss |
+| Operationale Dimension | ellmos FileCommander MCP (50 Tools) |
+|------------------------|:-----------------------------------:|
+| **Werkzeug-Breite & Umfang** [INV-PROC-09] | **50 einheitliche Tools** in 6 Domänen |
+| **Sicheres Löschen & Recovery** [INV-SAFE-02] | **Nativer Papierkorb** (`fc_safe_delete`, Sicherheitsmodus) |
+| **Cloud-Lock- & Sync-Resilienz** [INV-LOCK-03] | **Automatischer Fallback** (Kopieren + SHA-256 + Löschen bei EPERM) |
+| **Begrenzte Suche & Token-Schwärzung** [INV-SRCH-05 / INV-MASK-06] | **Begrenzte Suche** (max 50 Dateien, 10 MB, Auto-Token-Schwärzung) |
+| **Asynchrone Hintergrundsuche** [INV-SRCH-05] | **Token-paginierte Hintergrundscans** (`fc_start_search`) |
+| **Interaktive REPL & Sitzungssteuerung** [INV-REPL-08] | **Zustandsbehaftete REPLs** (Node, Python, Shell) mit Ringpuffer |
+| **Selbstheilung & Datenreparatur** [INV-DIAG-04] | **Integrierter** Mojibake-Fix (27+ Muster) & JSON-Reparatur |
+| **Multi-Format-Transformation** [INV-PREV-07] | **Deklarative Konvertierung** (JSON, YAML, TOML, XML, CSV, INI, TOON) |
+| **Dokument- & Archiv-Werkzeuge** [INV-PREV-07] | **Integriert:** ZIP, OCR (Tesseract), Markdown zu HTML/PDF |
+| **Governance & Sicherheits-SLAs** [INV-LOCAL-01 / INV-SLA-10] | **Lokales stdio**, null Telemetrie, expliziter Egress, 48h SLA |
 
 **Wesentliche Differenzierungsmerkmale:**
 - Einziger MCP-Server mit **wiederherstellbarem Löschen** (Papierkorb / Trash) und globalem **Sicherheitsmodus**
@@ -569,7 +557,7 @@ Der Server erzwingt 10 strikte Laufzeit-Invarianten, die Sicherheit, Vorhersehba
 | **INV-PREV-07** | **Begrenzte Inline-Vorschau & Sicheres Öffnen** | `fc_preview_file` arbeitet metadatenbasiert mit striktem 1-MiB-Limit; `fc_open_path` nutzt sichere native Betriebssystem-Handler. | Sichere Dateivorschau ohne UI-Blockaden oder unkontrollierte Payloads. |
 | **INV-REPL-08** | **Interaktive REPL- & Sitzungsisolation** | Zustandsbehaftete Sitzungen (`fc_start_session`, `fc_send_input`, `fc_read_output`) nutzen begrenzte Ringpuffer. | Multiturn-Debugging ohne Gefahr akkumulierter Zombie-Prozesse. |
 | **INV-PROC-09** | **Unprivilegierter Non-Elevation-Betrieb** | Läuft vollständig im Standard-Benutzerkontext; benötigt niemals Administrator- oder Root-Rechte. | Minimale Angriffsfläche nach dem Prinzip der geringsten Rechte. |
-| **INV-SLA-10** | **48h Sicherheitsreaktion & 5-Tage-Triage-SLA** | Verbindliche Reaktions- und Triage-Zusage mit Multi-Channel-Sicherheitskontakten (`security@open-bricks.org`, `security@ellmos.ai`). | Zuverlässige Sicherheitsgovernance nach Open-Bricks-Standards. |
+| **INV-SLA-10** | **48h Sicherheitsreaktion & 5-Tage-Triage-SLA** | Angestrebte Reaktions- und Triage-Zeiten mit Multi-Channel-Sicherheitskontakten (`kontakt@lukas-geiger-ai.de`). | Zuverlässige Sicherheitsgovernance nach Open-Bricks-Standards. |
 
 ---
 
@@ -716,6 +704,6 @@ Unsere Partnerorganisation **[open-bricks](https://github.com/open-bricks)** und
 
 Dieses Projekt ist eine **unentgeltliche Open-Source-Schenkung** im Sinne der §§ 516 ff. BGB. Die Haftung des Urhebers ist gemäß **§ 521 BGB** auf **Vorsatz und grobe Fahrlässigkeit** beschränkt. Ergänzend gilt der Haftungsausschluss der MIT-Lizenz.
 
-Nutzung auf eigenes Risiko. Keine Wartungszusage, keine Verfügbarkeitsgarantie, keine Gewähr für Fehlerfreiheit oder Eignung für einen bestimmten Zweck. Sicherheitsvorfälle werden verbindlich innerhalb von **48 Stunden** über `security@open-bricks.org` und `security@ellmos.ai` gemäß unserer Sicherheitsrichtlinie bearbeitet.
+Nutzung auf eigenes Risiko. Keine Wartungszusage, keine Verfügbarkeitsgarantie, keine Gewähr für Fehlerfreiheit oder Eignung für einen bestimmten Zweck. Sicherheitsvorfälle werden möglichst innerhalb von **48 Stunden** über `kontakt@lukas-geiger-ai.de` gemäß unserer Sicherheitsrichtlinie bearbeitet.
 
-This project is an unpaid open-source donation. Liability is limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer also applies. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed. Security reports receive a binding 48-hour SLA response via `security@open-bricks.org` and `security@ellmos.ai`.
+This project is an unpaid open-source donation. Liability is limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer also applies. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed. Security reports receive a targeted 48-hour SLA response via `kontakt@lukas-geiger-ai.de`.

@@ -22,7 +22,7 @@ All contributions must strictly adhere to our core architectural invariants:
 7. **Bounded Inline Preview & Safe Open (`INV-PREV-07`)**: Metadata-first remote inspection via `fc_preview_file` with an explicit 1 MiB inline content boundary; shell-safe operating system default application launching via `fc_open_path`.
 8. **Interactive REPL & Session Isolation (`INV-REPL-08`)**: Stateful interactive sessions (`fc_start_session`, `fc_send_input`, `fc_read_output`) employ bounded circular ring buffers to prevent memory exhaustion and zombie process leaks.
 9. **Unprivileged Non-Elevation Execution (`INV-PROC-09`)**: Operates strictly in standard user mode (`RunAsInvoker`). Zero administrative elevation, root rights, or UAC prompts are required.
-10. **Security Response SLA (`INV-SLA-10`)**: Binding 48-hour initial response SLA, 5-business-day triage assessment, and 30-calendar-day remediation window via `security@open-bricks.org` and `security@ellmos.ai`.
+10. **Security Response SLA (`INV-SLA-10`)**: Targeted 48-hour initial response SLA, 5-business-day triage assessment, and 30-calendar-day remediation window via `kontakt@lukas-geiger-ai.de`.
 
 ### 2. Plan D Local Development Workflow
 
@@ -80,7 +80,7 @@ Alle Beiträge müssen unsere verbindlichen Kern-Invarianten strikt einhalten:
 7. **Begrenzte Inline-Vorschau & Sicheres Öffnen (`INV-PREV-07`)**: Metadaten-zentrierte Inspektion via `fc_preview_file` mit strikter 1-MiB-Inline-Grenze; sicheres Starten der Standardanwendung über `fc_open_path`.
 8. **Interaktive REPL & Sitzungs-Isolation (`INV-REPL-08`)**: Stateful interaktive Sitzungen (`fc_start_session`, `fc_send_input`, `fc_read_output`) nutzen begrenzte Ringpuffer zur Vermeidung von Speichererschöpfung und Prozesslecks.
 9. **Unprivilegierter Non-Elevation-Betrieb (`INV-PROC-09`)**: Betrieb ausschließlich im Standard-Benutzermodus (`RunAsInvoker`). Es sind keinerlei Administratorrechte, Root-Rechte oder UAC-Prompts erforderlich.
-10. **Sicherheits-Response SLA (`INV-SLA-10`)**: Verbindliche 48-Stunden-Erstantwortgarantie, 5-Werktage-Triage-Bewertung und 30-Kalendertage-Behebungsfenster über `security@open-bricks.org` und `security@ellmos.ai`.
+10. **Sicherheits-Response SLA (`INV-SLA-10`)**: Angestrebte 48-Stunden-Erstantwortfrist, 5-Werktage-Triage-Bewertung und 30-Kalendertage-Behebungsfenster über `kontakt@lukas-geiger-ai.de`.
 
 ### 2. Plan D Lokaler Entwicklungsworkflow
 

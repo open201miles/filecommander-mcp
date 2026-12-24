@@ -16,22 +16,18 @@
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
-[![Tests](https://img.shields.io/badge/tests-326%20passed%20(255%20vitest%20%2B%2071%20i18n)-brightgreen.svg)](#testing)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
-[![Security: 48h SLA](https://img.shields.io/badge/security-48h%20SLA-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
 [![Unprivileged RunAsInvoker](https://img.shields.io/badge/security-unprivileged%20%7C%20RunAsInvoker-blue.svg)](SECURITY.md)
-[![Third-Party Audited](https://img.shields.io/badge/third--party-audited%20%7C%20100%25%20permissive-brightgreen.svg)](THIRD_PARTY_LICENSES.md)
 [![Level 1 SBOM: Plain Text](https://img.shields.io/badge/Level%201%20SBOM-Plain%20Text-blue.svg)](THIRD_PARTY_LICENSES.txt)
 [![ellmos-ai](https://img.shields.io/badge/organization-ellmos--ai-purple.svg)](https://github.com/ellmos-ai)
 [![open-bricks](https://img.shields.io/badge/ecosystem-open--bricks-blue.svg)](https://github.com/open-bricks)
 [![Discovery: llms.txt](https://img.shields.io/badge/discovery-llms.txt-blue.svg)](llms.txt)
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--10--03-blue.svg)](llms.txt)
-[![Verified](https://img.shields.io/badge/verified-2026--10--03-blue.svg)](llms.txt)
 
 > **التنقل السريع:**
-> 1. [نظرة عامة](#sec-01) | 2. [بنية النظام](#sec-02) | 3. [دورة حياة التنفيذ من البداية إلى النهاية](#sec-03) | 4. [القدرات الأساسية وثوابت الأمان](#sec-04) | 5. [الشخصيات المستهدفة وقابلية الاكتشاف](#sec-05) | 6. [التثبيت والمتطلبات الأساسية](#sec-06) | 7. [الإعداد والتكوين للعميل](#sec-07) | 8. [نظرة عامة على الأدوات (50 أداة)](#sec-08) | 9. [المصفوفة المقارنة والبدائل](#sec-09) | 10. [بادئة الأدوات واتفاقية التسمية](#sec-10) | 11. [الحوكمة وثوابت وقت التشغيل](#sec-11) | 12. [بنية الأمان ومخاطر الأدوات](#sec-12) | 13. [الاختبار وبوابات الجودة والتحقق](#sec-13) | 14. [سجل التغييرات والإصدارات](#sec-14) | 15. [قائمة SBOM من المستوى 1 وتراخيص الطرف الثالث](#sec-15) | 16. [التاريخ والتطور](#sec-16) | 17. [منظومة ellmos-ai ومصفوفة الشركاء](#sec-17) | 18. [الإشعار القانوني (§ 521 BGB) وإخلاء المسؤولية](#sec-18)
+> 1. [نظرة عامة](#sec-01) | 2. [بنية النظام](#sec-02) | 3. [دورة حياة التنفيذ من البداية إلى النهاية](#sec-03) | 4. [القدرات الأساسية وثوابت الأمان](#sec-04) | 5. [الشخصيات المستهدفة وقابلية الاكتشاف](#sec-05) | 6. [التثبيت والمتطلبات الأساسية](#sec-06) | 7. [الإعداد والتكوين للعميل](#sec-07) | 8. [نظرة عامة على الأدوات (50 أداة)](#sec-08) | 9. [الخصائص في لمحة](#sec-09) | 10. [بادئة الأدوات واتفاقية التسمية](#sec-10) | 11. [الحوكمة وثوابت وقت التشغيل](#sec-11) | 12. [بنية الأمان ومخاطر الأدوات](#sec-12) | 13. [الاختبار وبوابات الجودة والتحقق](#sec-13) | 14. [سجل التغييرات والإصدارات](#sec-14) | 15. [قائمة SBOM من المستوى 1 وتراخيص الطرف الثالث](#sec-15) | 16. [التاريخ والتطور](#sec-16) | 17. [منظومة ellmos-ai ومصفوفة الشركاء](#sec-17) | 18. [الإشعار القانوني (§ 521 BGB) وإخلاء المسؤولية](#sec-18)
 >
 > | مراجع مباشرة: [🛡️ سياسة الأمان](SECURITY.md) • [🤝 المساهمة](CONTRIBUTING.md) • [⚖️ تراخيص الطرف الثالث](THIRD_PARTY_LICENSES.md) • [📄 قائمة SBOM بنص عادي](THIRD_PARTY_LICENSES.txt) • [🤖 سياق LLM (llms.txt)](llms.txt) • [📋 الإشعار المعتمد](NOTICE) |
 
@@ -248,7 +244,7 @@ sequenceDiagram
   - نقل stdio محلي بصفر قياس عن بُعد تمامًا وصفر منافذ استماع شبكية مفتوحة.
   - خروج شبكي صادر صريح مقتصر تمامًا على `fc_web_fetch` الذي يستدعيه المتصل (العناوين الداخلية/الخاصة محظورة افتراضيًا).
   - إخفاء تلقائي للأسرار ورموز Bearer في مقتطفات البحث (`INV-MASK-06`).
-  - تنفيذ صارم بمستخدم غير مميز (`INV-PROC-09`) واتفاقية مستوى خدمة ملزمة للاستجابة للثغرات خلال 48 ساعة (`security@open-bricks.org` و`security@ellmos.ai`).
+  - تنفيذ صارم بمستخدم غير مميز (`INV-PROC-09`) واتفاقية مستوى خدمة مستهدفة للاستجابة للثغرات خلال 48 ساعة (`kontakt@lukas-geiger-ai.de`).
 
 ### [PERSONA-04] مهندسو المنصات المؤسسية ومطورو خطوط البيانات
 - **الملف التعريفي:** مهندسو حلول ومهندسو بيانات يدمجون الملفات المحلية، ويوحّدون صيغ الإعداد غير المتجانسة، ويتحققون من تجزئات التشفير، ويولّدون التقارير.
@@ -459,22 +455,20 @@ npm run build
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
-## المصفوفة المقارنة والبدائل
+## الخصائص في لمحة
 
-يجمع FileCommander بين معالجة نظام الملفات، والبحث المحدود، والتحكم في العمليات، وإصلاح البيانات، وتحويل التنسيقات، وعرض المستندات في واجهة MCP موحدة. فيما يلي مقارنة معمارية بالبدائل القياسية عبر 10 أبعاد تشغيلية رئيسية:
-
-| معيار التشغيل | ellmos FileCommander MCP (50 أداة) | Official Filesystem MCP (`@modelcontextprotocol/server-filesystem`) | Desktop Commander MCP | الصدفة المباشرة للمضيف (`bash` / PowerShell) | النصوص المخصصة وواجهات برمجة السحابة |
-|-----------------------|:-----------------------------------:|:------------------------------------------------------------------:|:---------------------:|:---------------------------------------:|:---------------------------:|
-| **اتساع الأدوات ونطاقها** `[INV-PROC-09]` | **50 أداة موحدة** عبر 6 مجالات | ~11 أداة أساسية لإدخال الملفات وإخراجها | ~15 أداة (ملفات + عمليات) | أوامر CLI غير مقيدة | نصوص مجزأة مصممة خصيصًا |
-| **الحذف الآمن والاستعادة** `[INV-SAFE-02]` | **سلة المحذوفات / المهملات الأصلية لنظام التشغيل** (`fc_safe_delete`، وضع الأمان) | حذف دائم فقط (`unlink`) | حذف دائم فقط | `rm -rf` / `Remove-Item` غير قابل للتراجع | تطبيقات سلة مهملات مخصصة |
-| **مرونة القفل السحابي والمزامنة** `[INV-LOCK-03]` | **تراجع تلقائي** (نسخ + التحقق عبر SHA-256 + فك الربط عند EPERM/EBUSY) | يفشل مع الملفات المقفلة ونقاط إعادة التحليل | يفشل مع الملفات المقفلة | يفشل أو يُحجب إلى أجل غير مسمى | تعارض المزامنة / نسخ التعارض |
-| **البحث المحدود وتنقيح الأسرار** `[INV-SRCH-05 / INV-MASK-06]` | **بحث محدود** (50 ملفًا كحد أقصى، و10 ميغابايت، وتنقيح تلقائي لرموز واجهات البرمجة) | اجتياز الدليل فقط (بدون تعبير نمطي للمحتوى) | بحث بتعبير نمطي غير محدود | `grep` غير محدود (يسرّب الأسرار في السياق) | تعبير نمطي مخصص بدون تنقيح |
-| **البحث الطويل غير المتزامن** `[INV-SRCH-05]` | **عمليات بحث خلفية مقسّمة إلى صفحات بالرموز** (`fc_start_search`) | متزامن فقط (يحجب الوكيل) | متزامن فقط | التحكم في المهام الخلفية (`&`) | حلقات استطلاع / استدعاءات شبكة بطيئة |
-| **جلسات REPL التفاعلية والتحكم بالجلسة** `[INV-REPL-08]` | **جلسات REPL مستمرة الحالة** (Node وPython وShell) مع مخازن دائرية | غير مدعوم | جلسات طرفية أساسية | عمليات فرعية خام (خطر العمليات الزومبي) | توصيل IPC معقد |
-| **الإصلاح الذاتي وإصلاح البيانات** `[INV-DIAG-04]` | **مدمج**: إصلاح Mojibake (أكثر من 27 نمطًا) وإصلاح JSON | غير مدعوم | غير مدعوم | `iconv` / `sed` يدوي ضمن خط المعالجة | كود مخصص لاستعادة الأخطاء |
-| **التحويل متعدد الصيغ** `[INV-PREV-07]` | **تحويل تصريحي** (JSON وYAML وTOML وXML وCSV وINI وTOON) | غير مدعوم | غير مدعوم | يتطلب `jq` / `yq` / `xmlstarlet` خارجية | مكتبات Python من طرف ثالث |
-| **أدوات المستندات والأرشيف** `[INV-PREV-07]` | **مدمجة**: دورة حياة ملفات ZIP، والتعرف الضوئي على الحروف (Tesseract)، وتحويل Markdown إلى HTML/PDF | غير مدعوم | ملفات Excel/PDF عبر التطبيق المكتبي | يتطلب `pandoc` و`zip` و`tesseract` | تبعيات أدوات مجزأة |
-| **اتفاقيات مستوى الخدمة للحوكمة والأمان** `[INV-LOCAL-01 / INV-SLA-10]` | **stdio محلي**، وصفر قياس عن بُعد، وخروج صريح للشبكة، واتفاقية مستوى خدمة ملزمة خلال 48 ساعة | stdio قياسي، واتفاقية مستوى خدمة مجتمعية | stdio، وقياس/سجلات عن بُعد غير مدققة | رفع صلاحيات غير مقيد ومخاطر حقن النصوص البرمجية | تعرض سحابي لخدمات SaaS مخصصة |
+| معيار التشغيل | ellmos FileCommander MCP (50 أداة) |
+|-----------------------|:-----------------------------------:|
+| **اتساع الأدوات ونطاقها** `[INV-PROC-09]` | **50 أداة موحدة** عبر 6 مجالات |
+| **الحذف الآمن والاستعادة** `[INV-SAFE-02]` | **سلة المحذوفات / المهملات الأصلية لنظام التشغيل** (`fc_safe_delete`، وضع الأمان) |
+| **مرونة القفل السحابي والمزامنة** `[INV-LOCK-03]` | **تراجع تلقائي** (نسخ + التحقق عبر SHA-256 + فك الربط عند EPERM/EBUSY) |
+| **البحث المحدود وتنقيح الأسرار** `[INV-SRCH-05 / INV-MASK-06]` | **بحث محدود** (50 ملفًا كحد أقصى، و10 ميغابايت، وتنقيح تلقائي لرموز واجهات البرمجة) |
+| **البحث الطويل غير المتزامن** `[INV-SRCH-05]` | **عمليات بحث خلفية مقسّمة إلى صفحات بالرموز** (`fc_start_search`) |
+| **جلسات REPL التفاعلية والتحكم بالجلسة** `[INV-REPL-08]` | **جلسات REPL مستمرة الحالة** (Node وPython وShell) مع مخازن دائرية |
+| **الإصلاح الذاتي وإصلاح البيانات** `[INV-DIAG-04]` | **مدمج**: إصلاح Mojibake (أكثر من 27 نمطًا) وإصلاح JSON |
+| **التحويل متعدد الصيغ** `[INV-PREV-07]` | **تحويل تصريحي** (JSON وYAML وTOML وXML وCSV وINI وTOON) |
+| **أدوات المستندات والأرشيف** `[INV-PREV-07]` | **مدمجة**: دورة حياة ملفات ZIP، والتعرف الضوئي على الحروف (Tesseract)، وتحويل Markdown إلى HTML/PDF |
+| **اتفاقيات مستوى الخدمة للحوكمة والأمان** `[INV-LOCAL-01 / INV-SLA-10]` | **stdio محلي**، وصفر قياس عن بُعد، وخروج صريح للشبكة، واتفاقية مستوى خدمة مستهدفة خلال 48 ساعة |
 
 **الفروق الرئيسية:**
 - الخادم الوحيد الذي يتيح **الحذف القابل للاسترداد** (سلة المحذوفات / المهملات) و**وضع الأمان** العام
@@ -509,7 +503,7 @@ npm run build
 | **INV-PREV-07** | **المعاينة المضمّنة المحدودة والفتح الآمن** | تعتمد `fc_preview_file` على البيانات الوصفية أولاً مع سقف صارم للمحتوى المضمّن قدره 1 ميبيبايت؛ ويستدعي `fc_open_path` التطبيق الافتراضي عبر مشغّلات نظام تشغيل آمنة للصدفة. | فحص آمن للملفات البعيدة والمحلية دون تجمّد الواجهة أو تضخّم الحمولة. |
 | **INV-REPL-08** | **حلقة REPL التفاعلية وعزل الجلسات** | تستخدم الجلسات التفاعلية ذات الحالة (`fc_start_session` و`fc_send_input` و`fc_read_output`) مخازن حلقية دائرية محدودة. | يمكّن من تصحيح الأخطاء عبر REPL متعدد الأدوار مع منع تراكم العمليات الزومبية. |
 | **INV-PROC-09** | **التنفيذ غير المميّز دون رفع الصلاحيات** | يُنفَّذ بالكامل في وضع المستخدم العادي غير المميّز؛ ولا يطلب أبداً صلاحيات المسؤول أو الجذر ولا يتطلبها. | سطح هجوم أدنى؛ وإلتزام صارم بمبدأ أقل الصلاحيات. |
-| **INV-SLA-10** | **اتفاقية مستوى الخدمة للاستجابة الأمنية خلال 48 ساعة والفرز خلال 5 أيام** | التزام رسمي بمعالجة الثغرات مع جهات اتصال متعددة القنوات (`security@open-bricks.org`، `security@ellmos.ai`). | استجابة للحوادث ودورة فرز متوقعة وجاهزة للمؤسسات. |
+| **INV-SLA-10** | **اتفاقية مستوى الخدمة للاستجابة الأمنية خلال 48 ساعة والفرز خلال 5 أيام** | هدف معلن للاستجابة للثغرات مع جهات اتصال متعددة القنوات (`kontakt@lukas-geiger-ai.de`). | استجابة للحوادث ودورة فرز متوقعة وجاهزة للمؤسسات. |
 
 ---
 
@@ -663,8 +657,8 @@ npm install -g ellmos-filecommander-mcp
 
 الاستخدام على مسؤوليتك الخاصة. لا توجد التزامات صيانة، ولا ضمان للتوفر، ولا ضمان لخلوه من الأخطاء أو ملاءمته لغرض محدد.
 
-تُستقبل الحوادث والثغرات الأمنية ذات الصلة عبر **اتفاقية مستوى الخدمة الملزمة لمدة 48 ساعة** عبر `security@open-bricks.org` و`security@ellmos.ai`، وتُفرز رسمياً خلال 5 أيام عمل.
+تُستقبل الحوادث والثغرات الأمنية ذات الصلة عبر **اتفاقية مستوى الخدمة المستهدفة لمدة 48 ساعة** عبر `kontakt@lukas-geiger-ai.de`، وتُفرز رسمياً خلال 5 أيام عمل.
 
 This project is an unpaid open-source donation under German law (§§ 516 et seq. BGB). Liability is strictly limited to intent and gross negligence (§ 521 German Civil Code). The MIT license disclaimer applies complementarily. Use at your own risk. No warranty, no maintenance guarantee, no fitness-for-purpose assumed.
 
-Security incidents and vulnerabilities are handled under a binding **48-hour response SLA** via `security@open-bricks.org` and `security@ellmos.ai` with formal triage within 5 business days.
+Security incidents and vulnerabilities are handled under a targeted **48-hour response SLA** via `kontakt@lukas-geiger-ai.de` with formal triage within 5 business days.

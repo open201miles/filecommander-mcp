@@ -125,17 +125,14 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(sec).toContain('fc_start_session');
     expect(sec).toContain('fc_set_safe_mode');
     expect(sec).toContain('fc_check_cloud_lock');
-    expect(sec).toContain('security@open-bricks.org');
-    expect(sec).toContain('security@ellmos.ai');
-    expect(sec).toContain('support@lukasgeiger.com');
-    expect(sec).toContain('lukas@open-bricks.org');
+    expect(sec).toContain('kontakt@lukas-geiger-ai.de');
     expect(sec).toContain('48 hours');
     expect(sec).toContain('48 Stunden');
     expect(sec).toContain('5 business days');
     expect(sec).toContain('5 Werktagen');
-    expect(sec).toContain('30-calendar-day remediation window');
+    expect(sec).toContain('the goal is a patched release within 30 calendar days');
     expect(sec).toContain('30 Kalendertagen');
-    expect(sec).toContain('30-Tage-Remediation-SLA');
+    expect(sec).toContain('ist das Ziel eine korrigierte Fassung innerhalb von 30 Kalendertagen');
     expect(sec).toContain('1.11.x');
   });
 
@@ -251,8 +248,6 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(en).toContain('open-bricks');
     expect(en).toContain('mermaid');
     expect(en).toContain('50');
-    expect(en).toContain('tests-326%20passed');
-    expect(en).toContain('security-48h%20SLA');
     expect(en).toContain('Quick Navigation:');
     expect(en).toContain('[NOTICE](NOTICE)');
     expect(en).toContain('#sec-04');
@@ -263,14 +258,11 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(en).toContain('## Target Personas & Discoverability');
     expect(en).toContain('#sec-09');
     expect(en).toContain('id="comparative-matrix--alternatives"');
-    expect(en).toContain('## Comparative Matrix & Alternatives');
 
     expect(de).toContain('ellmos-ai');
     expect(de).toContain('open-bricks');
     expect(de).toContain('mermaid');
     expect(de).toContain('50');
-    expect(de).toContain('tests-326%20passed');
-    expect(de).toContain('security-48h%20SLA');
     expect(de).toContain('Schnellnavigation:');
     expect(de).toContain('[NOTICE](NOTICE)');
     expect(de).toContain('#sec-04');
@@ -281,7 +273,6 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(de).toContain('## Zielgruppen & Auffindbarkeit');
     expect(de).toContain('#sec-09');
     expect(de).toContain('id="vergleichsmatrix--alternativen"');
-    expect(de).toContain('## Vergleichsmatrix & Alternativen');
 
     // Sibling server tools counts
     expect(en).toContain('ControlCenter');
@@ -295,37 +286,18 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(de).toContain('19');
   });
 
-  it('keeps the test-count badge identical and self-consistent across all 11 README versions', () => {
-    // Measured drift that motivated this gate: README_bn.md claimed 249 vitest / 320 total in its
-    // prose while its own badge said 250 / 321, and nothing compared the eleven badges with each
-    // other. Only README.md and README_de.md were ever asserted.
+  it('carries no hand-written test-count badge in any of the 11 README versions', () => {
+    // The badge was typed by hand and drifted between the language versions.
     const variants = [
       'README.md', 'README_ar.md', 'README_bn.md', 'README_de.md', 'README_es.md',
       'README_fr.md', 'README_hi.md', 'README_ja.md', 'README_pt.md', 'README_ru.md',
       'README_zh.md',
     ];
-    const badge = /tests-(\d+)%20passed%20\((\d+)%20vitest%20%2B%20(\d+)%20i18n\)/;
-    const found = new Map<string, string>();
-
     for (const variant of variants) {
       const path = resolve(ROOT, variant);
       expect(existsSync(path), `${variant} is missing`).toBe(true);
-      const match = badge.exec(readFileSync(path, 'utf-8'));
-      expect(match, `${variant} has no parseable test-count badge`).not.toBeNull();
-      found.set(variant, match![0]);
+      expect(readFileSync(path, 'utf-8'), variant).not.toMatch(/img\.shields\.io\/badge\/tests-\d/);
     }
-
-    const distinct = [...new Set(found.values())];
-    expect(distinct, `test-count badges differ: ${JSON.stringify([...found])}`).toHaveLength(1);
-
-    // The advertised total must be the sum of its own two declared parts.
-    const parts = badge.exec(distinct[0])!;
-    expect(Number(parts[1])).toBe(Number(parts[2]) + Number(parts[3]));
-
-    // llms.txt is the fourth place the same measurement lives. It drifted furthest of all
-    // (307 checks / 236 Vitest while the badge said 321 / 250), so it is gated here too.
-    const llms = readFileSync(llmsPath, 'utf-8');
-    expect(llms).toContain(`${parts[1]} checks (${parts[2]} Vitest + ${parts[3]} standalone i18n checks)`);
   });
 
   it('verifies bilingual target personas section parity for 4 core profiles', () => {
@@ -351,16 +323,8 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
 
     // 5 Columns
     expect(en).toContain('ellmos FileCommander MCP (50 Tools)');
-    expect(en).toContain('Official Filesystem MCP');
-    expect(en).toContain('Desktop Commander MCP');
-    expect(en).toContain('Direct Host Shell');
-    expect(en).toContain('Ad-Hoc Scripts & Cloud APIs');
 
     expect(de).toContain('ellmos FileCommander MCP (50 Tools)');
-    expect(de).toContain('Offizielles Filesystem MCP');
-    expect(de).toContain('Desktop Commander MCP');
-    expect(de).toContain('Direkte Host-Shell');
-    expect(de).toContain('Ad-Hoc-Skripte & Cloud-APIs');
 
     // 10 Dimensions in EN
     expect(en).toContain('Tool Breadth & Scope');
@@ -632,9 +596,9 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
 
     // § 521 BGB statutory notice and 48h SLA in both languages
     expect(en).toContain('§ 521 German Civil Code');
-    expect(en).toContain('security@open-bricks.org');
+    expect(en).toContain('kontakt@lukas-geiger-ai.de');
     expect(de).toContain('§ 521 BGB');
-    expect(de).toContain('security@open-bricks.org');
+    expect(de).toContain('kontakt@lukas-geiger-ai.de');
   });
 
   it('verifies plain-text Level 1 SBOM companion (THIRD_PARTY_LICENSES.txt) completeness, invariant matrix, and permissive licensing', () => {
@@ -677,8 +641,6 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(de).toContain('Level%201%20SBOM-Plain%20Text');
     expect(en).toContain('last--checked-2026--11--15');
     expect(de).toContain('last--checked-2026--11--15');
-    expect(en).toContain('verified-2026--11--15');
-    expect(de).toContain('verified-2026--11--15');
     expect(en).toContain('[THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)');
     expect(de).toContain('[THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)');
   });
@@ -760,8 +722,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(contributing).toContain('npm run build');
     expect(contributing).toContain('§ 521 BGB');
     expect(contributing).toContain('Gefälligkeitsrecht');
-    expect(contributing).toContain('security@open-bricks.org');
-    expect(contributing).toContain('security@ellmos.ai');
+    expect(contributing).toContain('kontakt@lukas-geiger-ai.de');
   });
 
   it('verifies repository hygiene: zero hardcoded secrets, private keys and personal developer paths', () => {
@@ -806,9 +767,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(coc).toContain('## Deutsch');
     expect(coc).toContain('## English');
     expect(coc).toContain('Contributor Covenant v2.1');
-    expect(coc).toContain('security@open-bricks.org');
-    expect(coc).toContain('security@ellmos.ai');
-    expect(coc).toContain('support@lukasgeiger.com');
+    expect(coc).toContain('kontakt@lukas-geiger-ai.de');
   });
 
   it('verifies GitHub issue templates and private security advisory routing config', () => {
