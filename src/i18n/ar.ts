@@ -178,6 +178,29 @@ export const ar: Translations = {
     labelISO: "ISO",
     labelTimezone: "المنطقة الزمنية",
   },
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `حدك الزمني (${name})`,
+    running: (name, clock) => `\u23F3 ${name}: المتبقي ${clock}`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name}: متوقف مؤقتًا، المتبقي ${clock}`,
+    expired: (name) => `\u23F0 ${name}: انتهى الوقت`,
+    stopped: (name) => `\u2705 تمت إزالة العد التنازلي: ${name}`,
+    none: `لا يوجد عد تنازلي.`,
+    thisSession: `هذه الجلسة`,
+    fixedLimit: `حد ثابت`,
+    startNeeds: `\u274C يتطلب start كلاً من name و duration.`,
+    errors: {
+      unknown: (subject) => `\u274C لا يوجد عد تنازلي بالمعرّف ${subject}`,
+      unreadable: (subject) => `\u274C تعذرت قراءة ملف العد التنازلي: ${subject}`,
+      fixed: (subject) => `\u274C العد التنازلي ${subject} حد ثابت ينتهي في كل الأحوال، ولا يمكن تغييره.`,
+      state: (subject) => `\u274C حالة العد التنازلي ${subject} لا تسمح بذلك.`,
+      duration: (subject) => `\u274C مدة غير معروفة: ${subject}. أمثلة: 90s و5m و1h30m و5:00 (بحد أقصى 366 يومًا).`,
+      text: () => `\u274C يجب أن يكون كل من name و owner في سطر واحد لا يتجاوز 200 حرف.`,
+      folder: (subject) => `\u274C يجب أن يكون COUNTDOWN_DIR مسارًا مطلقًا: ${subject}`,
+      idNeeded: () => `\u274C لم يبدأ أي عد تنازلي هنا. يرجى تحديد id.`,
+    },
+  },
+
   fc_read_multiple_files: {
     notFound: "غير موجود",
     isDirectory: "هو دليل",

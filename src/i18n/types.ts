@@ -2,6 +2,8 @@
  * i18n type definitions for BACH FileCommander MCP Server
  */
 
+import type { CountdownErrorCode } from '../countdown.js';
+
 export interface Translations {
   // ==================== Common ====================
   common: {
@@ -223,6 +225,20 @@ export interface Translations {
     labelWeekday: string;
     labelISO: string;
     labelTimezone: string;
+  };
+
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name: string) => string;
+    running: (name: string, clock: string) => string;
+    paused: (name: string, clock: string) => string;
+    expired: (name: string) => string;
+    stopped: (name: string) => string;
+    none: string;
+    thisSession: string;
+    fixedLimit: string;
+    startNeeds: string;
+    errors: Record<CountdownErrorCode, (subject: string) => string>;
   };
 
   // ==================== fc_read_multiple_files ====================

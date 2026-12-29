@@ -200,6 +200,29 @@ export const es: Translations = {
     labelTimezone: 'Zona horaria',
   },
 
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `Tu límite de tiempo (${name})`,
+    running: (name, clock) => `\u23F3 ${name}: quedan ${clock}`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name}: en pausa, quedan ${clock}`,
+    expired: (name) => `\u23F0 ${name}: tiempo agotado`,
+    stopped: (name) => `\u2705 Cuenta atrás eliminada: ${name}`,
+    none: `No hay cuentas atrás.`,
+    thisSession: `esta sesión`,
+    fixedLimit: `límite fijo`,
+    startNeeds: `\u274C start necesita name y duration.`,
+    errors: {
+      unknown: (subject) => `\u274C No hay ninguna cuenta atrás con el id ${subject}`,
+      unreadable: (subject) => `\u274C No se puede leer el archivo de la cuenta atrás: ${subject}`,
+      fixed: (subject) => `\u274C La cuenta atrás ${subject} es un límite fijo que termina de todos modos. No se puede cambiar.`,
+      state: (subject) => `\u274C La cuenta atrás ${subject} no está en el estado adecuado para esto.`,
+      duration: (subject) => `\u274C Duración desconocida: ${subject}. Ejemplos: 90s, 5m, 1h30m, 5:00 (366 días como máximo).`,
+      text: () => `\u274C name y owner deben ocupar una sola línea de 200 caracteres como máximo.`,
+      folder: (subject) => `\u274C COUNTDOWN_DIR debe ser una ruta absoluta: ${subject}`,
+      idNeeded: () => `\u274C Aquí no se ha iniciado ninguna cuenta atrás. Indique un id.`,
+    },
+  },
+
   fc_read_multiple_files: {
     notFound: 'No encontrado',
     isDirectory: 'Es un directorio',

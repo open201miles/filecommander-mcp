@@ -178,6 +178,29 @@ export const fr: Translations = {
     labelISO: "ISO",
     labelTimezone: "Fuseau horaire",
   },
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `Votre limite de temps (${name})`,
+    running: (name, clock) => `\u23F3 ${name} : il reste ${clock}`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name} : en pause, il reste ${clock}`,
+    expired: (name) => `\u23F0 ${name} : temps écoulé`,
+    stopped: (name) => `\u2705 Compte à rebours supprimé : ${name}`,
+    none: `Aucun compte à rebours.`,
+    thisSession: `cette session`,
+    fixedLimit: `limite fixe`,
+    startNeeds: `\u274C start nécessite name et duration.`,
+    errors: {
+      unknown: (subject) => `\u274C Aucun compte à rebours avec l'id ${subject}`,
+      unreadable: (subject) => `\u274C Fichier de compte à rebours illisible : ${subject}`,
+      fixed: (subject) => `\u274C Le compte à rebours ${subject} est une limite fixe qui se termine de toute façon. Il ne peut pas être modifié.`,
+      state: (subject) => `\u274C Le compte à rebours ${subject} n'est pas dans l'état requis.`,
+      duration: (subject) => `\u274C Durée inconnue : ${subject}. Exemples : 90s, 5m, 1h30m, 5:00 (366 jours au maximum).`,
+      text: () => `\u274C name et owner doivent tenir sur une ligne de 200 caractères au maximum.`,
+      folder: (subject) => `\u274C COUNTDOWN_DIR doit être un chemin absolu : ${subject}`,
+      idNeeded: () => `\u274C Aucun compte à rebours n'a été démarré ici. Veuillez indiquer un id.`,
+    },
+  },
+
   fc_read_multiple_files: {
     notFound: "Non trouvé",
     isDirectory: "Est un répertoire",

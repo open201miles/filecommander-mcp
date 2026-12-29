@@ -178,6 +178,29 @@ export const pt: Translations = {
     labelISO: "ISO",
     labelTimezone: "Fuso horário",
   },
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `Seu limite de tempo (${name})`,
+    running: (name, clock) => `\u23F3 ${name}: faltam ${clock}`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name}: em pausa, faltam ${clock}`,
+    expired: (name) => `\u23F0 ${name}: tempo esgotado`,
+    stopped: (name) => `\u2705 Contagem regressiva removida: ${name}`,
+    none: `Nenhuma contagem regressiva.`,
+    thisSession: `esta sessão`,
+    fixedLimit: `limite fixo`,
+    startNeeds: `\u274C start precisa de name e duration.`,
+    errors: {
+      unknown: (subject) => `\u274C Nenhuma contagem regressiva com o id ${subject}`,
+      unreadable: (subject) => `\u274C Arquivo da contagem regressiva ilegível: ${subject}`,
+      fixed: (subject) => `\u274C A contagem regressiva ${subject} é um limite fixo que termina de qualquer forma. Não pode ser alterada.`,
+      state: (subject) => `\u274C A contagem regressiva ${subject} não está no estado adequado para isso.`,
+      duration: (subject) => `\u274C Duração desconhecida: ${subject}. Exemplos: 90s, 5m, 1h30m, 5:00 (no máximo 366 dias).`,
+      text: () => `\u274C name e owner devem ter uma única linha de no máximo 200 caracteres.`,
+      folder: (subject) => `\u274C COUNTDOWN_DIR deve ser um caminho absoluto: ${subject}`,
+      idNeeded: () => `\u274C Nenhuma contagem regressiva foi iniciada aqui. Informe um id.`,
+    },
+  },
+
   fc_read_multiple_files: {
     notFound: "Não encontrado",
     isDirectory: "É um diretório",

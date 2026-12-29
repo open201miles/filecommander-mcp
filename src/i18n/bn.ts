@@ -178,6 +178,29 @@ export const bn: Translations = {
     labelISO: "ISO",
     labelTimezone: "টাইমজোন",
   },
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `আপনার সময়সীমা (${name})`,
+    running: (name, clock) => `\u23F3 ${name}: বাকি ${clock}`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name}: বিরতিতে, বাকি ${clock}`,
+    expired: (name) => `\u23F0 ${name}: সময় শেষ`,
+    stopped: (name) => `\u2705 কাউন্টডাউন সরানো হয়েছে: ${name}`,
+    none: `কোনো কাউন্টডাউন নেই।`,
+    thisSession: `এই সেশন`,
+    fixedLimit: `নির্দিষ্ট সীমা`,
+    startNeeds: `\u274C start-এর জন্য name ও duration প্রয়োজন।`,
+    errors: {
+      unknown: (subject) => `\u274C id ${subject} সহ কোনো কাউন্টডাউন নেই`,
+      unreadable: (subject) => `\u274C কাউন্টডাউন ফাইল পড়া যাচ্ছে না: ${subject}`,
+      fixed: (subject) => `\u274C কাউন্টডাউন ${subject} একটি নির্দিষ্ট সীমা, যা যেকোনোভাবেই শেষ হবে। এটি পরিবর্তন করা যায় না।`,
+      state: (subject) => `\u274C কাউন্টডাউন ${subject}-এর বর্তমান অবস্থায় এটি করা যায় না।`,
+      duration: (subject) => `\u274C অজানা সময়কাল: ${subject}। উদাহরণ: 90s, 5m, 1h30m, 5:00 (সর্বোচ্চ 366 দিন)।`,
+      text: () => `\u274C name ও owner অবশ্যই এক লাইনে এবং সর্বোচ্চ 200 অক্ষরের হতে হবে।`,
+      folder: (subject) => `\u274C COUNTDOWN_DIR অবশ্যই একটি পরম পথ হতে হবে: ${subject}`,
+      idNeeded: () => `\u274C এখানে কোনো কাউন্টডাউন শুরু করা হয়নি। অনুগ্রহ করে একটি id দিন।`,
+    },
+  },
+
   fc_read_multiple_files: {
     notFound: "পাওয়া যায়নি",
     isDirectory: "এটি একটি ডিরেক্টরি",

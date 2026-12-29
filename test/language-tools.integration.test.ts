@@ -40,9 +40,9 @@ describe("language tools over real stdio MCP transport", () => {
     await client?.close();
   });
 
-  it("lists exactly 50 tools and the complete language/open-path/preview contracts", async () => {
+  it("lists exactly 51 tools and the complete language/open-path/preview contracts", async () => {
     const listed = await client.listTools();
-    expect(listed.tools).toHaveLength(50);
+    expect(listed.tools).toHaveLength(51);
 
     const getLanguageTool = listed.tools.find((tool) => tool.name === "fc_get_language");
     expect(getLanguageTool).toBeDefined();

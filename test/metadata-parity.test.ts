@@ -54,14 +54,14 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(srcIndex).toContain(`* @version ${pkg.version}`);
   });
 
-  it('manifests correctly reflect 50 tools and standard transport', () => {
+  it('manifests correctly reflect 51 tools and standard transport', () => {
     const glama = JSON.parse(readFileSync(glamaPath, 'utf-8'));
     const server = JSON.parse(readFileSync(serverPath, 'utf-8'));
     const pkg = JSON.parse(readFileSync(pkgPath, 'utf-8'));
 
-    expect(glama.tools.count).toBe(50);
+    expect(glama.tools.count).toBe(51);
     expect(server.packages[0].transport.type).toBe('stdio');
-    expect(pkg.description).toContain('50 tools');
+    expect(pkg.description).toContain('51 tools');
   });
 
   it('server.json description fits the MCP registry limit of 100 characters', () => {
@@ -92,9 +92,9 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
   it('llms.txt is synchronized with 2026-11-15 and accurate ecosystem tools', () => {
     const llms = readFileSync(llmsPath, 'utf-8');
     expect(llms).toContain('## Last-checked: 2026-11-15');
-    expect(llms).toContain('326 checks (255 Vitest + 71 standalone i18n checks)');
+    expect(llms).toContain('385 checks (313 Vitest + 72 standalone i18n checks)');
     expect(llms).toContain('CODE_OF_CONDUCT.md');
-    expect(llms).toContain('50 tools');
+    expect(llms).toContain('51 tools');
     expect(llms).toContain('fc_preview_file');
     expect(llms).toContain('fc_search_content');
     expect(llms).toContain('safe-delete');
@@ -247,7 +247,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(en).toContain('ellmos-ai');
     expect(en).toContain('open-bricks');
     expect(en).toContain('mermaid');
-    expect(en).toContain('50');
+    expect(en).toContain('51');
     expect(en).toContain('Quick Navigation:');
     expect(en).toContain('[NOTICE](NOTICE)');
     expect(en).toContain('#sec-04');
@@ -262,7 +262,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(de).toContain('ellmos-ai');
     expect(de).toContain('open-bricks');
     expect(de).toContain('mermaid');
-    expect(de).toContain('50');
+    expect(de).toContain('51');
     expect(de).toContain('Schnellnavigation:');
     expect(de).toContain('[NOTICE](NOTICE)');
     expect(de).toContain('#sec-04');
@@ -322,9 +322,9 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     const de = readFileSync(readmeDePath, 'utf-8');
 
     // 5 Columns
-    expect(en).toContain('ellmos FileCommander MCP (50 Tools)');
+    expect(en).toContain('ellmos FileCommander MCP (51 Tools)');
 
-    expect(de).toContain('ellmos FileCommander MCP (50 Tools)');
+    expect(de).toContain('ellmos FileCommander MCP (51 Tools)');
 
     // 10 Dimensions in EN
     expect(en).toContain('Tool Breadth & Scope');

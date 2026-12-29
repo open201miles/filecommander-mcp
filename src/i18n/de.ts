@@ -223,6 +223,29 @@ export const de: Translations = {
     labelTimezone: 'Zeitzone',
   },
 
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `Deine Zeitgrenze (${name})`,
+    running: (name, clock) => `\u23F3 ${name}: noch ${clock}`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name}: angehalten, noch ${clock}`,
+    expired: (name) => `\u23F0 ${name}: Zeit abgelaufen`,
+    stopped: (name) => `\u2705 Countdown entfernt: ${name}`,
+    none: `Keine Countdowns.`,
+    thisSession: `diese Sitzung`,
+    fixedLimit: `feste Grenze`,
+    startNeeds: `\u274C start braucht name und duration.`,
+    errors: {
+      unknown: (subject) => `\u274C Kein Countdown mit der id ${subject}`,
+      unreadable: (subject) => `\u274C Countdown-Datei ist nicht lesbar: ${subject}`,
+      fixed: (subject) => `\u274C Countdown ${subject} ist eine feste Grenze, die ohnehin endet. Er lässt sich nicht ändern.`,
+      state: (subject) => `\u274C Countdown ${subject} ist dafür nicht im passenden Zustand.`,
+      duration: (subject) => `\u274C Unbekannte Dauer: ${subject}. Beispiele: 90s, 5m, 1h30m, 5:00 (höchstens 366 Tage).`,
+      text: () => `\u274C name und owner müssen einzeilig sein und dürfen höchstens 200 Zeichen haben.`,
+      folder: (subject) => `\u274C COUNTDOWN_DIR muss ein absoluter Pfad sein: ${subject}`,
+      idNeeded: () => `\u274C Hier wurde kein Countdown gestartet. Bitte eine id angeben.`,
+    },
+  },
+
   // ==================== fc_read_multiple_files ====================
   fc_read_multiple_files: {
     notFound: 'Nicht gefunden',

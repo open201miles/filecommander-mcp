@@ -200,6 +200,29 @@ export const ja: Translations = {
     labelTimezone: 'タイムゾーン',
   },
 
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `あなたの制限時間（${name}）`,
+    running: (name, clock) => `\u23F3 ${name}：残り ${clock}`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name}：一時停止中、残り ${clock}`,
+    expired: (name) => `\u23F0 ${name}：時間切れ`,
+    stopped: (name) => `\u2705 カウントダウンを削除しました：${name}`,
+    none: `カウントダウンはありません。`,
+    thisSession: `このセッション`,
+    fixedLimit: `固定の期限`,
+    startNeeds: `\u274C start には name と duration が必要です。`,
+    errors: {
+      unknown: (subject) => `\u274C id ${subject} のカウントダウンはありません`,
+      unreadable: (subject) => `\u274C カウントダウンのファイルを読み取れません：${subject}`,
+      fixed: (subject) => `\u274C カウントダウン ${subject} は必ず終了する固定の期限です。変更できません。`,
+      state: (subject) => `\u274C カウントダウン ${subject} の現在の状態ではこの操作はできません。`,
+      duration: (subject) => `\u274C 不明な時間指定です：${subject}。例：90s、5m、1h30m、5:00（最長 366 日）。`,
+      text: () => `\u274C name と owner は 200 文字以内の 1 行で指定してください。`,
+      folder: (subject) => `\u274C COUNTDOWN_DIR は絶対パスで指定してください：${subject}`,
+      idNeeded: () => `\u274C ここで開始したカウントダウンはありません。id を指定してください。`,
+    },
+  },
+
   fc_read_multiple_files: {
     notFound: '見つかりません',
     isDirectory: 'ディレクトリです',

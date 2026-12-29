@@ -200,6 +200,29 @@ export const zh: Translations = {
     labelTimezone: '时区',
   },
 
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `你的时限（${name}）`,
+    running: (name, clock) => `\u23F3 ${name}：剩余 ${clock}`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name}：已暂停，剩余 ${clock}`,
+    expired: (name) => `\u23F0 ${name}：时间到`,
+    stopped: (name) => `\u2705 已删除倒计时：${name}`,
+    none: `没有倒计时。`,
+    thisSession: `本会话`,
+    fixedLimit: `固定时限`,
+    startNeeds: `\u274C start 需要 name 和 duration。`,
+    errors: {
+      unknown: (subject) => `\u274C 没有 id 为 ${subject} 的倒计时`,
+      unreadable: (subject) => `\u274C 无法读取倒计时文件：${subject}`,
+      fixed: (subject) => `\u274C 倒计时 ${subject} 是固定时限，到时必定结束，无法更改。`,
+      state: (subject) => `\u274C 倒计时 ${subject} 当前的状态不允许此操作。`,
+      duration: (subject) => `\u274C 无法识别的时长：${subject}。示例：90s、5m、1h30m、5:00（最长 366 天）。`,
+      text: () => `\u274C name 和 owner 必须为单行，且不超过 200 个字符。`,
+      folder: (subject) => `\u274C COUNTDOWN_DIR 必须是绝对路径：${subject}`,
+      idNeeded: () => `\u274C 此处尚未启动倒计时。请提供 id。`,
+    },
+  },
+
   fc_read_multiple_files: {
     notFound: '未找到',
     isDirectory: '是目录',

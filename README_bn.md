@@ -15,7 +15,7 @@ README নেভিগেশনে এই রিপোজিটরিতে উ�
 [![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
-[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
+[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-51-blueviolet.svg)](#tools-overview)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -27,13 +27,13 @@ README নেভিগেশনে এই রিপোজিটরিতে উ�
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--10--03-blue.svg)](llms.txt)
 
 > **দ্রুত নেভিগেশন:**
-> 1. [ওভারভিউ](#sec-01) | 2. [সিস্টেম আর্কিটেকচার](#sec-02) | 3. [এন্ড-টু-এন্ড এক্সিকিউশন লাইফসাইকেল](#sec-03) | 4. [কোর ক্ষমতা ও নিরাপত্তা ইনভেরিয়েন্ট](#sec-04) | 5. [লক্ষ্য পার্সোনা ও আবিষ্কারযোগ্যতা](#sec-05) | 6. [ইনস্টলেশন ও পূর্বশর্ত](#sec-06) | 7. [কনফিগারেশন ও ক্লায়েন্ট সেটআপ](#sec-07) | 8. [টুলস ওভারভিউ (50টি টুল)](#sec-08) | 9. [এক নজরে বৈশিষ্ট্য](#sec-09) | 10. [টুল প্রিফিক্স ও নামকরণ নিয়ম](#sec-10) | 11. [শাসন ও রানটাইম ইনভেরিয়েন্ট](#sec-11) | 12. [নিরাপত্তা আর্কিটেকচার ও টুল ঝুঁকি](#sec-12) | 13. [টেস্টিং, কোয়ালিটি গেট ও যাচাইকরণ](#sec-13) | 14. [চেঞ্জলগ ও ভার্সনিং](#sec-14) | 15. [লেভেল ১ SBOM ও তৃতীয় পক্ষের লাইসেন্স](#sec-15) | 16. [ইতিহাস ও বিবর্তন](#sec-16) | 17. [ellmos-ai ইকোসিস্টেম ও পার্টনার ম্যাট্রিক্স](#sec-17) | 18. [বিধিবদ্ধ নোটিশ (§ 521 BGB) ও দায়মুক্তি](#sec-18)
+> 1. [ওভারভিউ](#sec-01) | 2. [সিস্টেম আর্কিটেকচার](#sec-02) | 3. [এন্ড-টু-এন্ড এক্সিকিউশন লাইফসাইকেল](#sec-03) | 4. [কোর ক্ষমতা ও নিরাপত্তা ইনভেরিয়েন্ট](#sec-04) | 5. [লক্ষ্য পার্সোনা ও আবিষ্কারযোগ্যতা](#sec-05) | 6. [ইনস্টলেশন ও পূর্বশর্ত](#sec-06) | 7. [কনফিগারেশন ও ক্লায়েন্ট সেটআপ](#sec-07) | 8. [টুলস ওভারভিউ (51টি টুল)](#sec-08) | 9. [এক নজরে বৈশিষ্ট্য](#sec-09) | 10. [টুল প্রিফিক্স ও নামকরণ নিয়ম](#sec-10) | 11. [শাসন ও রানটাইম ইনভেরিয়েন্ট](#sec-11) | 12. [নিরাপত্তা আর্কিটেকচার ও টুল ঝুঁকি](#sec-12) | 13. [টেস্টিং, কোয়ালিটি গেট ও যাচাইকরণ](#sec-13) | 14. [চেঞ্জলগ ও ভার্সনিং](#sec-14) | 15. [লেভেল ১ SBOM ও তৃতীয় পক্ষের লাইসেন্স](#sec-15) | 16. [ইতিহাস ও বিবর্তন](#sec-16) | 17. [ellmos-ai ইকোসিস্টেম ও পার্টনার ম্যাট্রিক্স](#sec-17) | 18. [বিধিবদ্ধ নোটিশ (§ 521 BGB) ও দায়মুক্তি](#sec-18)
 >
 > | সরাসরি রেফারেন্স: [🛡️ নিরাপত্তা নীতি](SECURITY.md) • [🤝 অবদান রাখা](CONTRIBUTING.md) • [⚖️ তৃতীয় পক্ষের লাইসেন্স](THIRD_PARTY_LICENSES.md) • [📄 প্লেইন টেক্সট SBOM](THIRD_PARTY_LICENSES.txt) • [🤖 LLM কনটেক্সট (llms.txt)](llms.txt) • [📋 ক্যানোনিকাল নোটিশ](NOTICE) |
 
 একটি ব্যাপক **Model Context Protocol (MCP) সার্ভার** যা AI সহকারীদের সম্পূর্ণ ফাইলসিস্টেম অ্যাক্সেস, সীমাবদ্ধ মাল্টি-ফাইল কনটেন্ট সার্চ, প্রসেস ম্যানেজমেন্ট, ইন্টারেকটিভ শেল সেশন এবং অ্যাসিঙ্ক ফাইলনেম সার্চ ক্ষমতা প্রদান করে।
 
-একটি একক সার্ভারে **50টি টুল** - স্থানীয় সিস্টেমের সাথে ইন্টারঅ্যাক্ট করতে একটি AI এজেন্টের যা যা প্রয়োজন, সবই।
+একটি একক সার্ভারে **51টি টুল** - স্থানীয় সিস্টেমের সাথে ইন্টারঅ্যাক্ট করতে একটি AI এজেন্টের যা যা প্রয়োজন, সবই।
 
 **আবিষ্কারের কীওয়ার্ড:** লোকাল ফাইলসিস্টেম MCP সার্ভার, মাল্টি-ফাইল কনটেন্ট সার্চ MCP, নিরাপদ ডিলিট MCP, Recycle Bin MCP সার্ভার, প্রসেস ম্যানেজমেন্ট MCP, ইন্টারেকটিভ শেল MCP, AI এজেন্টের জন্য অ্যাসিঙ্ক ফাইল সার্চ, ক্লাউড-লক-সেফ ফাইল অপারেশন, Markdown থেকে PDF MCP, OCR MCP সার্ভার, ZIP আর্কাইভ MCP।
 
@@ -41,7 +41,7 @@ README নেভিগেশনে এই রিপোজিটরিতে উ�
 
 > [!NOTE]
 > **AI এজেন্ট ও LLM ইন্টিগ্রেশনের জন্য:**
-> FileCommander স্ট্যান্ডার্ড stdio ট্রান্সপোর্টের মাধ্যমে অ্যাক্সেসযোগ্য **৫০টি বিশেষায়িত টুল** প্রদান করে। নেমস্পেস সংঘর্ষ এড়াতে সব টুলের নাম `fc_` প্রিফিক্স ব্যবহার করে। LLM-দের জন্য সংক্ষিপ্ত কনটেক্সট ও স্কিমা ওভারভিউ [`llms.txt`](llms.txt) ও [`server.json`](server.json)-এ পাওয়া যায়।
+> FileCommander স্ট্যান্ডার্ড stdio ট্রান্সপোর্টের মাধ্যমে অ্যাক্সেসযোগ্য **৫১টি বিশেষায়িত টুল** প্রদান করে। নেমস্পেস সংঘর্ষ এড়াতে সব টুলের নাম `fc_` প্রিফিক্স ব্যবহার করে। LLM-দের জন্য সংক্ষিপ্ত কনটেক্সট ও স্কিমা ওভারভিউ [`llms.txt`](llms.txt) ও [`server.json`](server.json)-এ পাওয়া যায়।
 
 ---
 
@@ -81,7 +81,7 @@ README নেভিগেশনে এই রিপোজিটরিতে উ�
 |   * Autonomous Agents   : Claude Code, OpenAI Codex, Antigravity / Gemini, Kimi, Cursor          |
 |   * Agent Frameworks    : AutoGen, CrewAI, LangChain, LlamaIndex, Custom Python / TS Clients    |
 |   * Transport Protocols : Model Context Protocol (MCP stdio), JSON-RPC 2.0 Framing               |
-|   * Tool Surface        : 50 Unified Specialized Tools (fc_* namespace collision isolation)       |
+|   * Tool Surface        : 51 Unified Specialized Tools (fc_* namespace collision isolation)       |
 |   * Schema Contract     : Stdio transport, dynamic runtime i18n parameter parsing (Zod validated)|
 +--------------------------------------------------------------------------------------------------+
 |                                                |                                                 |
@@ -132,13 +132,13 @@ flowchart TD
         Stdio["Stdio Transport (JSON-RPC)"]
     end
 
-    subgraph Core["ellmos FileCommander Engine (50 Tools)"]
+    subgraph Core["ellmos FileCommander Engine (51 Tools)"]
         FS["Filesystem Engine\n(15 tools: read, bounded preview, write, edit, safe-delete, cloud-lock safe)"]
         Search["Search Engine\n(6 tools: explicit content search plus 5 async filename-search tools)"]
         Proc["Process & REPL Sessions\n(10 tools: exec, default-app opening, background proc, interactive REPLs)"]
         Repair["Repair & Format Converter\n(9 tools: JSON fix, Mojibake fix, duplicates, format convert, checksum)"]
         Export["Export & Web Fetch\n(3 tools: Markdown->HTML/PDF, web_fetch)"]
-        Sys["System, Utilities & i18n\n(7 tools: OCR, ZIP, cloud-lock check, safe-mode, time, language set/get)"]
+        Sys["System, Utilities & i18n\n(8 tools: OCR, ZIP, cloud-lock check, safe-mode, time, countdown, language set/get)"]
     end
 
     Client -->|JSON-RPC| Stdio
@@ -250,7 +250,7 @@ FileCommander চারটি মূল ডেভেলপার, এজেন�
 - **প্রোফাইল:** স্থানীয় ফাইল ইন্টিগ্রেট করা, ভিন্নধর্মী কনফিগারেশন ফরম্যাট নরমালাইজ করা, ক্রিপ্টোগ্রাফিক হ্যাশ যাচাই করা এবং রিপোর্ট তৈরি করা সলিউশন আর্কিটেক্ট ও ডেটা ইঞ্জিনিয়ার।
 - **মূল পরিচালনাগত সমস্যাসমূহ:** ৪-৬টি ভিন্ন একক-উদ্দেশ্যের সার্ভার প্রয়োজন হওয়া MCP সার্ভার স্প্রল, টুল জুড়ে দূষিত UTF-8 বাইট সিকোয়েন্স (Mojibake), এবং আনুষ্ঠানিক পার্সিং স্ক্রিপ্ট।
 - **FileCommander সমাধান:**
-  - বহু-সার্ভার স্প্রল ও প্রসেস ওভারহেড দূর করে ৫০-টুলের সমন্বিত একক-সার্ভার ডেপ্লয়মেন্ট।
+  - বহু-সার্ভার স্প্রল ও প্রসেস ওভারহেড দূর করে ৫১-টুলের সমন্বিত একক-সার্ভার ডেপ্লয়মেন্ট।
   - ৭টি স্ট্রাকচার্ড ফরম্যাট জুড়ে লসলেস ডিক্লারেটিভ রূপান্তর (`fc_convert_format`: JSON, YAML, TOML, XML, CSV, INI, TOON)।
   - সেলফ-হিলিং পাইপলাইনের জন্য অন্তর্নির্মিত ফাইল মেরামত ইঞ্জিন (`fc_fix_encoding`, `fc_fix_json`, `fc_cleanup_file`)।
   - ক্রিপ্টোগ্রাফিক চেকসাম (`fc_checksum`: SHA-256, SHA-512, MD5, SHA-1) এবং Markdown থেকে PDF/HTML রেন্ডারিং (`fc_md_to_pdf`, `fc_md_to_html`)।
@@ -428,11 +428,12 @@ npm run build
 |------|-------------|
 | `fc_check_cloud_lock` | স্থির ক্লাউড-সিঙ্ক প্রসঙ্গ ও লক্ষ্য অবস্থা প্রতিবেদন করুন; প্রমাণ ছাড়া কখনও সক্রিয় লক দাবি করবেন না (Windows) |
 
-### সিস্টেম (৪টি সরঞ্জাম)
+### সিস্টেম (৫টি সরঞ্জাম)
 
 | সরঞ্জাম | বিবরণ |
 |------|-------------|
 | `fc_get_time` | টাইমজোন তথ্যসহ বর্তমান সিস্টেম সময় পান |
+| `fc_countdown` | কাউন্টডাউন শুরু, বিরতি ও বন্ধ করুন। যতক্ষণ এটি থাকে, প্রতিটি ফলাফলের শেষে বাকি সময় দেখানো হয় |
 | `fc_set_safe_mode` | নিরাপদ মোড টগল করুন: সব মুছে ফেলা Recycle Bin / Trash-এর মাধ্যমে হবে |
 | `fc_set_language` | রানটাইম ভাষা সেট করুন (`de`, `en`, `es`, `zh`, `ja`, `ru`, `fr`, `hi`, `ar`, `bn`, বা `pt`) |
 | `fc_get_language` | সক্রিয় রানটাইম ভাষা ও সমর্থিত ১১টি ভাষার কোড পড়ুন |
@@ -450,16 +451,16 @@ npm run build
 |------|-------------|
 | `fc_web_fetch` | একটি ওয়েব পেজ আনুন এবং `mode` অনুযায়ী কনটেন্ট ফেরত দিন: extract (পরিষ্কার মূল লেখা), raw (HTTP বডি), links, forms, বা headers। শুধু-পঠনযোগ্য নেটওয়ার্ক সরঞ্জাম; SSRF গার্ড ডিফল্টভাবে অভ্যন্তরীণ/ব্যক্তিগত লক্ষ্য ব্লক করে। |
 
-**মোট: ৫০টি সরঞ্জাম**
+**মোট: ৫১টি সরঞ্জাম**
 
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
 ## এক নজরে বৈশিষ্ট্য
 
-| কার্যপরিচালনার দিক | ellmos FileCommander MCP (৫০টি টুল) |
+| কার্যপরিচালনার দিক | ellmos FileCommander MCP (৫১টি টুল) |
 |-----------------------|:-----------------------------------:|
-| **টুলের পরিধি ও বিস্তার** `[INV-PROC-09]` | ৬টি ক্ষেত্রে **৫০টি সমন্বিত টুল** |
+| **টুলের পরিধি ও বিস্তার** `[INV-PROC-09]` | ৬টি ক্ষেত্রে **৫১টি সমন্বিত টুল** |
 | **নিরাপদে মুছে ফেলা ও পুনরুদ্ধার** `[INV-SAFE-02]` | **স্থানীয় OS Recycle Bin / Trash** (`fc_safe_delete`, Safety Mode) |
 | **ক্লাউড-লক ও সিঙ্কে স্থিতিশীলতা** `[INV-LOCK-03]` | **স্বয়ংক্রিয় বিকল্প ব্যবস্থা** (কপি + SHA-256 যাচাই + EPERM/EBUSY হলে unlink) |
 | **সীমাবদ্ধ অনুসন্ধান ও গোপন তথ্য আড়াল** `[INV-SRCH-05 / INV-MASK-06]` | **সীমাবদ্ধ অনুসন্ধান** (সর্বোচ্চ ৫০টি ফাইল, ১০ MB, API token স্বয়ংক্রিয়ভাবে আড়াল) |
@@ -476,7 +477,7 @@ npm run build
 - অনুসন্ধানের snippet-এ **গোপন তথ্য ও bearer token স্বয়ংক্রিয়ভাবে আড়াল** করা একমাত্র MCP সার্ভার
 - অন্তর্নির্মিত **JSON মেরামত**, **Mojibake encoding সংশোধন** এবং **ডুপ্লিকেট শনাক্তকরণ**
 - কপি, যাচাই ও মুছে ফেলার স্বয়ংক্রিয় বিকল্প ব্যবস্থাসহ অন্তর্নির্মিত **cloud-lock-safe file operation**
-- সবচেয়ে পূর্ণাঙ্গ একক-সার্ভার সমাধান (**৫০টি টুল**), যা একাধিক সার্ভারের জটিলতা কমায়
+- সবচেয়ে পূর্ণাঙ্গ একক-সার্ভার সমাধান (**৫১টি টুল**), যা একাধিক সার্ভারের জটিলতা কমায়
 
 ---
 
@@ -548,7 +549,7 @@ npm test
 
 ### পরীক্ষা
 
-প্রকল্পটিতে **২৫৫টি Vitest পরীক্ষা এবং আলাদা ৭১টি i18n যাচাই (মোট ৩২৬টি)** রয়েছে। এগুলো ফাইল-সিস্টেমের কাজ, metadata-প্রথম inline preview, সীমাবদ্ধ content অনুসন্ধান, native default-handler চালু করা, format conversion, encoding মেরামত, archive handling, duplicate শনাক্তকরণ, language pack, tool annotation, বাস্তব stdio আচরণ এবং নিরাপত্তার সীমানা পরীক্ষা করে।
+প্রকল্পটিতে **৩১৩টি Vitest পরীক্ষা এবং আলাদা ৭২টি i18n যাচাই (মোট ৩৮৫টি)** রয়েছে। এগুলো ফাইল-সিস্টেমের কাজ, metadata-প্রথম inline preview, সীমাবদ্ধ content অনুসন্ধান, native default-handler চালু করা, format conversion, encoding মেরামত, archive handling, duplicate শনাক্তকরণ, language pack, tool annotation, বাস্তব stdio আচরণ এবং নিরাপত্তার সীমানা পরীক্ষা করে।
 
 ```bash
 npm test              # Run all tests
@@ -601,7 +602,7 @@ npm install -g ellmos-filecommander-mcp
 
 | সার্ভার | টুল | মনোযোগ | npm |
 |--------|-------|-------|-----|
-| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **50** | **ফাইলসিস্টেম, সীমিত ইনলাইন প্রিভিউ, কন্টেন্ট সার্চ, ডিফল্ট-অ্যাপ খোলা, প্রসেস ম্যানেজমেন্ট, ইন্টারেক্টিভ সেশন, ক্লাউড-লক-নিরাপদ অপারেশন** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **ফাইলসিস্টেম, সীমিত ইনলাইন প্রিভিউ, কন্টেন্ট সার্চ, ডিফল্ট-অ্যাপ খোলা, প্রসেস ম্যানেজমেন্ট, ইন্টারেক্টিভ সেশন, ক্লাউড-লক-নিরাপদ অপারেশন** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
 | [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | কোড বিশ্লেষণ, JSON মেরামত, ইম্পোর্ট, ডিফ, রেজেক্স | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
 | [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | ফাইল মেরামত, ফরম্যাট রূপান্তর, ব্যাচ অপারেশন | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
 | [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | AI সহকারীর মাধ্যমে n8n ওয়ার্কফ্লো ম্যানেজমেন্ট | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |

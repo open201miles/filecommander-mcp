@@ -15,7 +15,7 @@ README のナビゲーションには、このリポジトリで利用できる�
 [![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
-[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
+[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-51-blueviolet.svg)](#tools-overview)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -27,13 +27,13 @@ README のナビゲーションには、このリポジトリで利用できる�
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--10--03-blue.svg)](llms.txt)
 
 > **クイックナビゲーション:**
-> 1. [概要](#sec-01) | 2. [システムアーキテクチャ](#sec-02) | 3. [エンドツーエンド実行ライフサイクル](#sec-03) | 4. [主要機能と安全性の不変条件](#sec-04) | 5. [想定ペルソナと検索性](#sec-05) | 6. [インストールと前提条件](#sec-06) | 7. [設定とクライアントセットアップ](#sec-07) | 8. [ツール概要（50 ツール）](#sec-08) | 9. [特徴の一覧](#sec-09) | 10. [ツールプレフィックスと命名規則](#sec-10) | 11. [ガバナンスと実行時の不変条件](#sec-11) | 12. [セキュリティアーキテクチャとツールのリスク](#sec-12) | 13. [テスト、品質ゲート、検証](#sec-13) | 14. [変更履歴とバージョニング](#sec-14) | 15. [Level 1 SBOM とサードパーティライセンス](#sec-15) | 16. [履歴と進化](#sec-16) | 17. [ellmos-ai エコシステムとパートナーマトリクス](#sec-17) | 18. [法定表示（ドイツ民法 § 521）と責任の免責](#sec-18)
+> 1. [概要](#sec-01) | 2. [システムアーキテクチャ](#sec-02) | 3. [エンドツーエンド実行ライフサイクル](#sec-03) | 4. [主要機能と安全性の不変条件](#sec-04) | 5. [想定ペルソナと検索性](#sec-05) | 6. [インストールと前提条件](#sec-06) | 7. [設定とクライアントセットアップ](#sec-07) | 8. [ツール概要（51 ツール）](#sec-08) | 9. [特徴の一覧](#sec-09) | 10. [ツールプレフィックスと命名規則](#sec-10) | 11. [ガバナンスと実行時の不変条件](#sec-11) | 12. [セキュリティアーキテクチャとツールのリスク](#sec-12) | 13. [テスト、品質ゲート、検証](#sec-13) | 14. [変更履歴とバージョニング](#sec-14) | 15. [Level 1 SBOM とサードパーティライセンス](#sec-15) | 16. [履歴と進化](#sec-16) | 17. [ellmos-ai エコシステムとパートナーマトリクス](#sec-17) | 18. [法定表示（ドイツ民法 § 521）と責任の免責](#sec-18)
 >
 > | 直接参照: [🛡️ セキュリティポリシー](SECURITY.md) • [🤝 コントリビューション](CONTRIBUTING.md) • [⚖️ サードパーティライセンス](THIRD_PARTY_LICENSES.md) • [📄 プレーンテキスト SBOM](THIRD_PARTY_LICENSES.txt) • [🤖 LLM コンテキスト（llms.txt）](llms.txt) • [📋 正式な表示](NOTICE) |
 
 AI アシスタントに完全なファイルシステムアクセスを提供し、上限付きの複数ファイルコンテンツ検索、プロセス管理、対話型シェルセッション、非同期のファイル名検索機能を備えた、包括的な **Model Context Protocol (MCP) サーバー**です。
 
-単一のサーバーに **50 のツール** を備え、AI エージェントがローカルシステムを操作するために必要なものを網羅しています。
+単一のサーバーに **51 のツール** を備え、AI エージェントがローカルシステムを操作するために必要なものを網羅しています。
 
 **検索キーワード:** local filesystem MCP server, multi-file content search MCP, safe delete MCP, Recycle Bin MCP server, process management MCP, interactive shell MCP, async file search for AI agents, cloud-lock-safe file operations, Markdown to PDF MCP, OCR MCP server, ZIP archive MCP.
 
@@ -41,7 +41,7 @@ AI アシスタントに完全なファイルシステムアクセスを提供�
 
 > [!NOTE]
 > **AI エージェントおよび LLM 統合向け:**
-> FileCommander は標準の stdio トランスポート経由でアクセス可能な **50 の専用ツール** を提供します。すべてのツール名は名前空間の衝突を防ぐために `fc_` プレフィックスを使用します。LLM 向けには、コンパクトなコンテキストとスキーマの概要が [`llms.txt`](llms.txt) と [`server.json`](server.json) で利用できます。
+> FileCommander は標準の stdio トランスポート経由でアクセス可能な **51 の専用ツール** を提供します。すべてのツール名は名前空間の衝突を防ぐために `fc_` プレフィックスを使用します。LLM 向けには、コンパクトなコンテキストとスキーマの概要が [`llms.txt`](llms.txt) と [`server.json`](server.json) で利用できます。
 
 ---
 
@@ -81,7 +81,7 @@ AI アシスタントに完全なファイルシステムアクセスを提供�
 |   * Autonomous Agents   : Claude Code, OpenAI Codex, Antigravity / Gemini, Kimi, Cursor          |
 |   * Agent Frameworks    : AutoGen, CrewAI, LangChain, LlamaIndex, Custom Python / TS Clients    |
 |   * Transport Protocols : Model Context Protocol (MCP stdio), JSON-RPC 2.0 Framing               |
-|   * Tool Surface        : 50 Unified Specialized Tools (fc_* namespace collision isolation)       |
+|   * Tool Surface        : 51 Unified Specialized Tools (fc_* namespace collision isolation)       |
 |   * Schema Contract     : Stdio transport, dynamic runtime i18n parameter parsing (Zod validated)|
 +--------------------------------------------------------------------------------------------------+
 |                                                |                                                 |
@@ -132,13 +132,13 @@ flowchart TD
         Stdio["Stdio Transport (JSON-RPC)"]
     end
 
-    subgraph Core["ellmos FileCommander Engine (50 Tools)"]
+    subgraph Core["ellmos FileCommander Engine (51 Tools)"]
         FS["Filesystem Engine\n(15 tools: read, bounded preview, write, edit, safe-delete, cloud-lock safe)"]
         Search["Search Engine\n(6 tools: explicit content search plus 5 async filename-search tools)"]
         Proc["Process & REPL Sessions\n(10 tools: exec, default-app opening, background proc, interactive REPLs)"]
         Repair["Repair & Format Converter\n(9 tools: JSON fix, Mojibake fix, duplicates, format convert, checksum)"]
         Export["Export & Web Fetch\n(3 tools: Markdown->HTML/PDF, web_fetch)"]
-        Sys["System, Utilities & i18n\n(7 tools: OCR, ZIP, cloud-lock check, safe-mode, time, language set/get)"]
+        Sys["System, Utilities & i18n\n(8 tools: OCR, ZIP, cloud-lock check, safe-mode, time, countdown, language set/get)"]
     end
 
     Client -->|JSON-RPC| Stdio
@@ -250,7 +250,7 @@ FileCommander は、4 つの中核的な開発者、エージェント、運用�
 - **プロファイル:** ローカルファイルを統合し、異種の設定形式を正規化し、暗号学的ハッシュを検証し、レポートを生成するソリューションアーキテクトおよびデータエンジニア。
 - **主な運用上の課題:** 4〜6台の別々の単一目的のMCPサーバーが必要になるMCPサーバーの乱立、ツールをまたいだ破損したUTF-8バイト列(文字化け)、そして個別に作り込まれたパース用スクリプト。
 - **FileCommanderのソリューション:**
-  - サーバーの乱立とプロセスのオーバーヘッドを排除する、包括的な50ツールの単一サーバー展開。
+  - サーバーの乱立とプロセスのオーバーヘッドを排除する、包括的な51ツールの単一サーバー展開。
   - 7つの構造化形式(`fc_convert_format`: JSON、YAML、TOML、XML、CSV、INI、TOON)間での可逆的な宣言的変換。
   - 自己修復型パイプラインのための組み込みのファイル修復エンジン(`fc_fix_encoding`、`fc_fix_json`、`fc_cleanup_file`)。
   - 暗号学的チェックサム(`fc_checksum`: SHA-256、SHA-512、MD5、SHA-1)およびMarkdownからPDF/HTMLへのレンダリング(`fc_md_to_pdf`、`fc_md_to_html`)。
@@ -422,11 +422,12 @@ npm run build
 |------|-------------|
 | `fc_check_cloud_lock` | 静的なクラウド同期のコンテキストとターゲットの状態を報告する。証拠なしにアクティブなロックを主張しない(Windows) |
 
-### システム(4ツール)
+### システム(5ツール)
 
 | ツール | 説明 |
 |------|-------------|
 | `fc_get_time` | タイムゾーン情報を含む現在のシステム時刻を取得する |
+| `fc_countdown` | カウントダウンの開始、一時停止、停止。存在する間は、すべての結果の末尾に残り時間を表示する |
 | `fc_set_safe_mode` | 安全モードを切り替える:すべての削除はごみ箱/ゴミ箱を経由する |
 | `fc_set_language` | 実行時の言語を設定する（`de`、`en`、`es`、`zh`、`ja`、`ru`、`fr`、`hi`、`ar`、`bn`、または `pt`） |
 | `fc_get_language` | 有効な実行時の言語と、対応する 11 個すべての言語コードを読み取る |
@@ -444,16 +445,16 @@ npm run build
 |------|-------------|
 | `fc_web_fetch` | Webページを取得し、`mode`によってコンテンツを返す:extract(本文の抽出)、raw(HTTP本文)、links(リンク)、forms(フォーム)、headers(ヘッダー)。読み取り専用のネットワークツール。SSRFガードはデフォルトで内部/プライベートなターゲットをブロックする |
 
-**合計: 50ツール**
+**合計: 51ツール**
 
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
 ## 特徴の一覧
 
-| 運用上の観点 | ellmos FileCommander MCP（50ツール） |
+| 運用上の観点 | ellmos FileCommander MCP（51ツール） |
 |-----------------------|:-----------------------------------:|
-| **ツールの幅と範囲** `[INV-PROC-09]` | 6 つのドメインにまたがる **50 の統合ツール** |
+| **ツールの幅と範囲** `[INV-PROC-09]` | 6 つのドメインにまたがる **51 の統合ツール** |
 | **安全な削除と復元** `[INV-SAFE-02]` | **ネイティブ OS のごみ箱**（`fc_safe_delete`、セーフティモード） |
 | **クラウドロックと同期の耐障害性** `[INV-LOCK-03]` | **自動フォールバック**（コピー + SHA-256 検証 + EPERM/EBUSY 時のリンク解除） |
 | **有界検索と機密情報の秘匿化** `[INV-SRCH-05 / INV-MASK-06]` | **有界検索**（最大 50 ファイル、10 MB、API トークンの自動秘匿化） |
@@ -470,7 +471,7 @@ npm run build
 - 検索スニペットにおける **機密情報およびベアラートークンの自動秘匿化**を提供する唯一の MCP サーバー
 - 組み込みの **JSON 修復**、**文字化け修正**、および **重複検出**
 - 自動的なコピー・検証・削除フォールバックを備えた、組み込みの **クラウドロック対応ファイル操作**
-- 複数サーバーの乱立を解消する、最も包括的な単一サーバーソリューション（**50 ツール**）
+- 複数サーバーの乱立を解消する、最も包括的な単一サーバーソリューション（**51 ツール**）
 
 ---
 
@@ -542,7 +543,7 @@ npm test
 
 ### テスト
 
-このプロジェクトには、**Vitest テスト 255 件に加え、スタンドアロンの i18n チェック 71 件（合計 326 件）**が含まれています。ファイルシステム操作、メタデータ優先のインラインプレビュー、境界付きの内容検索、ネイティブの既定ハンドラー起動、形式変換、エンコーディング修復、アーカイブ処理、重複検出、言語パック、ツールの注釈、実際の stdio の動作、およびセキュリティ境界を対象としています。
+このプロジェクトには、**Vitest テスト 313 件に加え、スタンドアロンの i18n チェック 72 件（合計 385 件）**が含まれています。ファイルシステム操作、メタデータ優先のインラインプレビュー、境界付きの内容検索、ネイティブの既定ハンドラー起動、形式変換、エンコーディング修復、アーカイブ処理、重複検出、言語パック、ツールの注釈、実際の stdio の動作、およびセキュリティ境界を対象としています。
 
 ```bash
 npm test              # Run all tests
@@ -595,7 +596,7 @@ npm install -g ellmos-filecommander-mcp
 
 | サーバー | ツール数 | 対象領域 | npm |
 |--------|-------|-------|-----|
-| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **50** | **ファイルシステム、範囲制限付きインラインプレビュー、コンテンツ検索、既定アプリでの起動、プロセス管理、対話型セッション、クラウドロック対応の操作** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **ファイルシステム、範囲制限付きインラインプレビュー、コンテンツ検索、既定アプリでの起動、プロセス管理、対話型セッション、クラウドロック対応の操作** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
 | [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | コード解析、JSON 修復、インポート、差分、正規表現 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
 | [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | ファイル修復、フォーマット変換、バッチ操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
 | [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | AI アシスタント経由の n8n ワークフロー管理 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |

@@ -178,6 +178,29 @@ export const hi: Translations = {
     labelISO: "ISO",
     labelTimezone: "समय क्षेत्र",
   },
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `आपकी समय-सीमा (${name})`,
+    running: (name, clock) => `\u23F3 ${name}: ${clock} शेष`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name}: रुका हुआ, ${clock} शेष`,
+    expired: (name) => `\u23F0 ${name}: समय समाप्त`,
+    stopped: (name) => `\u2705 काउंटडाउन हटाया गया: ${name}`,
+    none: `कोई काउंटडाउन नहीं है।`,
+    thisSession: `यह सत्र`,
+    fixedLimit: `निश्चित सीमा`,
+    startNeeds: `\u274C start के लिए name और duration आवश्यक हैं।`,
+    errors: {
+      unknown: (subject) => `\u274C id ${subject} वाला कोई काउंटडाउन नहीं है`,
+      unreadable: (subject) => `\u274C काउंटडाउन फ़ाइल पढ़ी नहीं जा सकती: ${subject}`,
+      fixed: (subject) => `\u274C काउंटडाउन ${subject} एक निश्चित सीमा है जो हर हाल में समाप्त होगी। इसे बदला नहीं जा सकता।`,
+      state: (subject) => `\u274C काउंटडाउन ${subject} की वर्तमान स्थिति में यह संभव नहीं है।`,
+      duration: (subject) => `\u274C अज्ञात अवधि: ${subject}। उदाहरण: 90s, 5m, 1h30m, 5:00 (अधिकतम 366 दिन)।`,
+      text: () => `\u274C name और owner एक ही पंक्ति में और अधिकतम 200 अक्षरों के होने चाहिए।`,
+      folder: (subject) => `\u274C COUNTDOWN_DIR एक पूर्ण पथ होना चाहिए: ${subject}`,
+      idNeeded: () => `\u274C यहाँ कोई काउंटडाउन शुरू नहीं किया गया। कृपया id दें।`,
+    },
+  },
+
   fc_read_multiple_files: {
     notFound: "नहीं मिला",
     isDirectory: "एक डायरेक्टरी है",

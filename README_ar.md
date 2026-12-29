@@ -15,7 +15,7 @@
 [![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
-[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
+[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-51-blueviolet.svg)](#tools-overview)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -27,13 +27,13 @@
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--10--03-blue.svg)](llms.txt)
 
 > **التنقل السريع:**
-> 1. [نظرة عامة](#sec-01) | 2. [بنية النظام](#sec-02) | 3. [دورة حياة التنفيذ من البداية إلى النهاية](#sec-03) | 4. [القدرات الأساسية وثوابت الأمان](#sec-04) | 5. [الشخصيات المستهدفة وقابلية الاكتشاف](#sec-05) | 6. [التثبيت والمتطلبات الأساسية](#sec-06) | 7. [الإعداد والتكوين للعميل](#sec-07) | 8. [نظرة عامة على الأدوات (50 أداة)](#sec-08) | 9. [الخصائص في لمحة](#sec-09) | 10. [بادئة الأدوات واتفاقية التسمية](#sec-10) | 11. [الحوكمة وثوابت وقت التشغيل](#sec-11) | 12. [بنية الأمان ومخاطر الأدوات](#sec-12) | 13. [الاختبار وبوابات الجودة والتحقق](#sec-13) | 14. [سجل التغييرات والإصدارات](#sec-14) | 15. [قائمة SBOM من المستوى 1 وتراخيص الطرف الثالث](#sec-15) | 16. [التاريخ والتطور](#sec-16) | 17. [منظومة ellmos-ai ومصفوفة الشركاء](#sec-17) | 18. [الإشعار القانوني (§ 521 BGB) وإخلاء المسؤولية](#sec-18)
+> 1. [نظرة عامة](#sec-01) | 2. [بنية النظام](#sec-02) | 3. [دورة حياة التنفيذ من البداية إلى النهاية](#sec-03) | 4. [القدرات الأساسية وثوابت الأمان](#sec-04) | 5. [الشخصيات المستهدفة وقابلية الاكتشاف](#sec-05) | 6. [التثبيت والمتطلبات الأساسية](#sec-06) | 7. [الإعداد والتكوين للعميل](#sec-07) | 8. [نظرة عامة على الأدوات (51 أداة)](#sec-08) | 9. [الخصائص في لمحة](#sec-09) | 10. [بادئة الأدوات واتفاقية التسمية](#sec-10) | 11. [الحوكمة وثوابت وقت التشغيل](#sec-11) | 12. [بنية الأمان ومخاطر الأدوات](#sec-12) | 13. [الاختبار وبوابات الجودة والتحقق](#sec-13) | 14. [سجل التغييرات والإصدارات](#sec-14) | 15. [قائمة SBOM من المستوى 1 وتراخيص الطرف الثالث](#sec-15) | 16. [التاريخ والتطور](#sec-16) | 17. [منظومة ellmos-ai ومصفوفة الشركاء](#sec-17) | 18. [الإشعار القانوني (§ 521 BGB) وإخلاء المسؤولية](#sec-18)
 >
 > | مراجع مباشرة: [🛡️ سياسة الأمان](SECURITY.md) • [🤝 المساهمة](CONTRIBUTING.md) • [⚖️ تراخيص الطرف الثالث](THIRD_PARTY_LICENSES.md) • [📄 قائمة SBOM بنص عادي](THIRD_PARTY_LICENSES.txt) • [🤖 سياق LLM (llms.txt)](llms.txt) • [📋 الإشعار المعتمد](NOTICE) |
 
 خادم **بروتوكول سياق النموذج (MCP)** شامل يمنح مساعدي الذكاء الاصطناعي وصولاً كاملاً إلى نظام الملفات، والبحث المحدود عن المحتوى عبر ملفات متعددة، وإدارة العمليات، وجلسات الصدفة التفاعلية، وإمكانيات البحث غير المتزامن عن أسماء الملفات.
 
-**50 أداة** في خادم واحد - كل ما يحتاجه وكيل الذكاء الاصطناعي للتفاعل مع النظام المحلي.
+**51 أداة** في خادم واحد - كل ما يحتاجه وكيل الذكاء الاصطناعي للتفاعل مع النظام المحلي.
 
 **كلمات مفتاحية للاكتشاف:** خادم MCP لنظام الملفات المحلي، وMCP للبحث عن المحتوى عبر ملفات متعددة، وMCP للحذف الآمن، وخادم MCP لسلة المحذوفات، وMCP لإدارة العمليات، وصدفة MCP التفاعلية، والبحث غير المتزامن عن الملفات لوكلاء الذكاء الاصطناعي، وعمليات الملفات الآمنة من قفل السحابة، وMCP للتحويل من Markdown إلى PDF، وخادم MCP للتعرف الضوئي على الحروف، وMCP لأرشيفات ZIP.
 
@@ -41,7 +41,7 @@
 
 > [!NOTE]
 > **لوكلاء الذكاء الاصطناعي وتكاملات LLM:**
-> يوفر FileCommander **50 أداة متخصصة** يمكن الوصول إليها عبر نقل stdio القياسي. تستخدم جميع أسماء الأدوات البادئة `fc_` لمنع تضارب مساحات الأسماء. بالنسبة إلى LLMs، تتوفر نظرات عامة مضغوطة على السياق والمخطط في [`llms.txt`](llms.txt) و[`server.json`](server.json).
+> يوفر FileCommander **51 أداة متخصصة** يمكن الوصول إليها عبر نقل stdio القياسي. تستخدم جميع أسماء الأدوات البادئة `fc_` لمنع تضارب مساحات الأسماء. بالنسبة إلى LLMs، تتوفر نظرات عامة مضغوطة على السياق والمخطط في [`llms.txt`](llms.txt) و[`server.json`](server.json).
 
 ---
 
@@ -81,7 +81,7 @@
 |   * Autonomous Agents   : Claude Code, OpenAI Codex, Antigravity / Gemini, Kimi, Cursor          |
 |   * Agent Frameworks    : AutoGen, CrewAI, LangChain, LlamaIndex, Custom Python / TS Clients    |
 |   * Transport Protocols : Model Context Protocol (MCP stdio), JSON-RPC 2.0 Framing               |
-|   * Tool Surface        : 50 Unified Specialized Tools (fc_* namespace collision isolation)       |
+|   * Tool Surface        : 51 Unified Specialized Tools (fc_* namespace collision isolation)       |
 |   * Schema Contract     : Stdio transport, dynamic runtime i18n parameter parsing (Zod validated)|
 +--------------------------------------------------------------------------------------------------+
 |                                                |                                                 |
@@ -132,13 +132,13 @@ flowchart TD
         Stdio["Stdio Transport (JSON-RPC)"]
     end
 
-    subgraph Core["ellmos FileCommander Engine (50 Tools)"]
+    subgraph Core["ellmos FileCommander Engine (51 Tools)"]
         FS["Filesystem Engine\n(15 tools: read, bounded preview, write, edit, safe-delete, cloud-lock safe)"]
         Search["Search Engine\n(6 tools: explicit content search plus 5 async filename-search tools)"]
         Proc["Process & REPL Sessions\n(10 tools: exec, default-app opening, background proc, interactive REPLs)"]
         Repair["Repair & Format Converter\n(9 tools: JSON fix, Mojibake fix, duplicates, format convert, checksum)"]
         Export["Export & Web Fetch\n(3 tools: Markdown->HTML/PDF, web_fetch)"]
-        Sys["System, Utilities & i18n\n(7 tools: OCR, ZIP, cloud-lock check, safe-mode, time, language set/get)"]
+        Sys["System, Utilities & i18n\n(8 tools: OCR, ZIP, cloud-lock check, safe-mode, time, countdown, language set/get)"]
     end
 
     Client -->|JSON-RPC| Stdio
@@ -250,7 +250,7 @@ sequenceDiagram
 - **الملف التعريفي:** مهندسو حلول ومهندسو بيانات يدمجون الملفات المحلية، ويوحّدون صيغ الإعداد غير المتجانسة، ويتحققون من تجزئات التشفير، ويولّدون التقارير.
 - **نقاط الألم التشغيلية الرئيسية:** انتشار خوادم MCP التي تتطلب من 4 إلى 6 خوادم منفصلة أحادية الغرض، وتلف تسلسلات بايتات UTF-8 (Mojibake) عبر الأدوات، وسكربتات تحليل مخصصة.
 - **حل FileCommander:**
-  - نشر شامل لخادم واحد يضم 50 أداة، يلغي انتشار الخوادم المتعددة وعبء العمليات.
+  - نشر شامل لخادم واحد يضم 51 أداة، يلغي انتشار الخوادم المتعددة وعبء العمليات.
   - تحويل تصريحي بلا فقد عبر 7 صيغ منظمة (`fc_convert_format`: JSON وYAML وTOML وXML وCSV وINI وTOON).
   - محركات إصلاح ملفات مدمجة (`fc_fix_encoding` و`fc_fix_json` و`fc_cleanup_file`) لخطوط أنابيب ذاتية الإصلاح.
   - مجاميع تشفيرية (`fc_checksum`: SHA-256 وSHA-512 وMD5 وSHA-1) وعرض Markdown إلى PDF/HTML (`fc_md_to_pdf` و`fc_md_to_html`).
@@ -428,11 +428,12 @@ npm run build
 |------|-------------|
 | `fc_check_cloud_lock` | الإبلاغ عن السياق الثابت لمزامنة السحابة وحالة الهدف؛ لا تدّعِ قفلًا نشطًا دون دليل (Windows) |
 
-### النظام (4 أدوات)
+### النظام (5 أدوات)
 
 | الأداة | الوصف |
 |------|-------------|
 | `fc_get_time` | الحصول على الوقت الحالي للنظام مع معلومات المنطقة الزمنية |
+| `fc_countdown` | بدء العد التنازلي وإيقافه مؤقتًا وإنهاؤه. ما دام موجودًا، تنتهي كل نتيجة بالوقت المتبقي |
 | `fc_set_safe_mode` | تبديل الوضع الآمن: تمر جميع عمليات الحذف عبر سلة المحذوفات / سلة المهملات |
 | `fc_set_language` | تعيين لغة وقت التشغيل (`de`، `en`، `es`، `zh`، `ja`، `ru`، `fr`، `hi`، `ar`، `bn` أو `pt`) |
 | `fc_get_language` | قراءة لغة وقت التشغيل النشطة ورموز اللغات الإحدى عشرة المدعومة |
@@ -450,16 +451,16 @@ npm run build
 |------|-------------|
 | `fc_web_fetch` | جلب صفحة ويب وإرجاع المحتوى حسب `mode`: extract (النص الرئيسي النظيف)، أو raw (جسم HTTP)، أو links، أو forms، أو headers. أداة شبكة للقراءة فقط؛ يحظر حارس SSRF الأهداف الداخلية/الخاصة افتراضيًا. |
 
-**الإجمالي: 50 أداة**
+**الإجمالي: 51 أداة**
 
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
 ## الخصائص في لمحة
 
-| معيار التشغيل | ellmos FileCommander MCP (50 أداة) |
+| معيار التشغيل | ellmos FileCommander MCP (51 أداة) |
 |-----------------------|:-----------------------------------:|
-| **اتساع الأدوات ونطاقها** `[INV-PROC-09]` | **50 أداة موحدة** عبر 6 مجالات |
+| **اتساع الأدوات ونطاقها** `[INV-PROC-09]` | **51 أداة موحدة** عبر 6 مجالات |
 | **الحذف الآمن والاستعادة** `[INV-SAFE-02]` | **سلة المحذوفات / المهملات الأصلية لنظام التشغيل** (`fc_safe_delete`، وضع الأمان) |
 | **مرونة القفل السحابي والمزامنة** `[INV-LOCK-03]` | **تراجع تلقائي** (نسخ + التحقق عبر SHA-256 + فك الربط عند EPERM/EBUSY) |
 | **البحث المحدود وتنقيح الأسرار** `[INV-SRCH-05 / INV-MASK-06]` | **بحث محدود** (50 ملفًا كحد أقصى، و10 ميغابايت، وتنقيح تلقائي لرموز واجهات البرمجة) |
@@ -476,7 +477,7 @@ npm run build
 - الخادم الوحيد الذي يتيح **تنقيح الأسرار ورموز الحامل تلقائيًا** في مقتطفات البحث
 - **إصلاح JSON** المدمج، و**إصلاح ترميز Mojibake**، و**كشف النسخ المكررة**
 - عمليات ملفات **آمنة مع القفل السحابي** مدمجة، مع تراجع تلقائي عبر النسخ والتحقق والحذف
-- حل **الأكثر شمولًا في خادم واحد** (**50 أداة**) يلغي تشتت الخوادم المتعددة
+- حل **الأكثر شمولًا في خادم واحد** (**51 أداة**) يلغي تشتت الخوادم المتعددة
 
 ---
 
@@ -551,7 +552,7 @@ npm test
 
 ### الاختبار
 
-يتضمن المشروع **255 اختبار Vitest إضافياً و71 فحص i18n مستقلاً (326 إجمالاً)** تغطي عمليات نظام الملفات، والمعاينة المضمّنة المعتمدة على البيانات الوصفية أولاً، والبحث المحدود عن المحتوى، وتشغيل المعالج الافتراضي الأصلي، وتحويل التنسيقات، وإصلاح الترميز، ومعالجة الأرشيفات، وكشف التكرارات، وحزم اللغات، وتعليقات الأدوات التوضيحية، والسلوك الفعلي لـ stdio، وحدود الأمان.
+يتضمن المشروع **313 اختبار Vitest إضافياً و72 فحص i18n مستقلاً (385 إجمالاً)** تغطي عمليات نظام الملفات، والمعاينة المضمّنة المعتمدة على البيانات الوصفية أولاً، والبحث المحدود عن المحتوى، وتشغيل المعالج الافتراضي الأصلي، وتحويل التنسيقات، وإصلاح الترميز، ومعالجة الأرشيفات، وكشف التكرارات، وحزم اللغات، وتعليقات الأدوات التوضيحية، والسلوك الفعلي لـ stdio، وحدود الأمان.
 
 ```bash
 npm test              # Run all tests
@@ -604,7 +605,7 @@ npm install -g ellmos-filecommander-mcp
 
 | الخادم | الأدوات | التركيز | npm |
 |--------|---------|---------|-----|
-| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **50** | **نظام الملفات، ومعاينة مضمّنة محدودة، والبحث في المحتوى، وفتح التطبيقات الافتراضية، وإدارة العمليات، والجلسات التفاعلية، وعمليات آمنة مع أقفال السحابة** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **نظام الملفات، ومعاينة مضمّنة محدودة، والبحث في المحتوى، وفتح التطبيقات الافتراضية، وإدارة العمليات، والجلسات التفاعلية، وعمليات آمنة مع أقفال السحابة** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
 | [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | تحليل الكود، وإصلاح JSON، والاستيراد، والفروقات، والتعابير النمطية | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
 | [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | إصلاح الملفات، وتحويل الصيغ، والعمليات الدفعية | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
 | [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | إدارة سير عمل n8n عبر المساعدين الذكيين | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
