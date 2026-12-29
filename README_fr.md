@@ -3,7 +3,7 @@
   <img src="assets/filecommander_banner.jpg" alt="FileCommander banner" width="700">
 </p>
 
-# Serveur MCP ellmos FileCommander
+# Serveur MCP FileCommander
 
 [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.md) | [简体中文](README_zh.md) | [日本語](README_ja.md) | [Русский](README_ru.md) | **Français** | [हिन्दी](README_hi.md) | [العربية](README_ar.md) | [বাংলা](README_bn.md) | [Português](README_pt.md)
 
@@ -13,7 +13,7 @@ La navigation du README répertorie les langues de documentation disponibles dan
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
-[![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
+[![npm version](https://img.shields.io/npm/v/filecommander-mcp.svg)](https://www.npmjs.com/package/filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-51-blueviolet.svg)](#tools-overview)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
@@ -37,7 +37,7 @@ Un **serveur Model Context Protocol (MCP)** complet qui donne aux assistants IA 
 
 **Mots-clés de découvrabilité :** serveur MCP de système de fichiers local, MCP de recherche de contenu multi-fichiers, MCP de suppression sécurisée, serveur MCP de la Corbeille, MCP de gestion de processus, MCP de shell interactif, recherche de fichiers asynchrone pour agents IA, opérations sur fichiers sûres face aux verrous cloud, MCP de conversion Markdown vers PDF, serveur MCP OCR, MCP d'archives ZIP.
 
-**État des registres :** publié sur [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp), indexé par [jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp), visible sur [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp), référencé sur [Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp) et préparé pour le registre officiel MCP via [`server.json`](server.json). Certains répertoires tiers affichent encore les anciennes métadonnées à 43 outils ; le README canonique et les métadonnées npm doivent donc rester la référence jusqu'à leur prochaine réindexation.
+**État des registres :** publié sur [npm](https://www.npmjs.com/package/filecommander-mcp), indexé par [jsDelivr](https://www.jsdelivr.com/package/npm/filecommander-mcp), visible sur [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp), référencé sur [Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp) et préparé pour le registre officiel MCP via [`server.json`](server.json). Certains répertoires tiers affichent encore les anciennes métadonnées à 43 outils ; le README canonique et les métadonnées npm doivent donc rester la référence jusqu'à leur prochaine réindexation.
 
 > [!NOTE]
 > **Pour les agents IA et les intégrations LLM :**
@@ -75,7 +75,7 @@ La plupart des serveurs MCP de système de fichiers ne couvrent que les opérati
 
 ```text
 +--------------------------------------------------------------------------------------------------+
-|                            ELLMOS FILECOMMANDER MCP ARCHITECTURAL TOPOLOGY                       |
+|                              FILECOMMANDER MCP      ARCHITECTURAL TOPOLOGY                       |
 +--------------------------------------------------------------------------------------------------+
 | [VIEW 1: CALLER RUNTIMES & AGENT CLIENTS]                                                        |
 |   * Autonomous Agents   : Claude Code, OpenAI Codex, Antigravity / Gemini, Kimi, Cursor          |
@@ -132,7 +132,7 @@ flowchart TD
         Stdio["Stdio Transport (JSON-RPC)"]
     end
 
-    subgraph Core["ellmos FileCommander Engine (51 Tools)"]
+    subgraph Core["FileCommander Engine (51 Tools)"]
         FS["Filesystem Engine\n(15 tools: read, bounded preview, write, edit, safe-delete, cloud-lock safe)"]
         Search["Search Engine\n(6 tools: explicit content search plus 5 async filename-search tools)"]
         Proc["Process & REPL Sessions\n(10 tools: exec, default-app opening, background proc, interactive REPLs)"]
@@ -257,7 +257,7 @@ FileCommander est spécialement conçu et validé pour quatre personas principau
 
 ### Requêtes de recherche à forte intention et vecteurs de découvrabilité
 
-- **Requêtes de recherche principales :** `ellmos-filecommander-mcp`, `FileCommander MCP`, `filesystem MCP server`, `multi-file content search MCP`, `safe delete MCP`, `async file search MCP`, `process management MCP`, `Markdown PDF MCP`.
+- **Requêtes de recherche principales :** `filecommander-mcp`, `FileCommander MCP`, `filesystem MCP server`, `multi-file content search MCP`, `safe delete MCP`, `async file search MCP`, `process management MCP`, `Markdown PDF MCP`.
 - **Métadonnées lisibles par machine :** Le contexte structuré destiné aux agents IA est maintenu dans [`llms.txt`](llms.txt), [`server.json`](server.json) et [`glama.json`](glama.json).
 - **Conformité et attribution :** Validé par rapport à [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) et [`NOTICE`](NOTICE).
 
@@ -274,14 +274,14 @@ FileCommander est spécialement conçu et validé pour quatre personas principau
 ### Option 1 : Installation depuis NPM
 
 ```bash
-npm install -g ellmos-filecommander-mcp
+npm install -g filecommander-mcp
 ```
 
 ### Option 2 : Installation depuis les sources
 
 ```bash
 git clone https://github.com/open201miles/filecommander-mcp.git
-cd ellmos-filecommander-mcp
+cd filecommander-mcp
 npm ci
 npm run build
 ```
@@ -304,7 +304,7 @@ Ajoutez à votre `claude_desktop_config.json` :
 {
   "mcpServers": {
     "filecommander": {
-      "command": "ellmos-filecommander"
+      "command": "filecommander-mcp"
     }
   }
 }
@@ -327,7 +327,7 @@ Redémarrez Claude Desktop après avoir enregistré.
 
 ### Autres clients MCP
 
-Le serveur communique via le **transport stdio**. Pointez votre client MCP vers l'entrée `dist/index.js` ou vers le binaire `ellmos-filecommander`.
+Le serveur communique via le **transport stdio**. Pointez votre client MCP vers l'entrée `dist/index.js` ou vers le binaire `filecommander-mcp`.
 
 ---
 
@@ -458,7 +458,7 @@ Le serveur communique via le **transport stdio**. Pointez votre client MCP vers 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
 ## Caractéristiques en bref
 
-| Dimension opérationnelle | ellmos FileCommander MCP (51 outils) |
+| Dimension opérationnelle | FileCommander MCP (51 outils) |
 |-----------------------|:-----------------------------------:|
 | **Étendue et portée des outils** `[INV-PROC-09]` | **51 outils unifiés** répartis sur 6 domaines |
 | **Suppression sûre et récupération** `[INV-SAFE-02]` | **Corbeille native du système d'exploitation** (`fc_safe_delete`, mode sécurisé) |
@@ -584,11 +584,11 @@ Consultez [CHANGELOG.md](CHANGELOG.md) pour l'historique complet des versions.
 
 Ce projet a d'abord été développé sous le nom **BACH FileCommander** (`bach-filecommander-mcp`). Il a été renommé **ellmos FileCommander** (`ellmos-filecommander-mcp`) dans le cadre de l'organisation [ellmos-ai](https://github.com/ellmos-ai).
 
-Le nom de package historique `bach-filecommander-mcp` est obsolète. Veuillez utiliser [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) à la place :
+En décembre 2026, le package a de nouveau été renommé, en [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp). La version 1.12.0 est la première publiée sous ce nom. Les anciens packages `ellmos-filecommander-mcp` et `bach-filecommander-mcp` restent sur npm, mais sont obsolètes et ne reçoivent plus de mises à jour. La commande `ellmos-filecommander` continue de fonctionner à côté du nouveau `filecommander-mcp` ; les configurations existantes n'ont donc besoin que du nouveau package :
 
 ```bash
-npm uninstall -g bach-filecommander-mcp
-npm install -g ellmos-filecommander-mcp
+npm uninstall -g ellmos-filecommander-mcp bach-filecommander-mcp
+npm install -g filecommander-mcp
 ```
 
 ---
@@ -602,7 +602,7 @@ Ce serveur MCP fait partie de l'écosystème **[ellmos-ai](https://github.com/el
 
 | Serveur | Outils | Domaine | npm |
 |--------|-------|-----|-----|
-| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **Système de fichiers, aperçu intégré borné, recherche de contenu, ouverture avec l'application par défaut, gestion des processus, sessions interactives, opérations sûres vis-à-vis des verrouillages cloud** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **Système de fichiers, aperçu intégré borné, recherche de contenu, ouverture avec l'application par défaut, gestion des processus, sessions interactives, opérations sûres vis-à-vis des verrouillages cloud** | **[`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp)** |
 | [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | Analyse de code, réparation JSON, imports, diffs, regex | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
 | [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | Réparation de fichiers, conversion de formats, opérations par lots | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
 | [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | Gestion de workflows n8n via des assistants IA | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |

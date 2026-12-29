@@ -3,7 +3,7 @@
   <img src="assets/filecommander_banner.jpg" alt="FileCommander banner" width="700">
 </p>
 
-# ellmos FileCommander MCP サーバー
+# FileCommander MCP サーバー
 
 [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.md) | [简体中文](README_zh.md) | **日本語** | [Русский](README_ru.md) | [Français](README_fr.md) | [हिन्दी](README_hi.md) | [العربية](README_ar.md) | [বাংলা](README_bn.md) | [Português](README_pt.md)
 
@@ -13,7 +13,7 @@ README のナビゲーションには、このリポジトリで利用できる�
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
-[![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
+[![npm version](https://img.shields.io/npm/v/filecommander-mcp.svg)](https://www.npmjs.com/package/filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-51-blueviolet.svg)](#tools-overview)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
@@ -37,7 +37,7 @@ AI アシスタントに完全なファイルシステムアクセスを提供�
 
 **検索キーワード:** local filesystem MCP server, multi-file content search MCP, safe delete MCP, Recycle Bin MCP server, process management MCP, interactive shell MCP, async file search for AI agents, cloud-lock-safe file operations, Markdown to PDF MCP, OCR MCP server, ZIP archive MCP.
 
-**レジストリの状況:** [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp) に公開され、[jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp) にインデックスされ、[LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp) に掲載され、[Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp) にリストされており、[`server.json`](server.json) を通じて公式 MCP Registry への登録が準備されています。一部のサードパーティディレクトリにはなお旧バージョンの 43 ツールのメタデータが表示されるため、再インデックスが完了するまでは、正規の README と npm のメタデータを正とみなしてください。
+**レジストリの状況:** [npm](https://www.npmjs.com/package/filecommander-mcp) に公開され、[jsDelivr](https://www.jsdelivr.com/package/npm/filecommander-mcp) にインデックスされ、[LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp) に掲載され、[Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp) にリストされており、[`server.json`](server.json) を通じて公式 MCP Registry への登録が準備されています。一部のサードパーティディレクトリにはなお旧バージョンの 43 ツールのメタデータが表示されるため、再インデックスが完了するまでは、正規の README と npm のメタデータを正とみなしてください。
 
 > [!NOTE]
 > **AI エージェントおよび LLM 統合向け:**
@@ -75,7 +75,7 @@ AI アシスタントに完全なファイルシステムアクセスを提供�
 
 ```text
 +--------------------------------------------------------------------------------------------------+
-|                            ELLMOS FILECOMMANDER MCP ARCHITECTURAL TOPOLOGY                       |
+|                              FILECOMMANDER MCP      ARCHITECTURAL TOPOLOGY                       |
 +--------------------------------------------------------------------------------------------------+
 | [VIEW 1: CALLER RUNTIMES & AGENT CLIENTS]                                                        |
 |   * Autonomous Agents   : Claude Code, OpenAI Codex, Antigravity / Gemini, Kimi, Cursor          |
@@ -132,7 +132,7 @@ flowchart TD
         Stdio["Stdio Transport (JSON-RPC)"]
     end
 
-    subgraph Core["ellmos FileCommander Engine (51 Tools)"]
+    subgraph Core["FileCommander Engine (51 Tools)"]
         FS["Filesystem Engine\n(15 tools: read, bounded preview, write, edit, safe-delete, cloud-lock safe)"]
         Search["Search Engine\n(6 tools: explicit content search plus 5 async filename-search tools)"]
         Proc["Process & REPL Sessions\n(10 tools: exec, default-app opening, background proc, interactive REPLs)"]
@@ -268,14 +268,14 @@ FileCommander は、4 つの中核的な開発者、エージェント、運用�
 ### オプション1: NPMからインストール
 
 ```bash
-npm install -g ellmos-filecommander-mcp
+npm install -g filecommander-mcp
 ```
 
 ### オプション2: ソースからインストール
 
 ```bash
 git clone https://github.com/open201miles/filecommander-mcp.git
-cd ellmos-filecommander-mcp
+cd filecommander-mcp
 npm ci
 npm run build
 ```
@@ -298,7 +298,7 @@ npm run build
 {
   "mcpServers": {
     "filecommander": {
-      "command": "ellmos-filecommander"
+      "command": "filecommander-mcp"
     }
   }
 }
@@ -321,7 +321,7 @@ npm run build
 
 ### その他の MCP クライアント
 
-サーバーは **stdio トランスポート**で通信します。MCP クライアントを `dist/index.js` のエントリポイント、または `ellmos-filecommander` バイナリに向けてください。
+サーバーは **stdio トランスポート**で通信します。MCP クライアントを `dist/index.js` のエントリポイント、または `filecommander-mcp` バイナリに向けてください。
 
 ---
 
@@ -452,7 +452,7 @@ npm run build
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
 ## 特徴の一覧
 
-| 運用上の観点 | ellmos FileCommander MCP（51ツール） |
+| 運用上の観点 | FileCommander MCP（51ツール） |
 |-----------------------|:-----------------------------------:|
 | **ツールの幅と範囲** `[INV-PROC-09]` | 6 つのドメインにまたがる **51 の統合ツール** |
 | **安全な削除と復元** `[INV-SAFE-02]` | **ネイティブ OS のごみ箱**（`fc_safe_delete`、セーフティモード） |
@@ -578,11 +578,11 @@ Windows、macOS、Linux で **テスト検証済み** です。
 
 本プロジェクトは当初 **BACH FileCommander**（`bach-filecommander-mcp`）として開発されました。[ellmos-ai](https://github.com/ellmos-ai) 組織の一環として **ellmos FileCommander**（`ellmos-filecommander-mcp`）に改名されました。
 
-レガシーパッケージ名 `bach-filecommander-mcp` は非推奨です。代わりに [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) を使用してください:
+2026年12月に、パッケージ名は再び変更され、[`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp) になりました。1.12.0 がこの名前での最初のリリースです。以前のパッケージ `ellmos-filecommander-mcp` と `bach-filecommander-mcp` は npm に残りますが、非推奨となり、今後更新されません。コマンド `ellmos-filecommander` は新しい `filecommander-mcp` と並んで引き続き使えるため、既存のクライアント設定では新しいパッケージをインストールするだけで済みます:
 
 ```bash
-npm uninstall -g bach-filecommander-mcp
-npm install -g ellmos-filecommander-mcp
+npm uninstall -g ellmos-filecommander-mcp bach-filecommander-mcp
+npm install -g filecommander-mcp
 ```
 
 ---
@@ -596,7 +596,7 @@ npm install -g ellmos-filecommander-mcp
 
 | サーバー | ツール数 | 対象領域 | npm |
 |--------|-------|-------|-----|
-| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **ファイルシステム、範囲制限付きインラインプレビュー、コンテンツ検索、既定アプリでの起動、プロセス管理、対話型セッション、クラウドロック対応の操作** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **ファイルシステム、範囲制限付きインラインプレビュー、コンテンツ検索、既定アプリでの起動、プロセス管理、対話型セッション、クラウドロック対応の操作** | **[`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp)** |
 | [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | コード解析、JSON 修復、インポート、差分、正規表現 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
 | [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | ファイル修復、フォーマット変換、バッチ操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
 | [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | AI アシスタント経由の n8n ワークフロー管理 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |

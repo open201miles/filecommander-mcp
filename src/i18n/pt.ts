@@ -466,7 +466,7 @@ export const pt: Translations = {
     description: "Busque uma página da web e retorne o conteúdo conforme o modo: extract (texto principal limpo), raw (corpo HTTP, truncado), links, forms ou headers. Ferramenta de rede somente leitura; alvos internos/privados são bloqueados por padrão (defina allow_private para sobrescrever).",
   },
   server: {
-    started: "🚀 Servidor MCP do ellmos FileCommander iniciado",
+    started: "🚀 Servidor MCP do FileCommander iniciado",
     languageSet: (lang) => formatMessage("Idioma definido para: {{lang}}", { "lang": lang }),
     languageGet: (lang, supported) => formatMessage("Idioma atual: {{lang}} (Suportados: {{supported}})", { "lang": lang, "supported": supported.join(", ") }),
   },

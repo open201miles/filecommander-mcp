@@ -1,5 +1,5 @@
 /**
- * Comprehensive test suite for ellmos-filecommander-mcp
+ * Comprehensive test suite for filecommander-mcp
  *
  * Tests the core logic of all major MCP tools using temporary files/directories.
  * Since the tool handlers are registered via server.registerTool() and not exported,

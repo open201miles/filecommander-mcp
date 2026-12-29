@@ -466,7 +466,7 @@ export const fr: Translations = {
     description: "Récupère une page web et renvoie le contenu selon le mode : extract (texte principal nettoyé), raw (corps HTTP tronqué), links pour les liens, forms pour les formulaires ou headers pour les en-têtes. Outil réseau en lecture seule ; les cibles internes/privées sont bloquées par défaut (définir allow_private pour outrepasser).",
   },
   server: {
-    started: "🚀 Serveur MCP ellmos FileCommander démarré",
+    started: "🚀 Serveur MCP FileCommander démarré",
     languageSet: (lang) => formatMessage("Langue définie sur : {{lang}}", { "lang": lang }),
     languageGet: (lang, supported) => formatMessage("Langue actuelle : {{lang}} (langues prises en charge : {{supported}})", { "lang": lang, "supported": supported.join(", ") }),
   },

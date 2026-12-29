@@ -3,7 +3,7 @@
   <img src="assets/filecommander_banner.jpg" alt="FileCommander banner" width="700">
 </p>
 
-# ellmos FileCommander MCP Server
+# FileCommander MCP Server
 
 [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.md) | [简体中文](README_zh.md) | [日本語](README_ja.md) | [Русский](README_ru.md) | [Français](README_fr.md) | [हिन्दी](README_hi.md) | [العربية](README_ar.md) | **বাংলা** | [Português](README_pt.md)
 
@@ -13,7 +13,7 @@ README নেভিগেশনে এই রিপোজিটরিতে উ�
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
-[![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
+[![npm version](https://img.shields.io/npm/v/filecommander-mcp.svg)](https://www.npmjs.com/package/filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-51-blueviolet.svg)](#tools-overview)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
@@ -37,7 +37,7 @@ README নেভিগেশনে এই রিপোজিটরিতে উ�
 
 **আবিষ্কারের কীওয়ার্ড:** লোকাল ফাইলসিস্টেম MCP সার্ভার, মাল্টি-ফাইল কনটেন্ট সার্চ MCP, নিরাপদ ডিলিট MCP, Recycle Bin MCP সার্ভার, প্রসেস ম্যানেজমেন্ট MCP, ইন্টারেকটিভ শেল MCP, AI এজেন্টের জন্য অ্যাসিঙ্ক ফাইল সার্চ, ক্লাউড-লক-সেফ ফাইল অপারেশন, Markdown থেকে PDF MCP, OCR MCP সার্ভার, ZIP আর্কাইভ MCP।
 
-**রেজিস্ট্রি স্ট্যাটাস:** [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp)-এ প্রকাশিত, [jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp) দ্বারা ইনডেক্সড, [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp)-এ দৃশ্যমান, [Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp)-এ তালিকাভুক্ত, এবং [`server.json`](server.json)-এর মাধ্যমে অফিসিয়াল MCP Registry-এর জন্য প্রস্তুত। কিছু তৃতীয় পক্ষের ডিরেক্টরি এখনও পুরানো ৪৩-টুল মেটাডেটা দেখায়, তাই তাদের রিইন্ডেক্স না হওয়া পর্যন্ত ক্যানোনিকাল README/npm মেটাডেটাই সত্যের উৎস হিসেবে থাকা উচিত।
+**রেজিস্ট্রি স্ট্যাটাস:** [npm](https://www.npmjs.com/package/filecommander-mcp)-এ প্রকাশিত, [jsDelivr](https://www.jsdelivr.com/package/npm/filecommander-mcp) দ্বারা ইনডেক্সড, [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp)-এ দৃশ্যমান, [Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp)-এ তালিকাভুক্ত, এবং [`server.json`](server.json)-এর মাধ্যমে অফিসিয়াল MCP Registry-এর জন্য প্রস্তুত। কিছু তৃতীয় পক্ষের ডিরেক্টরি এখনও পুরানো ৪৩-টুল মেটাডেটা দেখায়, তাই তাদের রিইন্ডেক্স না হওয়া পর্যন্ত ক্যানোনিকাল README/npm মেটাডেটাই সত্যের উৎস হিসেবে থাকা উচিত।
 
 > [!NOTE]
 > **AI এজেন্ট ও LLM ইন্টিগ্রেশনের জন্য:**
@@ -75,7 +75,7 @@ README নেভিগেশনে এই রিপোজিটরিতে উ�
 
 ```text
 +--------------------------------------------------------------------------------------------------+
-|                            ELLMOS FILECOMMANDER MCP ARCHITECTURAL TOPOLOGY                       |
+|                              FILECOMMANDER MCP      ARCHITECTURAL TOPOLOGY                       |
 +--------------------------------------------------------------------------------------------------+
 | [VIEW 1: CALLER RUNTIMES & AGENT CLIENTS]                                                        |
 |   * Autonomous Agents   : Claude Code, OpenAI Codex, Antigravity / Gemini, Kimi, Cursor          |
@@ -132,7 +132,7 @@ flowchart TD
         Stdio["Stdio Transport (JSON-RPC)"]
     end
 
-    subgraph Core["ellmos FileCommander Engine (51 Tools)"]
+    subgraph Core["FileCommander Engine (51 Tools)"]
         FS["Filesystem Engine\n(15 tools: read, bounded preview, write, edit, safe-delete, cloud-lock safe)"]
         Search["Search Engine\n(6 tools: explicit content search plus 5 async filename-search tools)"]
         Proc["Process & REPL Sessions\n(10 tools: exec, default-app opening, background proc, interactive REPLs)"]
@@ -257,7 +257,7 @@ FileCommander চারটি মূল ডেভেলপার, এজেন�
 
 ### উচ্চ-উদ্দেশ্যমূলক অনুসন্ধান ক্যোয়ারী ও আবিষ্কারযোগ্যতার ভেক্টর
 
-- **প্রাথমিক অনুসন্ধান ক্যোয়ারী:** `ellmos-filecommander-mcp`, `FileCommander MCP`, `filesystem MCP server`, `multi-file content search MCP`, `safe delete MCP`, `async file search MCP`, `process management MCP`, `Markdown PDF MCP`।
+- **প্রাথমিক অনুসন্ধান ক্যোয়ারী:** `filecommander-mcp`, `FileCommander MCP`, `filesystem MCP server`, `multi-file content search MCP`, `safe delete MCP`, `async file search MCP`, `process management MCP`, `Markdown PDF MCP`।
 - **মেশিন-পঠনযোগ্য মেটাডেটা:** AI এজেন্টদের জন্য স্ট্রাকচার্ড কনটেক্সট [`llms.txt`](llms.txt), [`server.json`](server.json) এবং [`glama.json`](glama.json)-এ রাখা হয়।
 - **কমপ্লায়েন্স ও অ্যাট্রিবিউশন:** [`THIRD_PARTY_LICENSES.md`](THIRD_PARTY_LICENSES.md) এবং [`NOTICE`](NOTICE)-এর বিপরীতে যাচাইকৃত।
 
@@ -274,14 +274,14 @@ FileCommander চারটি মূল ডেভেলপার, এজেন�
 ### বিকল্প ১: NPM থেকে ইনস্টল
 
 ```bash
-npm install -g ellmos-filecommander-mcp
+npm install -g filecommander-mcp
 ```
 
 ### বিকল্প ২: সোর্স থেকে ইনস্টল
 
 ```bash
 git clone https://github.com/open201miles/filecommander-mcp.git
-cd ellmos-filecommander-mcp
+cd filecommander-mcp
 npm ci
 npm run build
 ```
@@ -304,7 +304,7 @@ npm run build
 {
   "mcpServers": {
     "filecommander": {
-      "command": "ellmos-filecommander"
+      "command": "filecommander-mcp"
     }
   }
 }
@@ -327,7 +327,7 @@ npm run build
 
 ### অন্যান্য MCP ক্লায়েন্ট
 
-সার্ভারটি **stdio transport**-এর মাধ্যমে যোগাযোগ করে। আপনার MCP ক্লায়েন্টকে `dist/index.js` এন্ট্রি পয়েন্ট অথবা `ellmos-filecommander` বাইনারির দিকে নির্দেশ করুন।
+সার্ভারটি **stdio transport**-এর মাধ্যমে যোগাযোগ করে। আপনার MCP ক্লায়েন্টকে `dist/index.js` এন্ট্রি পয়েন্ট অথবা `filecommander-mcp` বাইনারির দিকে নির্দেশ করুন।
 
 ---
 
@@ -458,7 +458,7 @@ npm run build
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
 ## এক নজরে বৈশিষ্ট্য
 
-| কার্যপরিচালনার দিক | ellmos FileCommander MCP (৫১টি টুল) |
+| কার্যপরিচালনার দিক | FileCommander MCP (৫১টি টুল) |
 |-----------------------|:-----------------------------------:|
 | **টুলের পরিধি ও বিস্তার** `[INV-PROC-09]` | ৬টি ক্ষেত্রে **৫১টি সমন্বিত টুল** |
 | **নিরাপদে মুছে ফেলা ও পুনরুদ্ধার** `[INV-SAFE-02]` | **স্থানীয় OS Recycle Bin / Trash** (`fc_safe_delete`, Safety Mode) |
@@ -584,11 +584,11 @@ See [CHANGELOG.md](CHANGELOG.md) for the full version history.
 
 এই প্রকল্পটি মূলত **BACH FileCommander** (`bach-filecommander-mcp`) হিসেবে বিকশিত হয়েছিল। এটির নাম **ellmos FileCommander** (`ellmos-filecommander-mcp`) করা হয়েছে, এবং এটি [ellmos-ai](https://github.com/ellmos-ai) সংস্থার অংশ।
 
-পুরনো প্যাকেজের নাম `bach-filecommander-mcp` অবচয়িত (deprecated)। অনুগ্রহ করে এর পরিবর্তে [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp) ব্যবহার করুন:
+২০২৬ সালের ডিসেম্বরে প্যাকেজটির নাম আবার বদলে [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp) করা হয়েছে। সংস্করণ 1.12.0 এই নামের প্রথম রিলিজ। আগের প্যাকেজ `ellmos-filecommander-mcp` ও `bach-filecommander-mcp` npm-এ থাকবে, তবে সেগুলো অবচয়িত এবং আর আপডেট পাবে না। `ellmos-filecommander` কমান্ডটি নতুন `filecommander-mcp`-এর পাশাপাশি কাজ করতে থাকবে, তাই বিদ্যমান ক্লায়েন্ট কনফিগারেশনের জন্য শুধু নতুন প্যাকেজটি দরকার:
 
 ```bash
-npm uninstall -g bach-filecommander-mcp
-npm install -g ellmos-filecommander-mcp
+npm uninstall -g ellmos-filecommander-mcp bach-filecommander-mcp
+npm install -g filecommander-mcp
 ```
 
 ---
@@ -602,7 +602,7 @@ npm install -g ellmos-filecommander-mcp
 
 | সার্ভার | টুল | মনোযোগ | npm |
 |--------|-------|-------|-----|
-| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **ফাইলসিস্টেম, সীমিত ইনলাইন প্রিভিউ, কন্টেন্ট সার্চ, ডিফল্ট-অ্যাপ খোলা, প্রসেস ম্যানেজমেন্ট, ইন্টারেক্টিভ সেশন, ক্লাউড-লক-নিরাপদ অপারেশন** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **ফাইলসিস্টেম, সীমিত ইনলাইন প্রিভিউ, কন্টেন্ট সার্চ, ডিফল্ট-অ্যাপ খোলা, প্রসেস ম্যানেজমেন্ট, ইন্টারেক্টিভ সেশন, ক্লাউড-লক-নিরাপদ অপারেশন** | **[`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp)** |
 | [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | কোড বিশ্লেষণ, JSON মেরামত, ইম্পোর্ট, ডিফ, রেজেক্স | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
 | [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | ফাইল মেরামত, ফরম্যাট রূপান্তর, ব্যাচ অপারেশন | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
 | [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | AI সহকারীর মাধ্যমে n8n ওয়ার্কফ্লো ম্যানেজমেন্ট | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |

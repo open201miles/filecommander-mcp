@@ -15,7 +15,7 @@
 
 **This MCP server runs with the local permissions of the operating system user invoking it.**
 
-By design, `ellmos-filecommander-mcp` provides AI assistants and MCP clients with powerful local filesystem and process management capabilities. Its MCP transport is **Local-First** stdio, emits no telemetry, and runs in unprivileged standard user mode. It is not an absolute zero-egress system: `fc_web_fetch` performs outbound HTTP(S) access when explicitly invoked.
+By design, `filecommander-mcp` provides AI assistants and MCP clients with powerful local filesystem and process management capabilities. Its MCP transport is **Local-First** stdio, emits no telemetry, and runs in unprivileged standard user mode. It is not an absolute zero-egress system: `fc_web_fetch` performs outbound HTTP(S) access when explicitly invoked.
 
 ### Tool Risk Classification
 
@@ -70,7 +70,7 @@ We aim for an initial response SLA within 48 hours and a formal triage assessmen
 
 **Dieser MCP-Server arbeitet mit den Berechtigungen des lokalen Betriebssystem-Benutzers.**
 
-`ellmos-filecommander-mcp` stellt KI-Assistenten und MCP-Clients erweiterte Dateisystem- und Prozessverwaltungsfunktionen bereit. Sein MCP-Transport arbeitet **Local-First** über stdio, übermittelt keine Telemetrie und läuft im unprivilegierten Standard-Benutzerkontext. Das System ist nicht vollständig egressfrei: `fc_web_fetch` führt nach einem ausdrücklichen Aufruf ausgehende HTTP(S)-Zugriffe aus.
+`filecommander-mcp` stellt KI-Assistenten und MCP-Clients erweiterte Dateisystem- und Prozessverwaltungsfunktionen bereit. Sein MCP-Transport arbeitet **Local-First** über stdio, übermittelt keine Telemetrie und läuft im unprivilegierten Standard-Benutzerkontext. Das System ist nicht vollständig egressfrei: `fc_web_fetch` führt nach einem ausdrücklichen Aufruf ausgehende HTTP(S)-Zugriffe aus.
 
 ### Risikoklassifizierung der Werkzeuge
 
