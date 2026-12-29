@@ -15,6 +15,7 @@
 
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
+import type { CallToolResult } from "@modelcontextprotocol/sdk/types.js";
 // @ts-expect-error update-notifier (v7, ESM) liefert keine eigenen Typdeklarationen
 import updateNotifier from "update-notifier";
 import { createRequire } from "node:module";
@@ -54,6 +55,7 @@ import {
 } from "./open-path.js";
 import { previewFile, PreviewFileError } from "./preview-file.js";
 import { inspectCloudTargetState } from "./cloud-lock.js";
+import { clock, CountdownError, CountdownSession, leftMs, parseDuration, stateOf, type Countdown } from "./countdown.js";
 
 const execAsync = promisify(exec);
 const nodeRequire = createRequire(import.meta.url);
@@ -66,6 +68,30 @@ const server = new McpServer({
   name: "ellmos-filecommander-mcp",
   version: "1.11.6"
 });
+
+// ============================================================================
+// Remaining time on every tool result
+// ============================================================================
+
+const countdowns = new CountdownSession();
+
+function countdownLine(item: Countdown): string {
+  const now = Date.now();
+  const text = t().fc_countdown;
+  const name = countdowns.isLimit(item.id) ? text.yourLimit(item.name) : item.name;
+  return text[stateOf(item, now)](name, clock(leftMs(item, now)));
+}
+
+// A model has no clock of its own. While a countdown of this session exists, every result says how much
+// time is left, as a separate text block so that the result itself stays unchanged.
+const registerTool = server.registerTool.bind(server) as (name: string, config: never, handler: never) => never;
+server.registerTool = ((name: string, config: never, handler: (...args: unknown[]) => Promise<CallToolResult>) =>
+  registerTool(name, config, (async (...args: unknown[]) => {
+    const result = await handler(...args);
+    const own = name === "fc_countdown" ? [] : await countdowns.own();
+    if (own.length === 0) return result;
+    return { ...result, content: [...result.content, { type: "text", text: own.map(countdownLine).join("\n") }] };
+  }) as never)) as typeof server.registerTool;
 
 // ============================================================================
 // Process Session Management (für interaktive Prozesse)
@@ -1985,6 +2011,67 @@ Returns:
     return {
       content: [{ type: "text", text: output.join('\n') }]
     };
+  }
+);
+
+// ============================================================================
+// Tool: Countdown
+// ============================================================================
+
+server.registerTool(
+  "fc_countdown",
+  {
+    title: "Countdown",
+    description: `Start a countdown so that you know how much time is left. While it exists, every result of this server ends with the remaining time.
+
+Actions:
+  - start: needs name and duration (90s, 5m, 1h30m, 5:00)
+  - show: the countdowns of this session
+  - list: also those of other sessions and programs
+  - pause, resume, stop: by id, otherwise the last one started here. Stop yours when the work is done.
+
+A fixed limit set by another program is shown but cannot be changed.`,
+    inputSchema: {
+      action: z.enum(["start", "show", "list", "pause", "resume", "stop"]).describe("What to do"),
+      name: z.string().optional().describe("start: what the time is for, one line"),
+      duration: z.string().optional().describe("start: 90s, 5m, 1h30m or 5:00"),
+      owner: z.string().optional().describe("start: name of your session, visible to others in the list"),
+      id: z.string().optional().describe("pause, resume, stop: id from start or list")
+    },
+    annotations: {
+      readOnlyHint: false,
+      destructiveHint: true,
+      idempotentHint: false,
+      openWorldHint: false
+    }
+  },
+  async ({ action, name, duration, owner, id }) => {
+    const text = t().fc_countdown;
+    const row = (item: Countdown) => [
+      countdownLine(item), `id ${item.id}`, item.owner,
+      countdowns.isOwn(item.id) && text.thisSession, item.fixed && text.fixedLimit
+    ].filter(Boolean).join(" \u00B7 ");
+    const answer = (message: string, isError = false) => ({ isError, content: [{ type: "text" as const, text: message }] });
+    try {
+      switch (action) {
+        case "start":
+          if (!name || !duration) return answer(text.startNeeds, true);
+          return answer(row(await countdowns.start(name, parseDuration(duration), owner)));
+        case "pause":
+          return answer(row(await countdowns.pause(id)));
+        case "resume":
+          return answer(row(await countdowns.resume(id)));
+        case "stop":
+          return answer(text.stopped((await countdowns.stop(id)).name));
+        default: {
+          const found = action === "list" ? await countdowns.list() : await countdowns.own();
+          return answer(found.map(row).join("\n") || text.none);
+        }
+      }
+    } catch (error) {
+      if (error instanceof CountdownError) return answer(text.errors[error.code](error.subject), true);
+      return answer(t().common.error(error instanceof Error ? error.message : String(error)), true);
+    }
   }
 );
 

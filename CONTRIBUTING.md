@@ -7,7 +7,7 @@
 <a id="english"></a>
 ## English
 
-Thank you for your interest in contributing to **ellmos-filecommander-mcp** (`open201miles/filecommander-mcp`), a production-grade 50-tool Model Context Protocol (MCP) server providing filesystem management, bounded multi-file content search, default-app path opening, process control, interactive REPL sessions, and format conversion over local stdio transport.
+Thank you for your interest in contributing to **ellmos-filecommander-mcp** (`open201miles/filecommander-mcp`), a production-grade 51-tool Model Context Protocol (MCP) server providing filesystem management, bounded multi-file content search, default-app path opening, process control, interactive REPL sessions, and format conversion over local stdio transport.
 
 ### 1. Architectural Principles & 10 Governance Invariants
 
@@ -65,7 +65,7 @@ This software is provided free of charge as open-source software under the MIT L
 <a id="deutsch"></a>
 ## Deutsch
 
-Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-filecommander-mcp** (`open201miles/filecommander-mcp`), einem praxiserprobten 50-Tool Model Context Protocol (MCP) Server für Dateisystemverwaltung, begrenzte Mehrdatei-Inhaltssuche, Standard-App-Pfadöffnung, Prozesssteuerung, interaktive REPL-Sitzungen und Formatkonvertierung über lokalen stdio-Transport.
+Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-filecommander-mcp** (`open201miles/filecommander-mcp`), einem praxiserprobten 51-Tool Model Context Protocol (MCP) Server für Dateisystemverwaltung, begrenzte Mehrdatei-Inhaltssuche, Standard-App-Pfadöffnung, Prozesssteuerung, interaktive REPL-Sitzungen und Formatkonvertierung über lokalen stdio-Transport.
 
 ### 1. Architektur-Prinzipien & 10 Governance-Invarianten
 

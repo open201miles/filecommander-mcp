@@ -223,6 +223,29 @@ export const en: Translations = {
     labelTimezone: 'Timezone',
   },
 
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `Your time limit (${name})`,
+    running: (name, clock) => `\u23F3 ${name}: ${clock} left`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name}: paused, ${clock} left`,
+    expired: (name) => `\u23F0 ${name}: time is up`,
+    stopped: (name) => `\u2705 Countdown removed: ${name}`,
+    none: `No countdowns.`,
+    thisSession: `this session`,
+    fixedLimit: `fixed limit`,
+    startNeeds: `\u274C start needs name and duration.`,
+    errors: {
+      unknown: (subject) => `\u274C No countdown with id ${subject}`,
+      unreadable: (subject) => `\u274C Countdown file is not readable: ${subject}`,
+      fixed: (subject) => `\u274C Countdown ${subject} is a fixed limit that ends anyway. It cannot be changed.`,
+      state: (subject) => `\u274C Countdown ${subject} is not in the right state for this.`,
+      duration: (subject) => `\u274C Unknown duration: ${subject}. Examples: 90s, 5m, 1h30m, 5:00 (at most 366 days).`,
+      text: () => `\u274C name and owner must be one line of at most 200 characters.`,
+      folder: (subject) => `\u274C COUNTDOWN_DIR must be an absolute path: ${subject}`,
+      idNeeded: () => `\u274C No countdown was started here. Please give an id.`,
+    },
+  },
+
   // ==================== fc_read_multiple_files ====================
   fc_read_multiple_files: {
     notFound: 'Not found',

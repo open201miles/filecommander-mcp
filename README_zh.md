@@ -15,7 +15,7 @@ README 导航会列出本仓库提供的文档语言。FileCommander 的运行�
 [![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
-[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
+[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-51-blueviolet.svg)](#tools-overview)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -27,13 +27,13 @@ README 导航会列出本仓库提供的文档语言。FileCommander 的运行�
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--10--03-blue.svg)](llms.txt)
 
 > **快速导航：**
-> 1. [概述](#sec-01) | 2. [系统架构](#sec-02) | 3. [端到端执行生命周期](#sec-03) | 4. [核心能力与安全不变量](#sec-04) | 5. [目标用户画像与可发现性](#sec-05) | 6. [安装与前置条件](#sec-06) | 7. [配置与客户端设置](#sec-07) | 8. [工具概览（50 个工具）](#sec-08) | 9. [特性一览](#sec-09) | 10. [工具前缀与命名约定](#sec-10) | 11. [治理与运行时不变量](#sec-11) | 12. [安全架构与工具风险](#sec-12) | 13. [测试、质量门禁与验证](#sec-13) | 14. [变更日志与版本控制](#sec-14) | 15. [一级 SBOM 与第三方许可证](#sec-15) | 16. [历史与演进](#sec-16) | 17. [ellmos-ai 生态系统与合作伙伴矩阵](#sec-17) | 18. [法定声明（德国民法典第 521 条）与责任免责声明](#sec-18)
+> 1. [概述](#sec-01) | 2. [系统架构](#sec-02) | 3. [端到端执行生命周期](#sec-03) | 4. [核心能力与安全不变量](#sec-04) | 5. [目标用户画像与可发现性](#sec-05) | 6. [安装与前置条件](#sec-06) | 7. [配置与客户端设置](#sec-07) | 8. [工具概览（51 个工具）](#sec-08) | 9. [特性一览](#sec-09) | 10. [工具前缀与命名约定](#sec-10) | 11. [治理与运行时不变量](#sec-11) | 12. [安全架构与工具风险](#sec-12) | 13. [测试、质量门禁与验证](#sec-13) | 14. [变更日志与版本控制](#sec-14) | 15. [一级 SBOM 与第三方许可证](#sec-15) | 16. [历史与演进](#sec-16) | 17. [ellmos-ai 生态系统与合作伙伴矩阵](#sec-17) | 18. [法定声明（德国民法典第 521 条）与责任免责声明](#sec-18)
 >
 > | 直接链接：[🛡️ 安全政策](SECURITY.md) • [🤝 贡献指南](CONTRIBUTING.md) • [⚖️ 第三方许可证](THIRD_PARTY_LICENSES.md) • [📄 纯文本 SBOM](THIRD_PARTY_LICENSES.txt) • [🤖 LLM 上下文（llms.txt）](llms.txt) • [📋 标准声明](NOTICE) |
 
 一个功能全面的 **模型上下文协议（MCP）服务器**，为 AI 助手提供完整的文件系统访问、有界的多文件内容搜索、进程管理、交互式 Shell 会话以及异步文件名搜索能力。
 
-单个服务器提供 **50 个工具**，涵盖 AI 智能体与本地系统交互所需的一切功能。
+单个服务器提供 **51 个工具**，涵盖 AI 智能体与本地系统交互所需的一切功能。
 
 **发现关键词：** 本地文件系统 MCP 服务器、多文件内容搜索 MCP、安全删除 MCP、回收站 MCP 服务器、进程管理 MCP、交互式 Shell MCP、面向 AI 智能体的异步文件搜索、云锁安全文件操作、Markdown 转 PDF MCP、OCR MCP 服务器、ZIP 压缩包 MCP。
 
@@ -41,7 +41,7 @@ README 导航会列出本仓库提供的文档语言。FileCommander 的运行�
 
 > [!NOTE]
 > **面向 AI 智能体与 LLM 集成：**
-> FileCommander 通过标准 stdio 传输提供 **50 个专用工具**。所有工具名称均使用 `fc_` 前缀，以防止命名空间冲突。对于 LLM，紧凑的上下文与模式概览可见于 [`llms.txt`](llms.txt) 和 [`server.json`](server.json)。
+> FileCommander 通过标准 stdio 传输提供 **51 个专用工具**。所有工具名称均使用 `fc_` 前缀，以防止命名空间冲突。对于 LLM，紧凑的上下文与模式概览可见于 [`llms.txt`](llms.txt) 和 [`server.json`](server.json)。
 
 ---
 
@@ -81,7 +81,7 @@ README 导航会列出本仓库提供的文档语言。FileCommander 的运行�
 |   * Autonomous Agents   : Claude Code, OpenAI Codex, Antigravity / Gemini, Kimi, Cursor          |
 |   * Agent Frameworks    : AutoGen, CrewAI, LangChain, LlamaIndex, Custom Python / TS Clients    |
 |   * Transport Protocols : Model Context Protocol (MCP stdio), JSON-RPC 2.0 Framing               |
-|   * Tool Surface        : 50 Unified Specialized Tools (fc_* namespace collision isolation)       |
+|   * Tool Surface        : 51 Unified Specialized Tools (fc_* namespace collision isolation)       |
 |   * Schema Contract     : Stdio transport, dynamic runtime i18n parameter parsing (Zod validated)|
 +--------------------------------------------------------------------------------------------------+
 |                                                |                                                 |
@@ -132,7 +132,7 @@ flowchart TD
         Stdio["Stdio Transport (JSON-RPC)"]
     end
 
-    subgraph Core["ellmos FileCommander Engine (50 Tools)"]
+    subgraph Core["ellmos FileCommander Engine (51 Tools)"]
         FS["Filesystem Engine\n(15 tools: read, bounded preview, write, edit, safe-delete, cloud-lock safe)"]
         Search["Search Engine\n(6 tools: explicit content search plus 5 async filename-search tools)"]
         Proc["Process & REPL Sessions\n(10 tools: exec, default-app opening, background proc, interactive REPLs)"]
@@ -250,7 +250,7 @@ FileCommander 专为四类核心用户画像而构建并经过验证:开发者�
 - **概述:** 解决方案架构师与数据工程师,负责集成本地文件、规范化异构配置格式、校验加密哈希并生成报告。
 - **主要运营痛点:** 需要 4-6 个不同单一用途服务器的 MCP 服务器泛滥、跨工具的 UTF-8 字节序列损坏(乱码),以及定制解析脚本。
 - **FileCommander 解决方案:**
-  - 全面的 50 工具单服务器部署,消除多服务器泛滥与进程开销。
+  - 全面的 51 工具单服务器部署,消除多服务器泛滥与进程开销。
   - 跨 7 种结构化格式(`fc_convert_format`:JSON、YAML、TOML、XML、CSV、INI、TOON)的无损声明式转换。
   - 用于自愈流水线的内置文件修复引擎(`fc_fix_encoding`、`fc_fix_json`、`fc_cleanup_file`)。
   - 加密校验和(`fc_checksum`:SHA-256、SHA-512、MD5、SHA-1)以及 Markdown 到 PDF/HTML 的渲染(`fc_md_to_pdf`、`fc_md_to_html`)。
@@ -422,11 +422,12 @@ npm run build
 |------|-------------|
 | `fc_check_cloud_lock` | 报告静态的云同步上下文和目标状态;在没有证据的情况下,切勿声称存在活动锁(Windows) |
 
-### 系统(4 个工具)
+### 系统(5 个工具)
 
 | 工具 | 描述 |
 |------|-------------|
 | `fc_get_time` | 获取当前系统时间及时区信息 |
+| `fc_countdown` | 启动、暂停和停止倒计时。只要倒计时存在，每个结果末尾都会显示剩余时间 |
 | `fc_set_safe_mode` | 切换安全模式:所有删除操作均经由回收站/废纸篓 |
 | `fc_set_language` | 设置运行时语言（`de`、`en`、`es`、`zh`、`ja`、`ru`、`fr`、`hi`、`ar`、`bn` 或 `pt`） |
 | `fc_get_language` | 读取当前运行时语言及全部 11 个受支持的语言代码 |
@@ -444,16 +445,16 @@ npm run build
 |------|-------------|
 | `fc_web_fetch` | 抓取网页,并按 `mode` 返回内容:extract(清理后的正文)、raw(HTTP 响应体)、links(链接)、forms(表单)或 headers(响应头)。只读网络工具;SSRF 防护默认阻止内部/私有目标。 |
 
-**总计:50 个工具**
+**总计:51 个工具**
 
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
 ## 特性一览
 
-| 操作维度 | ellmos FileCommander MCP（50 个工具） |
+| 操作维度 | ellmos FileCommander MCP（51 个工具） |
 |-----------------------|:-----------------------------------:|
-| **工具广度与范围** `[INV-PROC-09]` | **跨 6 个领域的 50 个统一工具** |
+| **工具广度与范围** `[INV-PROC-09]` | **跨 6 个领域的 51 个统一工具** |
 | **安全删除与恢复** `[INV-SAFE-02]` | **原生操作系统回收站 / 废纸篓**（`fc_safe_delete`，安全模式） |
 | **云锁定与同步韧性** `[INV-LOCK-03]` | **自动回退**（复制 + SHA-256 校验 + 在 EPERM/EBUSY 时解除链接） |
 | **有界搜索与密钥脱敏** `[INV-SRCH-05 / INV-MASK-06]` | **有界搜索**（最多 50 个文件、10 MB，自动脱敏 API 令牌） |
@@ -470,7 +471,7 @@ npm run build
 - 唯一在搜索片段中**自动脱敏密钥与 Bearer 令牌**的 MCP 服务器
 - 内置 **JSON 修复**、**乱码编码修复**和**重复检测**
 - 内置**云锁安全的文件操作**，具备自动复制、校验、删除回退机制
-- 最全面的单服务器方案（**50 个工具**），避免多服务器泛滥
+- 最全面的单服务器方案（**51 个工具**），避免多服务器泛滥
 
 ---
 
@@ -542,7 +543,7 @@ npm test
 
 ### 测试
 
-本项目包含 **255 个 Vitest 测试以及 71 个独立的 i18n 检查(共 326 项)**,涵盖文件系统操作、以元数据优先的内联预览、有界内容搜索、原生默认处理程序启动、格式转换、编码修复、归档处理、重复检测、语言包、工具注解、真实 stdio 行为以及安全边界。
+本项目包含 **301 个 Vitest 测试以及 72 个独立的 i18n 检查(共 373 项)**,涵盖文件系统操作、以元数据优先的内联预览、有界内容搜索、原生默认处理程序启动、格式转换、编码修复、归档处理、重复检测、语言包、工具注解、真实 stdio 行为以及安全边界。
 
 ```bash
 npm test              # Run all tests
@@ -595,7 +596,7 @@ npm install -g ellmos-filecommander-mcp
 
 | 服务器 | 工具数 | 重点 | npm |
 |--------|-------|-------|-----|
-| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **50** | **文件系统、有界内联预览、内容搜索、默认应用打开、进程管理、交互式会话、云锁安全操作** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **文件系统、有界内联预览、内容搜索、默认应用打开、进程管理、交互式会话、云锁安全操作** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
 | [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | 代码分析、JSON 修复、导入、差异比较、正则表达式 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
 | [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | 文件修复、格式转换、批量操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
 | [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | 通过 AI 助手管理 n8n 工作流 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |

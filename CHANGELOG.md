@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+### Added
+- **`fc_countdown`:** start, pause, resume, stop and list countdowns. While one of this session exists, every
+  tool result ends with the time left as a separate text block. Countdowns are files in the shared format
+  `countdown.v1`, so other programs can read them and an agent started with `COUNTDOWN_ID` sees its time limit.
+  Tool count: 51.
+
 ### MCP Registry
 - Updated the parity-test comment: the registry marks `1.11.6` as `isLatest` (measured 2026-12-07).
 

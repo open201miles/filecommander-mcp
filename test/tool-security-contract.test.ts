@@ -55,9 +55,9 @@ function registeredToolAnnotations(): Map<string, AnnotationMap> {
 }
 
 describe('MCP tool security contract', () => {
-  it('registers all 50 tools with every standard boolean annotation', () => {
+  it('registers all 51 tools with every standard boolean annotation', () => {
     const tools = registeredToolAnnotations();
-    expect(tools.size).toBe(50);
+    expect(tools.size).toBe(51);
     expect(sourceText).not.toMatch(/server\.tool\s*\(/);
 
     for (const [name, annotations] of tools) {

@@ -20,7 +20,7 @@
     "mcp-server"
   ],
   "tools": {
-    "count": 50
+    "count": 51
   },
   "features": [
     "Filesystem operations",

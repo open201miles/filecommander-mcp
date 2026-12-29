@@ -200,6 +200,29 @@ export const ru: Translations = {
     labelTimezone: 'Часовой пояс',
   },
 
+  // ==================== fc_countdown ====================
+  fc_countdown: {
+    yourLimit: (name) => `Ваш лимит времени (${name})`,
+    running: (name, clock) => `\u23F3 ${name}: осталось ${clock}`,
+    paused: (name, clock) => `\u23F8\uFE0F ${name}: пауза, осталось ${clock}`,
+    expired: (name) => `\u23F0 ${name}: время вышло`,
+    stopped: (name) => `\u2705 Обратный отсчёт удалён: ${name}`,
+    none: `Обратных отсчётов нет.`,
+    thisSession: `этот сеанс`,
+    fixedLimit: `жёсткий предел`,
+    startNeeds: `\u274C Для start нужны name и duration.`,
+    errors: {
+      unknown: (subject) => `\u274C Нет обратного отсчёта с id ${subject}`,
+      unreadable: (subject) => `\u274C Не удаётся прочитать файл обратного отсчёта: ${subject}`,
+      fixed: (subject) => `\u274C Обратный отсчёт ${subject} — жёсткий предел, который наступит в любом случае. Изменить его нельзя.`,
+      state: (subject) => `\u274C Состояние обратного отсчёта ${subject} не позволяет это сделать.`,
+      duration: (subject) => `\u274C Неизвестная длительность: ${subject}. Примеры: 90s, 5m, 1h30m, 5:00 (не более 366 дней).`,
+      text: () => `\u274C name и owner должны занимать одну строку не длиннее 200 символов.`,
+      folder: (subject) => `\u274C COUNTDOWN_DIR должен быть абсолютным путём: ${subject}`,
+      idNeeded: () => `\u274C Здесь не запускали обратный отсчёт. Укажите id.`,
+    },
+  },
+
   fc_read_multiple_files: {
     notFound: 'Не найдено',
     isDirectory: 'Это каталог',

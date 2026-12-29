@@ -15,7 +15,7 @@ La navigation du README répertorie les langues de documentation disponibles dan
 [![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
 [![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
-[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-50-blueviolet.svg)](#tools-overview)
+[![MCP Tools](https://img.shields.io/badge/MCP%20Tools-51-blueviolet.svg)](#tools-overview)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
 [![Safe Delete](https://img.shields.io/badge/safety-recycle--bin%20%7C%20trash-blue.svg)](#why-filecommander)
 [![Attribution: NOTICE](https://img.shields.io/badge/attribution-NOTICE-blue.svg)](NOTICE)
@@ -27,13 +27,13 @@ La navigation du README répertorie les langues de documentation disponibles dan
 [![Last-Checked](https://img.shields.io/badge/last--checked-2026--10--03-blue.svg)](llms.txt)
 
 > **Navigation rapide :**
-> 1. [Vue d'ensemble](#sec-01) | 2. [Architecture du système](#sec-02) | 3. [Cycle de vie d'exécution de bout en bout](#sec-03) | 4. [Capacités principales et invariants de sécurité](#sec-04) | 5. [Profils cibles et découvrabilité](#sec-05) | 6. [Installation et prérequis](#sec-06) | 7. [Configuration et intégration client](#sec-07) | 8. [Aperçu des outils (50 outils)](#sec-08) | 9. [Caractéristiques en bref](#sec-09) | 10. [Préfixe des outils et convention de nommage](#sec-10) | 11. [Gouvernance et invariants d'exécution](#sec-11) | 12. [Architecture de sécurité et risques des outils](#sec-12) | 13. [Tests, portes de qualité et vérification](#sec-13) | 14. [Journal des modifications et versionnage](#sec-14) | 15. [SBOM de niveau 1 et licences tierces](#sec-15) | 16. [Historique et évolution](#sec-16) | 17. [Écosystème ellmos-ai et matrice des partenaires](#sec-17) | 18. [Mention légale (§ 521 BGB) et clause de non-responsabilité](#sec-18)
+> 1. [Vue d'ensemble](#sec-01) | 2. [Architecture du système](#sec-02) | 3. [Cycle de vie d'exécution de bout en bout](#sec-03) | 4. [Capacités principales et invariants de sécurité](#sec-04) | 5. [Profils cibles et découvrabilité](#sec-05) | 6. [Installation et prérequis](#sec-06) | 7. [Configuration et intégration client](#sec-07) | 8. [Aperçu des outils (51 outils)](#sec-08) | 9. [Caractéristiques en bref](#sec-09) | 10. [Préfixe des outils et convention de nommage](#sec-10) | 11. [Gouvernance et invariants d'exécution](#sec-11) | 12. [Architecture de sécurité et risques des outils](#sec-12) | 13. [Tests, portes de qualité et vérification](#sec-13) | 14. [Journal des modifications et versionnage](#sec-14) | 15. [SBOM de niveau 1 et licences tierces](#sec-15) | 16. [Historique et évolution](#sec-16) | 17. [Écosystème ellmos-ai et matrice des partenaires](#sec-17) | 18. [Mention légale (§ 521 BGB) et clause de non-responsabilité](#sec-18)
 >
 > | Références directes : [🛡️ Politique de sécurité](SECURITY.md) • [🤝 Contribuer](CONTRIBUTING.md) • [⚖️ Licences tierces](THIRD_PARTY_LICENSES.md) • [📄 SBOM en texte brut](THIRD_PARTY_LICENSES.txt) • [🤖 Contexte LLM (llms.txt)](llms.txt) • [📋 Mention canonique](NOTICE) |
 
 Un **serveur Model Context Protocol (MCP)** complet qui donne aux assistants IA un accès complet au système de fichiers, une recherche de contenu bornée sur plusieurs fichiers, la gestion des processus, des sessions shell interactives et des capacités de recherche asynchrone de noms de fichiers.
 
-**50 outils** dans un seul serveur - tout ce dont un agent IA a besoin pour interagir avec le système local.
+**51 outils** dans un seul serveur - tout ce dont un agent IA a besoin pour interagir avec le système local.
 
 **Mots-clés de découvrabilité :** serveur MCP de système de fichiers local, MCP de recherche de contenu multi-fichiers, MCP de suppression sécurisée, serveur MCP de la Corbeille, MCP de gestion de processus, MCP de shell interactif, recherche de fichiers asynchrone pour agents IA, opérations sur fichiers sûres face aux verrous cloud, MCP de conversion Markdown vers PDF, serveur MCP OCR, MCP d'archives ZIP.
 
@@ -41,7 +41,7 @@ Un **serveur Model Context Protocol (MCP)** complet qui donne aux assistants IA 
 
 > [!NOTE]
 > **Pour les agents IA et les intégrations LLM :**
-> FileCommander fournit **50 outils spécialisés** accessibles via le transport stdio standard. Tous les noms d'outils utilisent le préfixe `fc_` afin d'éviter les collisions d'espaces de noms. Pour les LLM, des aperçus compacts du contexte et des schémas sont disponibles dans [`llms.txt`](llms.txt) et [`server.json`](server.json).
+> FileCommander fournit **51 outils spécialisés** accessibles via le transport stdio standard. Tous les noms d'outils utilisent le préfixe `fc_` afin d'éviter les collisions d'espaces de noms. Pour les LLM, des aperçus compacts du contexte et des schémas sont disponibles dans [`llms.txt`](llms.txt) et [`server.json`](server.json).
 
 ---
 
@@ -81,7 +81,7 @@ La plupart des serveurs MCP de système de fichiers ne couvrent que les opérati
 |   * Autonomous Agents   : Claude Code, OpenAI Codex, Antigravity / Gemini, Kimi, Cursor          |
 |   * Agent Frameworks    : AutoGen, CrewAI, LangChain, LlamaIndex, Custom Python / TS Clients    |
 |   * Transport Protocols : Model Context Protocol (MCP stdio), JSON-RPC 2.0 Framing               |
-|   * Tool Surface        : 50 Unified Specialized Tools (fc_* namespace collision isolation)       |
+|   * Tool Surface        : 51 Unified Specialized Tools (fc_* namespace collision isolation)       |
 |   * Schema Contract     : Stdio transport, dynamic runtime i18n parameter parsing (Zod validated)|
 +--------------------------------------------------------------------------------------------------+
 |                                                |                                                 |
@@ -132,7 +132,7 @@ flowchart TD
         Stdio["Stdio Transport (JSON-RPC)"]
     end
 
-    subgraph Core["ellmos FileCommander Engine (50 Tools)"]
+    subgraph Core["ellmos FileCommander Engine (51 Tools)"]
         FS["Filesystem Engine\n(15 tools: read, bounded preview, write, edit, safe-delete, cloud-lock safe)"]
         Search["Search Engine\n(6 tools: explicit content search plus 5 async filename-search tools)"]
         Proc["Process & REPL Sessions\n(10 tools: exec, default-app opening, background proc, interactive REPLs)"]
@@ -250,7 +250,7 @@ FileCommander est spécialement conçu et validé pour quatre personas principau
 - **Profil :** Architectes de solutions et ingénieurs de données qui intègrent des fichiers locaux, normalisent des formats de configuration hétérogènes, valident des empreintes cryptographiques et génèrent des rapports.
 - **Principaux points de douleur opérationnels :** Prolifération de serveurs MCP nécessitant 4 à 6 serveurs disparates à usage unique, séquences d'octets UTF-8 corrompues (mojibake) à travers les outils, et scripts d'analyse sur mesure.
 - **Solution FileCommander :**
-  - Déploiement sur serveur unique de 50 outils, éliminant la prolifération de serveurs multiples et la surcharge de processus.
+  - Déploiement sur serveur unique de 51 outils, éliminant la prolifération de serveurs multiples et la surcharge de processus.
   - Conversion déclarative sans perte entre 7 formats structurés (`fc_convert_format` : JSON, YAML, TOML, XML, CSV, INI, TOON).
   - Moteurs intégrés de réparation de fichiers (`fc_fix_encoding`, `fc_fix_json`, `fc_cleanup_file`) pour des pipelines auto-réparateurs.
   - Sommes de contrôle cryptographiques (`fc_checksum` : SHA-256, SHA-512, MD5, SHA-1) et rendu Markdown vers PDF/HTML (`fc_md_to_pdf`, `fc_md_to_html`).
@@ -428,11 +428,12 @@ Le serveur communique via le **transport stdio**. Pointez votre client MCP vers 
 |------|-------------|
 | `fc_check_cloud_lock` | Signaler le contexte statique de synchronisation cloud et l'état cible ; ne jamais affirmer un verrou actif sans preuve (Windows) |
 
-### Système (4 outils)
+### Système (5 outils)
 
 | Outil | Description |
 |------|-------------|
 | `fc_get_time` | Obtenir l'heure système actuelle avec les informations de fuseau horaire |
+| `fc_countdown` | Démarrer, mettre en pause et arrêter un compte à rebours. Tant qu'il existe, chaque résultat se termine par le temps restant |
 | `fc_set_safe_mode` | Activer ou désactiver le mode sécurisé : toutes les suppressions passent par la Corbeille |
 | `fc_set_language` | Définir la langue d’exécution (`de`, `en`, `es`, `zh`, `ja`, `ru`, `fr`, `hi`, `ar`, `bn` ou `pt`) |
 | `fc_get_language` | Lire la langue d’exécution active et les 11 codes pris en charge |
@@ -450,16 +451,16 @@ Le serveur communique via le **transport stdio**. Pointez votre client MCP vers 
 |------|-------------|
 | `fc_web_fetch` | Récupérer une page web et renvoyer le contenu selon `mode` : extract (texte principal nettoyé), raw (corps HTTP), links, forms ou headers. Outil réseau en lecture seule ; le garde SSRF bloque les cibles internes/privées par défaut. |
 
-**Total : 50 outils**
+**Total : 51 outils**
 
 ---
 
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
 ## Caractéristiques en bref
 
-| Dimension opérationnelle | ellmos FileCommander MCP (50 outils) |
+| Dimension opérationnelle | ellmos FileCommander MCP (51 outils) |
 |-----------------------|:-----------------------------------:|
-| **Étendue et portée des outils** `[INV-PROC-09]` | **50 outils unifiés** répartis sur 6 domaines |
+| **Étendue et portée des outils** `[INV-PROC-09]` | **51 outils unifiés** répartis sur 6 domaines |
 | **Suppression sûre et récupération** `[INV-SAFE-02]` | **Corbeille native du système d'exploitation** (`fc_safe_delete`, mode sécurisé) |
 | **Résilience face au verrouillage et à la synchronisation cloud** `[INV-LOCK-03]` | **Repli automatique** (copie + vérification SHA-256 + suppression du lien sur EPERM/EBUSY) |
 | **Recherche bornée et masquage des secrets** `[INV-SRCH-05 / INV-MASK-06]` | **Recherche bornée** (50 fichiers max, 10 Mo, masquage automatique des jetons d'API) |
@@ -476,7 +477,7 @@ Le serveur communique via le **transport stdio**. Pointez votre client MCP vers 
 - Seul serveur MCP avec **masquage automatisé des secrets et des jetons porteurs** dans les extraits de recherche
 - **Réparation JSON**, **correction d'encodage mojibake** et **détection des doublons** intégrées
 - Opérations sur fichiers **sûres face au verrouillage cloud** intégrées, avec repli automatique copie + vérification + suppression
-- Solution monoserveur la plus complète (**50 outils**), évitant la prolifération de serveurs multiples
+- Solution monoserveur la plus complète (**51 outils**), évitant la prolifération de serveurs multiples
 
 ---
 
@@ -548,7 +549,7 @@ npm test
 
 ### Tests
 
-Le projet comprend **255 tests Vitest et 71 vérifications i18n autonomes (326 au total)** couvrant les opérations sur le système de fichiers, l'aperçu intégré privilégiant les métadonnées, la recherche de contenu bornée, le lancement natif via l'application par défaut, la conversion de format, la réparation d'encodage, la gestion des archives, la détection des doublons, les packs de langues, les annotations d'outils, le comportement réel du stdio et les limites de sécurité.
+Le projet comprend **301 tests Vitest et 72 vérifications i18n autonomes (373 au total)** couvrant les opérations sur le système de fichiers, l'aperçu intégré privilégiant les métadonnées, la recherche de contenu bornée, le lancement natif via l'application par défaut, la conversion de format, la réparation d'encodage, la gestion des archives, la détection des doublons, les packs de langues, les annotations d'outils, le comportement réel du stdio et les limites de sécurité.
 
 ```bash
 npm test              # Run all tests
@@ -601,7 +602,7 @@ Ce serveur MCP fait partie de l'écosystème **[ellmos-ai](https://github.com/el
 
 | Serveur | Outils | Domaine | npm |
 |--------|-------|-----|-----|
-| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **50** | **Système de fichiers, aperçu intégré borné, recherche de contenu, ouverture avec l'application par défaut, gestion des processus, sessions interactives, opérations sûres vis-à-vis des verrouillages cloud** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **Système de fichiers, aperçu intégré borné, recherche de contenu, ouverture avec l'application par défaut, gestion des processus, sessions interactives, opérations sûres vis-à-vis des verrouillages cloud** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
 | [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | Analyse de code, réparation JSON, imports, diffs, regex | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
 | [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | Réparation de fichiers, conversion de formats, opérations par lots | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
 | [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | Gestion de workflows n8n via des assistants IA | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |
