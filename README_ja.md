@@ -578,7 +578,7 @@ Windows、macOS、Linux で **テスト検証済み** です。
 
 本プロジェクトは当初 **BACH FileCommander**（`bach-filecommander-mcp`）として開発されました。[ellmos-ai](https://github.com/ellmos-ai) 組織の一環として **ellmos FileCommander**（`ellmos-filecommander-mcp`）に改名されました。
 
-2026年12月に、パッケージ名は再び変更され、[`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp) になりました。1.12.0 がこの名前での最初のリリースです。以前のパッケージ `ellmos-filecommander-mcp` と `bach-filecommander-mcp` は npm に残りますが、非推奨となり、今後更新されません。コマンド `ellmos-filecommander` は新しい `filecommander-mcp` と並んで引き続き使えるます。クライアント設定がこのコマンドを呼び出している場合は、新しいパッケージをインストールするだけで済みます。`npx` の呼び出しやパスなどに古いパッケージ名 `ellmos-filecommander-mcp` が含まれている場合は、そこも変更してください:
+2026年12月に、パッケージ名は再び変更され、[`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp) になりました。1.12.0 がこの名前での最初のリリースです。以前のパッケージ `ellmos-filecommander-mcp` と `bach-filecommander-mcp` は npm に残りますが、非推奨となり、今後更新されません。コマンド `ellmos-filecommander` は新しい `filecommander-mcp` と並んで引き続き使えます。クライアント設定がこのコマンドを呼び出している場合は、新しいパッケージをインストールするだけで済みます。`npx` の呼び出しやパスなどに古いパッケージ名 `ellmos-filecommander-mcp` が含まれている場合は、そこも変更してください:
 
 ```bash
 npm uninstall -g ellmos-filecommander-mcp bach-filecommander-mcp
