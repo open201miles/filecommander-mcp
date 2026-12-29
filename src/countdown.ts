@@ -143,7 +143,7 @@ export class CountdownSession {
   async load(id: string): Promise<Countdown> {
     const path = this.path(id);
     try {
-      const file = await retry(() => open(path, "r"));
+      const file = await retry(READ_PATIENCE_MS, () => open(path, "r"));
       try {
         const buffer = Buffer.alloc(MAX_FILE_BYTES + 1);
         const { bytesRead } = await file.read(buffer, 0, buffer.length, 0);
@@ -190,7 +190,7 @@ export class CountdownSession {
 
   async stop(id?: string): Promise<Countdown> {
     const current = await this.changeable(id);
-    await retry(() => rm(this.path(current.id), { force: true }));
+    await retry(WRITE_PATIENCE_MS, () => rm(this.path(current.id), { force: true }));
     this.started = this.started.filter((other) => other !== current.id);
     return current;
   }
@@ -234,7 +234,7 @@ export class CountdownSession {
     const temporary = join(folder, `.${randomBytes(8).toString("hex")}.tmp`);
     try {
       await writeFile(temporary, JSON.stringify({ schema: SCHEMA, ...item }), { flag: "wx", mode: 0o600 });
-      await retry(() => rename(temporary, this.path(item.id)));
+      await retry(WRITE_PATIENCE_MS, () => rename(temporary, this.path(item.id)));
     } catch (error) {
       await rm(temporary, { force: true }).catch(() => undefined);
       throw error;
@@ -266,15 +266,20 @@ function errorCode(error: unknown): string {
   return (error as NodeJS.ErrnoException)?.code ?? "";
 }
 
+/** Every tool result reads the countdown, so a file that stays locked must not slow them down. */
+const READ_PATIENCE_MS = 300;
+const WRITE_PATIENCE_MS = 3000;
+
 /** Windows refuses for a moment to open, replace or delete a file another program is using. */
-async function retry<T>(change: () => Promise<T>): Promise<T> {
-  for (const wait of [20, 50, 100, 200]) {
+async function retry<T>(patienceMs: number, change: () => Promise<T>): Promise<T> {
+  const giveUp = performance.now() + patienceMs;
+  for (;;) {
     try {
       return await change();
     } catch (error) {
-      if (!["EPERM", "EACCES", "EBUSY"].includes(errorCode(error))) throw error;
-      await new Promise((resolve) => setTimeout(resolve, wait));
+      if (!["EPERM", "EACCES", "EBUSY"].includes(errorCode(error)) || performance.now() > giveUp) throw error;
+      // Short random pauses find a gap between readers; fixed ones can keep meeting the same reader.
+      await new Promise((resolve) => setTimeout(resolve, 2 + Math.random() * 20));
     }
   }
-  return change();
 }

@@ -108,10 +108,10 @@ describe("countdown session", () => {
     expect((await session.load(recent.id)).name).toBe("recent");
   });
 
-  it("never shows a half written file", async () => {
+  it("never shows a half written file, even with many readers", async () => {
     const { id } = await session.start("busy", 60_000);
     let done = false;
-    const reader = (async () => {
+    const readers = Array.from({ length: 12 }, async () => {
       const other = new CountdownSession({ COUNTDOWN_DIR: folder });
       let reads = 0;
       for (; !done; reads++) {
@@ -119,15 +119,18 @@ describe("countdown session", () => {
         await new Promise((ready) => setTimeout(ready, 1));
       }
       return reads;
-    })();
-    for (let round = 0; round < 40; round++) {
-      await session.pause(id);
-      await session.resume(id);
+    });
+    try {
+      for (let round = 0; round < 40; round++) {
+        await session.pause(id);
+        await session.resume(id);
+      }
+    } finally {
+      done = true;
     }
-    done = true;
-    expect(await reader).toBeGreaterThan(5);
+    for (const reads of await Promise.all(readers)) expect(reads).toBeGreaterThan(5);
     expect(await readdir(folder)).toEqual([`${id}.json`]);
-  });
+  }, 30_000);
 });
 
 describe("remaining time over real stdio MCP transport", () => {
