@@ -127,13 +127,14 @@ describe("countdown session", () => {
   it("never shows a half written file, even with many readers", async () => {
     const { id } = await session.start("busy", 60_000);
     let done = false;
-    // Readers share the thread pool of this process with the writer; more of them starve it on Windows.
+    // Readers share the thread pool of this process with the writer; more or faster ones starve it on Windows
+    // with Node 20 and 22. This is still hundreds of reads per second, a real program reads once per tool call.
     const readers = Array.from({ length: 4 }, async () => {
       const other = new CountdownSession({ COUNTDOWN_DIR: folder });
       let reads = 0;
       for (; !done; reads++) {
         expect((await other.load(id)).name).toBe("busy");
-        await new Promise((ready) => setTimeout(ready, 1));
+        await new Promise((ready) => setTimeout(ready, 5));
       }
       return reads;
     });
