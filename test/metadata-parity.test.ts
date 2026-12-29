@@ -92,7 +92,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
   it('llms.txt is synchronized with 2026-11-15 and accurate ecosystem tools', () => {
     const llms = readFileSync(llmsPath, 'utf-8');
     expect(llms).toContain('## Last-checked: 2026-11-15');
-    expect(llms).toContain('373 checks (301 Vitest + 72 standalone i18n checks)');
+    expect(llms).toContain('385 checks (313 Vitest + 72 standalone i18n checks)');
     expect(llms).toContain('CODE_OF_CONDUCT.md');
     expect(llms).toContain('51 tools');
     expect(llms).toContain('fc_preview_file');

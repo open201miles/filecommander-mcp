@@ -138,7 +138,7 @@ flowchart TD
         Proc["Process & REPL Sessions\n(10 tools: exec, default-app opening, background proc, interactive REPLs)"]
         Repair["Repair & Format Converter\n(9 tools: JSON fix, Mojibake fix, duplicates, format convert, checksum)"]
         Export["Export & Web Fetch\n(3 tools: Markdown->HTML/PDF, web_fetch)"]
-        Sys["System, Utilities & i18n\n(7 tools: OCR, ZIP, cloud-lock check, safe-mode, time, language set/get)"]
+        Sys["System, Utilities & i18n\n(8 tools: OCR, ZIP, cloud-lock check, safe-mode, time, countdown, language set/get)"]
     end
 
     Client -->|JSON-RPC| Stdio
@@ -543,7 +543,7 @@ npm test
 
 ### Тестирование
 
-Проект включает **301 тестов Vitest и 72 автономную проверку i18n (всего 373)**, охватывающих операции с файловой системой, предпросмотр встроенного содержимого, начинающийся с метаданных, ограниченный поиск содержимого, запуск нативного обработчика по умолчанию, преобразование форматов, восстановление кодировки, работу с архивами, поиск дубликатов, языковые пакеты, аннотации инструментов, реальное поведение stdio и границы безопасности.
+Проект включает **313 тестов Vitest и 72 автономную проверку i18n (всего 385)**, охватывающих операции с файловой системой, предпросмотр встроенного содержимого, начинающийся с метаданных, ограниченный поиск содержимого, запуск нативного обработчика по умолчанию, преобразование форматов, восстановление кодировки, работу с архивами, поиск дубликатов, языковые пакеты, аннотации инструментов, реальное поведение stdio и границы безопасности.
 
 ```bash
 npm test              # Run all tests

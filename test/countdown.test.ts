@@ -87,6 +87,22 @@ describe("countdown session", () => {
     expect(JSON.parse(await readFile(join(folder, "limit.json"), "utf-8"))).toEqual(FIXED);
   });
 
+  it("refuses to pause what could not be read back", async () => {
+    const { id, ends_at } = await session.start("far", 60_000);
+    const path = join(folder, `${id}.json`);
+    const far = (await readFile(path, "utf8")).replace(ends_at as string, "2999-01-01T00:00:00.000Z");
+    await writeFile(path, far);
+    await expect(session.pause(id)).rejects.toThrow("state");
+    expect(await readFile(path, "utf8")).toBe(far);
+  });
+
+  it("does not wait for a folder that never answers", async () => {
+    const { id } = await session.start("slow", 60_000);
+    session.load = () => new Promise(() => {});
+    expect(await session.own()).toEqual([]);
+    expect(id).toBeTruthy();
+  });
+
   it("keeps ids and folders inside their limits", async () => {
     for (const id of ["../x", "A", "", "-a"]) {
       await expect(session.load(id)).rejects.toMatchObject({ code: "unknown" });

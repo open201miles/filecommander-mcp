@@ -60,7 +60,7 @@ export function clock(milliseconds: number): string {
 
 /** Milliseconds from 90, 90s, 5m, 1h30m, 5:00 or 1:30:00. */
 export function parseDuration(text: string): number {
-  const value = text.trim().toLowerCase();
+  const value = text.replace(/^[ \t\r\n]+|[ \t\r\n]+$/g, "").toLowerCase();
   let seconds = 0;
   if (CLOCK.test(value)) {
     seconds = value.split(":").reduce((sum, part) => sum * 60 + Number(part), 0);
@@ -118,13 +118,16 @@ export class CountdownSession {
   /** Never throws: a countdown is only information and must not break the tool that shows it. */
   async own(): Promise<Countdown[]> {
     const ids = new Set([this.env.COUNTDOWN_ID, ...this.started]);
+    let timer: NodeJS.Timeout | undefined;
+    const tooSlow = new Promise<null>((resolve) => { timer = setTimeout(() => resolve(null), OWN_LIMIT_MS); });
     const found = await Promise.all([...ids].map(async (id) => {
       try {
-        return id ? await this.load(id) : null;
+        return id ? await Promise.race([this.load(id), tooSlow]) : null;
       } catch {
         return null;
       }
     }));
+    clearTimeout(timer);
     return found.filter((item) => item !== null);
   }
 
@@ -172,7 +175,8 @@ export class CountdownSession {
 
   async pause(id?: string, now = Date.now()): Promise<Countdown> {
     const current = await this.changeable(id);
-    if (stateOf(current, now) !== "running") throw new CountdownError("state", current.id);
+    // More than 366 days left can only come from another program and could not be read back.
+    if (stateOf(current, now) !== "running" || leftMs(current, now) > MAX_MS) throw new CountdownError("state", current.id);
     const changed = { ...current, ends_at: null, remaining_ms: leftMs(current, now) };
     await this.write(changed);
     return changed;
@@ -268,6 +272,8 @@ function errorCode(error: unknown): string {
 
 /** Every tool result reads the countdown, so a file that stays locked must not slow them down. */
 const READ_PATIENCE_MS = 300;
+/** The same for a folder that does not answer, such as a network drive that is away. */
+const OWN_LIMIT_MS = 1000;
 const WRITE_PATIENCE_MS = 3000;
 
 /** Windows refuses for a moment to open, replace or delete a file another program is using. */
