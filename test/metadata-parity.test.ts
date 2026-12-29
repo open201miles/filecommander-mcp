@@ -56,6 +56,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(glama.name).toBe(pkg.name);
     expect(server.packages[0].identifier).toBe(pkg.name);
     expect(server.name).toBe(pkg.mcpName);
+    expect(readFileSync(resolve(ROOT, 'llms.txt'), 'utf-8')).toContain(`\`${pkg.mcpName}\``);
     expect(srcIndex).toContain(`name: "${pkg.name}"`);
     expect(pkg.bin).toEqual({ 'filecommander-mcp': 'dist/index.js', 'ellmos-filecommander': 'dist/index.js' });
     expect(srcIndex).toContain(`version: "${pkg.version}"`);

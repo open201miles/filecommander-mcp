@@ -578,7 +578,7 @@ npx vitest --watch    # Watch mode
 
 本项目最初以 **BACH FileCommander**（`bach-filecommander-mcp`）的名称开发。作为 [ellmos-ai](https://github.com/ellmos-ai) 组织的一部分，它已更名为 **ellmos FileCommander**（`ellmos-filecommander-mcp`）。
 
-2026 年 12 月，该包再次更名为 [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp)。1.12.0 是使用此名称的首个版本。之前的包 `ellmos-filecommander-mcp` 和 `bach-filecommander-mcp` 仍保留在 npm 上，但已弃用，不再更新。命令 `ellmos-filecommander` 与新的 `filecommander-mcp` 同时可用，因此现有客户端配置只需安装新包：
+2026 年 12 月，该包再次更名为 [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp)。1.12.0 是使用此名称的首个版本。之前的包 `ellmos-filecommander-mcp` 和 `bach-filecommander-mcp` 仍保留在 npm 上，但已弃用，不再更新。命令 `ellmos-filecommander` 与新的 `filecommander-mcp` 同时可用。如果客户端配置调用的是该命令，只需安装新包。如果配置中包含旧包名 `ellmos-filecommander-mcp`（例如 `npx` 调用或路径），也请在那里修改：
 
 ```bash
 npm uninstall -g ellmos-filecommander-mcp bach-filecommander-mcp

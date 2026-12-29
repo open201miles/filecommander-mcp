@@ -584,7 +584,7 @@ Consulte [CHANGELOG.md](CHANGELOG.md) para o histórico completo de versões.
 
 Este projeto foi originalmente desenvolvido como **BACH FileCommander** (`bach-filecommander-mcp`). Ele foi renomeado para **ellmos FileCommander** (`ellmos-filecommander-mcp`) como parte da organização [ellmos-ai](https://github.com/ellmos-ai).
 
-Em dezembro de 2026, o pacote foi renomeado novamente, para [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp). A versão 1.12.0 é a primeira com esse nome. Os pacotes anteriores `ellmos-filecommander-mcp` e `bach-filecommander-mcp` continuam no npm, mas estão obsoletos e não recebem mais atualizações. O comando `ellmos-filecommander` continua funcionando ao lado do novo `filecommander-mcp`; as configurações existentes só precisam do novo pacote:
+Em dezembro de 2026, o pacote foi renomeado novamente, para [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp). A versão 1.12.0 é a primeira com esse nome. Os pacotes anteriores `ellmos-filecommander-mcp` e `bach-filecommander-mcp` continuam no npm, mas estão obsoletos e não recebem mais atualizações. O comando `ellmos-filecommander` continua funcionando ao lado do novo `filecommander-mcp`. Se a configuração do seu cliente chama esse comando, basta instalar o novo pacote. Se ela contém o nome antigo `ellmos-filecommander-mcp`, por exemplo em uma chamada `npx` ou em um caminho, altere-o também ali:
 
 ```bash
 npm uninstall -g ellmos-filecommander-mcp bach-filecommander-mcp

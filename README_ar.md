@@ -587,7 +587,7 @@ npx vitest --watch    # Watch mode
 
 طُوِّر هذا المشروع في الأصل باسم **BACH FileCommander** (`bach-filecommander-mcp`). وقد أُعيدت تسميته إلى **ellmos FileCommander** (`ellmos-filecommander-mcp`) ضمن منظمة [ellmos-ai](https://github.com/ellmos-ai).
 
-في ديسمبر 2026 أُعيدت تسمية الحزمة مرة أخرى إلى [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp). الإصدار 1.12.0 هو الأول بهذا الاسم. تبقى الحزمتان السابقتان `ellmos-filecommander-mcp` و`bach-filecommander-mcp` على npm، لكنهما مهجورتان ولن تتلقيا تحديثات بعد الآن. يستمر الأمر `ellmos-filecommander` في العمل إلى جانب الأمر الجديد `filecommander-mcp`، لذا لا تحتاج إعدادات العملاء الحالية إلا إلى الحزمة الجديدة:
+في ديسمبر 2026 أُعيدت تسمية الحزمة مرة أخرى إلى [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp). الإصدار 1.12.0 هو الأول بهذا الاسم. تبقى الحزمتان السابقتان `ellmos-filecommander-mcp` و`bach-filecommander-mcp` على npm، لكنهما مهجورتان ولن تتلقيا تحديثات بعد الآن. يستمر الأمر `ellmos-filecommander` في العمل إلى جانب الأمر الجديد `filecommander-mcp`. إذا كانت إعدادات العميل لديك تستدعي هذا الأمر، فيكفي تثبيت الحزمة الجديدة. وإذا كانت تحتوي على اسم الحزمة القديم `ellmos-filecommander-mcp`، مثلًا في استدعاء `npx` أو في مسار، فغيّره هناك أيضًا:
 
 ```bash
 npm uninstall -g ellmos-filecommander-mcp bach-filecommander-mcp

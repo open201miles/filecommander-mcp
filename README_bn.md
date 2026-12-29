@@ -584,7 +584,7 @@ See [CHANGELOG.md](CHANGELOG.md) for the full version history.
 
 এই প্রকল্পটি মূলত **BACH FileCommander** (`bach-filecommander-mcp`) হিসেবে বিকশিত হয়েছিল। এটির নাম **ellmos FileCommander** (`ellmos-filecommander-mcp`) করা হয়েছে, এবং এটি [ellmos-ai](https://github.com/ellmos-ai) সংস্থার অংশ।
 
-২০২৬ সালের ডিসেম্বরে প্যাকেজটির নাম আবার বদলে [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp) করা হয়েছে। সংস্করণ 1.12.0 এই নামের প্রথম রিলিজ। আগের প্যাকেজ `ellmos-filecommander-mcp` ও `bach-filecommander-mcp` npm-এ থাকবে, তবে সেগুলো অবচয়িত এবং আর আপডেট পাবে না। `ellmos-filecommander` কমান্ডটি নতুন `filecommander-mcp`-এর পাশাপাশি কাজ করতে থাকবে, তাই বিদ্যমান ক্লায়েন্ট কনফিগারেশনের জন্য শুধু নতুন প্যাকেজটি দরকার:
+২০২৬ সালের ডিসেম্বরে প্যাকেজটির নাম আবার বদলে [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp) করা হয়েছে। সংস্করণ 1.12.0 এই নামের প্রথম রিলিজ। আগের প্যাকেজ `ellmos-filecommander-mcp` ও `bach-filecommander-mcp` npm-এ থাকবে, তবে সেগুলো অবচয়িত এবং আর আপডেট পাবে না। `ellmos-filecommander` কমান্ডটি নতুন `filecommander-mcp`-এর পাশাপাশি কাজ করতে থাকবে। আপনার ক্লায়েন্ট কনফিগারেশন এই কমান্ডটি চালালে নতুন প্যাকেজটি ইনস্টল করাই যথেষ্ট। তাতে পুরনো প্যাকেজের নাম `ellmos-filecommander-mcp` থাকলে, যেমন কোনো `npx` কল বা পাথে, সেখানেও তা বদলে দিন:
 
 ```bash
 npm uninstall -g ellmos-filecommander-mcp bach-filecommander-mcp
