@@ -9,7 +9,7 @@ Stand: 2026-10-03.
 > **Repository License:** [MIT License](LICENSE)<br>
 > **Architecture & Privacy:** 100% Local-First, Zero-Egress by default (explicit `fc_web_fetch` only), Unprivileged User-Mode (`RunAsInvoker`), Level 1 SBOM Transparency
 
-This document inventories all direct third-party runtime and development dependencies used by `ellmos-filecommander-mcp`. A plain-text companion formatted for air-gapped environments and automated ingest is provided in [`THIRD_PARTY_LICENSES.txt`](THIRD_PARTY_LICENSES.txt).
+This document inventories all direct third-party runtime and development dependencies used by `filecommander-mcp`. A plain-text companion formatted for air-gapped environments and automated ingest is provided in [`THIRD_PARTY_LICENSES.txt`](THIRD_PARTY_LICENSES.txt).
 
 ## Runtime Dependencies
 
@@ -80,7 +80,7 @@ All runtime and development dependencies are distributed under strictly permissi
 
 ## Non-Elevation Certification (RunAsInvoker)
 
-`ellmos-filecommander-mcp` is designed and certified to execute entirely in unprivileged user mode (`RunAsInvoker`). It never requests, requires, or inherits elevated UAC administrator tokens under Windows or `sudo`/root privileges on POSIX platforms.
+`filecommander-mcp` is designed and certified to execute entirely in unprivileged user mode (`RunAsInvoker`). It never requests, requires, or inherits elevated UAC administrator tokens under Windows or `sudo`/root privileges on POSIX platforms.
 
 ## Zero-Copyleft Isolation Guarantee
 

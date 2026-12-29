@@ -35,31 +35,31 @@ const localizedExpectations: Record<NonFallbackLang, {
     searchContentMissing: "Файл не найден",
   },
   fr: {
-    serverStarted: "Serveur MCP ellmos FileCommander démarré",
+    serverStarted: "Serveur MCP FileCommander démarré",
     jsonRepaired: "JSON réparé : demo.json",
     noDuplicates: "Aucun doublon trouvé",
     searchContentMissing: "Fichier introuvable",
   },
   hi: {
-    serverStarted: "ellmos FileCommander MCP Server सफलतापूर्वक शुरू हुआ",
+    serverStarted: "FileCommander MCP Server सफलतापूर्वक शुरू हुआ",
     jsonRepaired: "JSON की मरम्मत हो गई: demo.json",
     noDuplicates: "कोई डुप्लिकेट नहीं मिला",
     searchContentMissing: "फ़ाइल नहीं मिली",
   },
   ar: {
-    serverStarted: "بدأ تشغيل خادم ellmos FileCommander MCP",
+    serverStarted: "بدأ تشغيل خادم FileCommander MCP",
     jsonRepaired: "تم إصلاح JSON: demo.json",
     noDuplicates: "لم يتم العثور على تكرارات",
     searchContentMissing: "لم يتم العثور على الملف",
   },
   bn: {
-    serverStarted: "ellmos FileCommander MCP Server শুরু হয়েছে",
+    serverStarted: "FileCommander MCP Server শুরু হয়েছে",
     jsonRepaired: "JSON মেরামত হয়েছে: demo.json",
     noDuplicates: "কোনো ডুপ্লিকেট পাওয়া যায়নি",
     searchContentMissing: "ফাইল পাওয়া যায়নি",
   },
   pt: {
-    serverStarted: "Servidor MCP do ellmos FileCommander iniciado",
+    serverStarted: "Servidor MCP do FileCommander iniciado",
     jsonRepaired: "JSON reparado: demo.json",
     noDuplicates: "Nenhuma duplicata encontrada",
     searchContentMissing: "Arquivo não encontrado",
@@ -98,7 +98,7 @@ describe("i18n language packs", () => {
 
   it("defaults back to German after tests reset the language", () => {
     expect(getLanguage()).toBe("de");
-    expect(t().server.started).toBe("\uD83D\uDE80 ellmos FileCommander MCP Server gestartet");
+    expect(t().server.started).toBe("\uD83D\uDE80 FileCommander MCP Server gestartet");
   });
 
   for (const [lang, expected] of Object.entries(localizedExpectations) as Array<[NonFallbackLang, typeof localizedExpectations.es]>) {

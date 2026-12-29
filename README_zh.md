@@ -3,7 +3,7 @@
   <img src="assets/filecommander_banner.jpg" alt="FileCommander banner" width="700">
 </p>
 
-# ellmos FileCommander MCP 服务器
+# FileCommander MCP 服务器
 
 [English](README.md) | [Deutsch](README_de.md) | [Español](README_es.md) | **简体中文** | [日本語](README_ja.md) | [Русский](README_ru.md) | [Français](README_fr.md) | [हिन्दी](README_hi.md) | [العربية](README_ar.md) | [বাংলা](README_bn.md) | [Português](README_pt.md)
 
@@ -13,7 +13,7 @@ README 导航会列出本仓库提供的文档语言。FileCommander 的运行�
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![CI](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml/badge.svg)](https://github.com/open201miles/filecommander-mcp/actions/workflows/tests.yml)
-[![npm version](https://img.shields.io/npm/v/ellmos-filecommander-mcp.svg)](https://www.npmjs.com/package/ellmos-filecommander-mcp)
+[![npm version](https://img.shields.io/npm/v/filecommander-mcp.svg)](https://www.npmjs.com/package/filecommander-mcp)
 [![Node.js](https://img.shields.io/badge/node-%3E%3D20-brightgreen.svg)](https://nodejs.org/)
 [![MCP Tools](https://img.shields.io/badge/MCP%20Tools-51-blueviolet.svg)](#tools-overview)
 [![Security: Explicit Egress](https://img.shields.io/badge/security-local--first%20%7C%20explicit--egress-blue.svg)](SECURITY.md)
@@ -37,7 +37,7 @@ README 导航会列出本仓库提供的文档语言。FileCommander 的运行�
 
 **发现关键词：** 本地文件系统 MCP 服务器、多文件内容搜索 MCP、安全删除 MCP、回收站 MCP 服务器、进程管理 MCP、交互式 Shell MCP、面向 AI 智能体的异步文件搜索、云锁安全文件操作、Markdown 转 PDF MCP、OCR MCP 服务器、ZIP 压缩包 MCP。
 
-**注册状态：** 已发布于 [npm](https://www.npmjs.com/package/ellmos-filecommander-mcp)，已被 [jsDelivr](https://www.jsdelivr.com/package/npm/ellmos-filecommander-mcp) 索引，可在 [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp) 查看，已在 [Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp) 上架，并已通过 [`server.json`](server.json) 为官方 MCP 注册表做好准备。部分第三方目录仍显示较早的 43 个工具元数据，因此在其重新索引完成之前，应以规范的 README/npm 元数据为准。
+**注册状态：** 已发布于 [npm](https://www.npmjs.com/package/filecommander-mcp)，已被 [jsDelivr](https://www.jsdelivr.com/package/npm/filecommander-mcp) 索引，可在 [LobeHub](https://lobehub.com/mcp/ellmos-ai-ellmos-filecommander-mcp) 查看，已在 [Glama](https://glama.ai/mcp/servers/open201miles/filecommander-mcp) 上架，并已通过 [`server.json`](server.json) 为官方 MCP 注册表做好准备。部分第三方目录仍显示较早的 43 个工具元数据，因此在其重新索引完成之前，应以规范的 README/npm 元数据为准。
 
 > [!NOTE]
 > **面向 AI 智能体与 LLM 集成：**
@@ -75,7 +75,7 @@ README 导航会列出本仓库提供的文档语言。FileCommander 的运行�
 
 ```text
 +--------------------------------------------------------------------------------------------------+
-|                            ELLMOS FILECOMMANDER MCP ARCHITECTURAL TOPOLOGY                       |
+|                              FILECOMMANDER MCP      ARCHITECTURAL TOPOLOGY                       |
 +--------------------------------------------------------------------------------------------------+
 | [VIEW 1: CALLER RUNTIMES & AGENT CLIENTS]                                                        |
 |   * Autonomous Agents   : Claude Code, OpenAI Codex, Antigravity / Gemini, Kimi, Cursor          |
@@ -132,7 +132,7 @@ flowchart TD
         Stdio["Stdio Transport (JSON-RPC)"]
     end
 
-    subgraph Core["ellmos FileCommander Engine (51 Tools)"]
+    subgraph Core["FileCommander Engine (51 Tools)"]
         FS["Filesystem Engine\n(15 tools: read, bounded preview, write, edit, safe-delete, cloud-lock safe)"]
         Search["Search Engine\n(6 tools: explicit content search plus 5 async filename-search tools)"]
         Proc["Process & REPL Sessions\n(10 tools: exec, default-app opening, background proc, interactive REPLs)"]
@@ -268,14 +268,14 @@ FileCommander 专为四类核心用户画像而构建并经过验证:开发者�
 ### 方式 1:从 NPM 安装
 
 ```bash
-npm install -g ellmos-filecommander-mcp
+npm install -g filecommander-mcp
 ```
 
 ### 方式 2:从源代码安装
 
 ```bash
 git clone https://github.com/open201miles/filecommander-mcp.git
-cd ellmos-filecommander-mcp
+cd filecommander-mcp
 npm ci
 npm run build
 ```
@@ -298,7 +298,7 @@ npm run build
 {
   "mcpServers": {
     "filecommander": {
-      "command": "ellmos-filecommander"
+      "command": "filecommander-mcp"
     }
   }
 }
@@ -321,7 +321,7 @@ npm run build
 
 ### 其他 MCP 客户端
 
-该服务器通过 **stdio 传输** 进行通信。请将你的 MCP 客户端指向 `dist/index.js` 入口点或 `ellmos-filecommander` 二进制文件。
+该服务器通过 **stdio 传输** 进行通信。请将你的 MCP 客户端指向 `dist/index.js` 入口点或 `filecommander-mcp` 二进制文件。
 
 ---
 
@@ -452,7 +452,7 @@ npm run build
 <a id="sec-09"></a><a id="comparative-matrix--alternatives"></a><a id="comparative-matrix"></a><a id="comparison-with-alternatives"></a><a id="vergleichsmatrix--alternativen"></a>
 ## 特性一览
 
-| 操作维度 | ellmos FileCommander MCP（51 个工具） |
+| 操作维度 | FileCommander MCP（51 个工具） |
 |-----------------------|:-----------------------------------:|
 | **工具广度与范围** `[INV-PROC-09]` | **跨 6 个领域的 51 个统一工具** |
 | **安全删除与恢复** `[INV-SAFE-02]` | **原生操作系统回收站 / 废纸篓**（`fc_safe_delete`，安全模式） |
@@ -578,11 +578,11 @@ npx vitest --watch    # Watch mode
 
 本项目最初以 **BACH FileCommander**（`bach-filecommander-mcp`）的名称开发。作为 [ellmos-ai](https://github.com/ellmos-ai) 组织的一部分，它已更名为 **ellmos FileCommander**（`ellmos-filecommander-mcp`）。
 
-旧包名 `bach-filecommander-mcp` 已弃用。请改用 [`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)：
+2026 年 12 月，该包再次更名为 [`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp)。1.12.0 是使用此名称的首个版本。之前的包 `ellmos-filecommander-mcp` 和 `bach-filecommander-mcp` 仍保留在 npm 上，但已弃用，不再更新。命令 `ellmos-filecommander` 与新的 `filecommander-mcp` 同时可用。如果客户端配置调用的是该命令，只需安装新包。如果配置中包含旧包名 `ellmos-filecommander-mcp`（例如 `npx` 调用或路径），也请在那里修改：
 
 ```bash
-npm uninstall -g bach-filecommander-mcp
-npm install -g ellmos-filecommander-mcp
+npm uninstall -g ellmos-filecommander-mcp bach-filecommander-mcp
+npm install -g filecommander-mcp
 ```
 
 ---
@@ -596,7 +596,7 @@ npm install -g ellmos-filecommander-mcp
 
 | 服务器 | 工具数 | 重点 | npm |
 |--------|-------|-------|-----|
-| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **文件系统、有界内联预览、内容搜索、默认应用打开、进程管理、交互式会话、云锁安全操作** | **[`ellmos-filecommander-mcp`](https://www.npmjs.com/package/ellmos-filecommander-mcp)** |
+| **[FileCommander](https://github.com/open201miles/filecommander-mcp)** | **51** | **文件系统、有界内联预览、内容搜索、默认应用打开、进程管理、交互式会话、云锁安全操作** | **[`filecommander-mcp`](https://www.npmjs.com/package/filecommander-mcp)** |
 | [CodeCommander](https://github.com/open201miles/codecommander-mcp) | 22 | 代码分析、JSON 修复、导入、差异比较、正则表达式 | [`ellmos-codecommander-mcp`](https://www.npmjs.com/package/ellmos-codecommander-mcp) |
 | [Clatcher](https://github.com/open201miles/clatcher-mcp) | 12 | 文件修复、格式转换、批量操作 | [`ellmos-clatcher-mcp`](https://www.npmjs.com/package/ellmos-clatcher-mcp) |
 | [n8n Manager](https://github.com/open201miles/n8n-manager-mcp) | 19 | 通过 AI 助手管理 n8n 工作流 | [`n8n-manager-mcp`](https://www.npmjs.com/package/n8n-manager-mcp) |

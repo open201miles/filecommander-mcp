@@ -2,6 +2,19 @@
 
 ## [Unreleased]
 
+## [1.12.0] - 2026-12-29
+
+### Changed: the npm package is now `filecommander-mcp`
+- The package was called `ellmos-filecommander-mcp`. That package stays on npm but is deprecated and gets no
+  more updates. Uninstall it before a global install of the new one, because both provide the command
+  `ellmos-filecommander`: `npm uninstall -g ellmos-filecommander-mcp`, then `npm install -g filecommander-mcp`.
+- New command `filecommander-mcp`. The old command `ellmos-filecommander` still starts the same server.
+- Client configurations that contain the old package name, for example `npx -y ellmos-filecommander-mcp` or a path
+  to its `dist/index.js`, must be changed. They keep running the old package otherwise.
+- MCP Registry name: `io.github.open201miles/filecommander-mcp`. The server introduces itself to clients as
+  `filecommander-mcp`. Tool names (`fc_*`) have not changed. Your client builds tool prefixes and permission
+  rules from the name you gave the server in its configuration, so these only change if you rename that entry.
+
 ### Added
 - **`fc_countdown`:** start, pause, resume, stop and list countdowns. While one of this session exists, every
   tool result ends with the time left as a separate text block. Countdowns are files in the shared format

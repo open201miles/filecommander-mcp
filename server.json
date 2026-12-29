@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.ellmos-ai/ellmos-filecommander-mcp",
-  "version": "1.11.6",
-  "title": "ellmos FileCommander",
+  "name": "io.github.open201miles/filecommander-mcp",
+  "version": "1.12.0",
+  "title": "FileCommander",
   "description": "Filesystem MCP server: files, previews, search, processes, OCR, archives, safe delete, web fetch.",
   "websiteUrl": "https://github.com/open201miles/filecommander-mcp",
   "repository": {
@@ -13,8 +13,8 @@
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "ellmos-filecommander-mcp",
-      "version": "1.11.6",
+      "identifier": "filecommander-mcp",
+      "version": "1.12.0",
       "transport": {
         "type": "stdio"
       },

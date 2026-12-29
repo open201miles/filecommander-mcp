@@ -37,5 +37,5 @@ What actually happened? (include error output / JSON-RPC response)
 
 - OS: [z. B. / e.g. Windows 11, macOS 15, Ubuntu 24.04]
 - Node.js: [z. B. / e.g. >= 20.x / 22.x]
-- `ellmos-filecommander-mcp` Version: [z. B. / e.g. 1.11.6]
+- `filecommander-mcp` Version: [z. B. / e.g. 1.12.0]
 - MCP Client: [z. B. / e.g. Claude Desktop, Claude Code, Gemini CLI, Antigravity]

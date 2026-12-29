@@ -4,4 +4,4 @@ startCommand:
     command: npx
     args:
       - "-y"
-      - "ellmos-filecommander-mcp"
+      - "filecommander-mcp"

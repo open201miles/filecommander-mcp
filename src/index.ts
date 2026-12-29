@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * ellmos FileCommander MCP Server
+ * FileCommander MCP Server
  *
  * A comprehensive MCP server for filesystem access, process management,
  * interactive sessions, and async file search.
@@ -9,7 +9,7 @@
  * See LICENSE file for details.
  *
  * @author Lukas (BACH)
- * @version 1.11.6
+ * @version 1.12.0
  * @license MIT
  */
 
@@ -65,8 +65,8 @@ const nodeRequire = createRequire(import.meta.url);
 // ============================================================================
 
 const server = new McpServer({
-  name: "ellmos-filecommander-mcp",
-  version: "1.11.6"
+  name: "filecommander-mcp",
+  version: "1.12.0"
 });
 
 // ============================================================================
@@ -4639,7 +4639,7 @@ server.registerTool(
 // Leichtgewichtig (Node fetch), ohne Screenshot. Mit SSRF-Schutz.
 // ============================================================================
 
-const FC_WEB_USER_AGENT = "Mozilla/5.0 (compatible; ellmos-filecommander/1.9; +https://github.com/open201miles/filecommander-mcp)";
+const FC_WEB_USER_AGENT = "Mozilla/5.0 (compatible; filecommander-mcp/1.12; +https://github.com/open201miles/filecommander-mcp)";
 const FC_WEB_MAX_BYTES = 5_000_000;
 const FC_WEB_BODY_PREVIEW = 10_000;
 const FC_WEB_EXTRACT_PREVIEW = 20_000;

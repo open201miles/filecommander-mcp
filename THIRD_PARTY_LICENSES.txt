@@ -1,7 +1,7 @@
 THIRD-PARTY LICENSES & LEVEL 1 SBOM NOTICE
 Project: open201miles/filecommander-mcp (FileCommander)
 Audited: 2026-10-03 (Prior audits: 2026-10-01, 2026-09-28, 2026-09-23, 2026-09-20, 2026-09-19, 2026-09-13)
-Repository Version: 1.11.6 (Version Freeze per T-20260920-167562623)
+Repository Version: 1.12.0 (Version Freeze per T-20260920-167562623)
 Repository License: MIT License (see LICENSE)
 Repository Attribution Notice: NOTICE (see NOTICE)
 Architecture & Privacy: 100% Local-First, Zero-Egress by default (explicit fc_web_fetch only), Unprivileged User-Mode (RunAsInvoker), Level 1 SBOM Transparency
@@ -12,7 +12,7 @@ Dependency ranges refreshed 2026-11-04: SDK ^1.32.2, Zod ^4.6.7, Vitest ^4.1.12.
 1. EXECUTIVE SUMMARY & COMPLIANCE ASSURANCE
 ================================================================================
 
-ellmos FileCommander MCP Server is engineered under strict architectural and
+FileCommander MCP Server is engineered under strict architectural and
 governance invariants: 100% Local-First, Zero-Egress by default, unprivileged
 user-mode execution (RunAsInvoker), and fail-closed safety gate interception.
 The server equips AI assistants and LLM agents with 50 specialized tools for
@@ -117,7 +117,7 @@ the MIT License.
 --- MIT License (MIT) ---
 Applies to: @modelcontextprotocol/sdk, zod, adm-zip, js-yaml, smol-toml,
 fast-xml-parser, @toon-format/toon, vitest, typescript types, Node.js built-ins,
-and ellmos-filecommander-mcp.
+and filecommander-mcp.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

@@ -466,7 +466,7 @@ export const bn: Translations = {
     description: "ওয়েব পৃষ্ঠা আনুন এবং মোড অনুযায়ী কন্টেন্ট ফেরত দিন: extract (পরিষ্কার মূল পাঠ্য), raw (HTTP বডি, ছোট করা), links, forms, বা headers। এটি একটি শুধু-পঠনযোগ্য নেটওয়ার্ক টুল; ডিফল্টভাবে অভ্যন্তরীণ/ব্যক্তিগত লক্ষ্য ব্লক করা থাকে (ওভাররাইড করতে allow_private সেট করুন)।",
   },
   server: {
-    started: "🚀 ellmos FileCommander MCP Server শুরু হয়েছে",
+    started: "🚀 FileCommander MCP Server শুরু হয়েছে",
     languageSet: (lang) => formatMessage("ভাষা নির্ধারণ করা হয়েছে: {{lang}}", { "lang": lang }),
     languageGet: (lang, supported) => formatMessage("বর্তমান ভাষা: {{lang}} (সমর্থিত ভাষাসমূহ: {{supported}})", { "lang": lang, "supported": supported.join(", ") }),
   },

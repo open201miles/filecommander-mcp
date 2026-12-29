@@ -285,7 +285,8 @@ async function retry<T>(patienceMs: number, change: () => Promise<T>): Promise<T
     } catch (error) {
       if (!["EPERM", "EACCES", "EBUSY"].includes(errorCode(error)) || performance.now() > giveUp) throw error;
       // Short random pauses find a gap between readers; fixed ones can keep meeting the same reader.
-      await new Promise((resolve) => setTimeout(resolve, 2 + Math.random() * 20));
+      // Node before 24 cannot replace a file on Windows while anyone has it open, so many tries matter there.
+      await new Promise((resolve) => setTimeout(resolve, Math.random() * 5));
     }
   }
 }

@@ -466,7 +466,7 @@ export const ar: Translations = {
     description: "اجلب صفحة ويب وأعد المحتوى حسب الوضع: extract (النص الرئيسي المنقّى)، أو raw (جسم HTTP مقتطع)، أو links للروابط، أو forms للنماذج، أو headers للترويسات. هذه أداة شبكة للقراءة فقط؛ الأهداف الداخلية أو الخاصة محظورة افتراضيًا (اضبط allow_private لتجاوز ذلك).",
   },
   server: {
-    started: "🚀 بدأ تشغيل خادم ellmos FileCommander MCP",
+    started: "🚀 بدأ تشغيل خادم FileCommander MCP",
     languageSet: (lang) => formatMessage("تم ضبط اللغة على: {{lang}}", { "lang": lang }),
     languageGet: (lang, supported) => formatMessage("اللغة الحالية: {{lang}} (اللغات المدعومة: {{supported}})", { "lang": lang, "supported": supported.join(", ") }),
   },

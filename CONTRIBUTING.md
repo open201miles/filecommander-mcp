@@ -1,4 +1,4 @@
-# Contributing to ellmos-filecommander-mcp / Mitwirken an ellmos-filecommander-mcp
+# Contributing to filecommander-mcp / Mitwirken an filecommander-mcp
 
 [English](#english) | [Deutsch](#deutsch)
 
@@ -7,7 +7,7 @@
 <a id="english"></a>
 ## English
 
-Thank you for your interest in contributing to **ellmos-filecommander-mcp** (`open201miles/filecommander-mcp`), a production-grade 51-tool Model Context Protocol (MCP) server providing filesystem management, bounded multi-file content search, default-app path opening, process control, interactive REPL sessions, and format conversion over local stdio transport.
+Thank you for your interest in contributing to **filecommander-mcp** (`open201miles/filecommander-mcp`), a production-grade 51-tool Model Context Protocol (MCP) server providing filesystem management, bounded multi-file content search, default-app path opening, process control, interactive REPL sessions, and format conversion over local stdio transport.
 
 ### 1. Architectural Principles & 10 Governance Invariants
 
@@ -45,7 +45,7 @@ npm test
 
 ### 3. Version Freeze Discipline (`T-20260920-167562623`)
 
-ellmos-filecommander-mcp operates under strict version-freeze discipline. Version identifiers (`1.11.6` across `package.json`, `package-lock.json`, `server.json`, `glama.json`, and `src/index.ts`) must not be arbitrarily incremented. All improvements, bug fixes, and hygiene adjustments are documented under `## [Unreleased]` in `CHANGELOG.md`.
+filecommander-mcp operates under strict version-freeze discipline. Version identifiers (`1.12.0` across `package.json`, `package-lock.json`, `server.json`, `glama.json`, and `src/index.ts`) must not be arbitrarily incremented. All improvements, bug fixes, and hygiene adjustments are documented under `## [Unreleased]` in `CHANGELOG.md`.
 
 ### 4. Quality Gates
 
@@ -65,7 +65,7 @@ This software is provided free of charge as open-source software under the MIT L
 <a id="deutsch"></a>
 ## Deutsch
 
-Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-filecommander-mcp** (`open201miles/filecommander-mcp`), einem praxiserprobten 51-Tool Model Context Protocol (MCP) Server für Dateisystemverwaltung, begrenzte Mehrdatei-Inhaltssuche, Standard-App-Pfadöffnung, Prozesssteuerung, interaktive REPL-Sitzungen und Formatkonvertierung über lokalen stdio-Transport.
+Vielen Dank für dein Interesse an einer Mitwirkung bei **filecommander-mcp** (`open201miles/filecommander-mcp`), einem praxiserprobten 51-Tool Model Context Protocol (MCP) Server für Dateisystemverwaltung, begrenzte Mehrdatei-Inhaltssuche, Standard-App-Pfadöffnung, Prozesssteuerung, interaktive REPL-Sitzungen und Formatkonvertierung über lokalen stdio-Transport.
 
 ### 1. Architektur-Prinzipien & 10 Governance-Invarianten
 
@@ -103,7 +103,7 @@ npm test
 
 ### 3. Version-Freeze-Disziplin (`T-20260920-167562623`)
 
-ellmos-filecommander-mcp unterliegt strikter Version-Freeze-Disziplin. Die Versionskennung (`1.11.6` in `package.json`, `package-lock.json`, `server.json`, `glama.json` und `src/index.ts`) darf nicht eigenmächtig erhöht werden. Sämtliche Verbesserungen, Fehlerbehebungen und Hygiene-Anpassungen werden unter `## [Unreleased]` in `CHANGELOG.md` dokumentiert.
+filecommander-mcp unterliegt strikter Version-Freeze-Disziplin. Die Versionskennung (`1.12.0` in `package.json`, `package-lock.json`, `server.json`, `glama.json` und `src/index.ts`) darf nicht eigenmächtig erhöht werden. Sämtliche Verbesserungen, Fehlerbehebungen und Hygiene-Anpassungen werden unter `## [Unreleased]` in `CHANGELOG.md` dokumentiert.
 
 ### 4. Qualitäts-Tore
 

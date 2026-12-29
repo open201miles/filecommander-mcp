@@ -466,7 +466,7 @@ export const hi: Translations = {
     description: "एक वेब पेज लाएँ और मोड के अनुसार सामग्री लौटाएँ: extract (स्वच्छ मुख्य पाठ), raw (HTTP बॉडी, छोटी की गई), links, forms, या headers। यह एक केवल-पढ़ने वाला नेटवर्क टूल है; आंतरिक/निजी लक्ष्य डिफ़ॉल्ट रूप से अवरुद्ध हैं (इसे ओवरराइड करने के लिए allow_private सेट करें)।",
   },
   server: {
-    started: "🚀 ellmos FileCommander MCP Server सफलतापूर्वक शुरू हुआ",
+    started: "🚀 FileCommander MCP Server सफलतापूर्वक शुरू हुआ",
     languageSet: (lang) => formatMessage("भाषा निर्धारित की गई: {{lang}}", { "lang": lang }),
     languageGet: (lang, supported) => formatMessage("वर्तमान भाषा: {{lang}} (समर्थित: {{supported}})", { "lang": lang, "supported": supported.join(", ") }),
   },

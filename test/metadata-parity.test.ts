@@ -50,6 +50,15 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     expect(lock.version).toBe(pkg.version);
     expect(lock.packages[''].version).toBe(pkg.version);
     expect(server.packages[0].version).toBe(pkg.version);
+    // Renamed in 1.12.0. The old command must keep starting the same entry point.
+    expect(pkg.name).toBe('filecommander-mcp');
+    expect(lock.packages[''].name).toBe(pkg.name);
+    expect(glama.name).toBe(pkg.name);
+    expect(server.packages[0].identifier).toBe(pkg.name);
+    expect(server.name).toBe(pkg.mcpName);
+    expect(readFileSync(resolve(ROOT, 'llms.txt'), 'utf-8')).toContain(`\`${pkg.mcpName}\``);
+    expect(srcIndex).toContain(`name: "${pkg.name}"`);
+    expect(pkg.bin).toEqual({ 'filecommander-mcp': 'dist/index.js', 'ellmos-filecommander': 'dist/index.js' });
     expect(srcIndex).toContain(`version: "${pkg.version}"`);
     expect(srcIndex).toContain(`* @version ${pkg.version}`);
   });
@@ -322,9 +331,9 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     const de = readFileSync(readmeDePath, 'utf-8');
 
     // 5 Columns
-    expect(en).toContain('ellmos FileCommander MCP (51 Tools)');
+    expect(en).toContain('FileCommander MCP (51 Tools)');
 
-    expect(de).toContain('ellmos FileCommander MCP (51 Tools)');
+    expect(de).toContain('FileCommander MCP (51 Tools)');
 
     // 10 Dimensions in EN
     expect(en).toContain('Tool Breadth & Scope');
@@ -537,7 +546,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
   it('verifies NOTICE file contains legal attribution, umbrella governance, and SBOM reference', () => {
     expect(existsSync(noticePath)).toBe(true);
     const notice = readFileSync(noticePath, 'utf-8');
-    expect(notice).toContain('ellmos-filecommander-mcp');
+    expect(notice).toContain('filecommander-mcp');
     expect(notice).toContain('Copyright (c) 2026 Lukas Geiger');
     expect(notice).toContain('open-bricks open-source umbrella');
     expect(notice).toContain('THIRD_PARTY_LICENSES.md');
@@ -684,7 +693,7 @@ describe('Metadata, Registry Manifest and Discoverability Parity', () => {
     const contributing = readFileSync(contributingPath, 'utf-8');
 
     // Language anchors
-    expect(contributing).toContain('# Contributing to ellmos-filecommander-mcp / Mitwirken an ellmos-filecommander-mcp');
+    expect(contributing).toContain('# Contributing to filecommander-mcp / Mitwirken an filecommander-mcp');
     expect(contributing).toContain('[English](#english)');
     expect(contributing).toContain('[Deutsch](#deutsch)');
     expect(contributing).toContain('id="english"');
