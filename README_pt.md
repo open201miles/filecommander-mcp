@@ -643,7 +643,7 @@ Nossa organização parceira **[open-bricks](https://github.com/open-bricks)** e
 | [CodeBox](https://github.com/dev-bricks/CodeBox) | Editor de Código | dev-bricks | Editor de código multilíngue com aprimoramento por LLM |
 | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | Segurança e Auditoria | dev-bricks | Ambiente de execução reforçado e verificador pré-voo para Codex |
 | [automation-master](https://github.com/dev-bricks/automation-master) | Automação de Tarefas | dev-bricks | Executor e agendador de automação em segundo plano de alta confiabilidade |
-| [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray) | Gerenciamento de Processos | dev-bricks | Ferramenta opcional para Windows para verificar processos MCP órfãos. O FileCommander é um candidato configurado quando iniciado pelo ponto de entrada suportado `node_modules/ellmos-filecommander-mcp/dist/index.js`; todas as verificações adicionais de processo e de aplicação continuam valendo. |
+| [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray) | Gerenciamento de Processos | dev-bricks | Ferramenta opcional para Windows para verificar processos MCP órfãos. O FileCommander é um candidato configurado quando iniciado pelo ponto de entrada suportado `node_modules/filecommander-mcp/dist/index.js` / `node_modules/ellmos-filecommander-mcp/dist/index.js`; todas as verificações adicionais de processo e de aplicação continuam valendo. |
 
 ---
 

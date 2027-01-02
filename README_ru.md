@@ -637,7 +637,7 @@ npm install -g filecommander-mcp
 | [CodeBox](https://github.com/dev-bricks/CodeBox) | Редактор кода | dev-bricks | Многоязычный редактор кода с расширением через LLM |
 | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | Безопасность и аудит | dev-bricks | Усиленная среда выполнения и предполётная проверка для Codex |
 | [automation-master](https://github.com/dev-bricks/automation-master) | Автоматизация задач | dev-bricks | Высоконадёжный фоновый запускатель автоматизации и планировщик |
-| [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray) | Управление процессами | dev-bricks | Необязательный инструмент Windows для проверки «осиротевших» процессов MCP. FileCommander является настроенным кандидатом при запуске через поддерживаемую точку входа `node_modules/ellmos-filecommander-mcp/dist/index.js`; все дополнительные проверки процессов и применения по-прежнему действуют. |
+| [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray) | Управление процессами | dev-bricks | Необязательный инструмент Windows для проверки «осиротевших» процессов MCP. FileCommander является настроенным кандидатом при запуске через поддерживаемую точку входа `node_modules/filecommander-mcp/dist/index.js` / `node_modules/ellmos-filecommander-mcp/dist/index.js`; все дополнительные проверки процессов и применения по-прежнему действуют. |
 
 ---
 
