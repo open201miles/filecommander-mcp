@@ -643,7 +643,7 @@ npm install -g filecommander-mcp
 | [CodeBox](https://github.com/dev-bricks/CodeBox) | code editor | dev-bricks | LLM সহায়তাসহ বহু-ভাষার code editor |
 | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | নিরাপত্তা ও audit | dev-bricks | Codex-এর জন্য সুরক্ষিত runtime পরিবেশ ও প্রাথমিক যাচাইকারী |
 | [automation-master](https://github.com/dev-bricks/automation-master) | কাজ স্বয়ংক্রিয়করণ | dev-bricks | উচ্চ-নির্ভরযোগ্যতার background automation runner ও scheduler |
-| [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray) | process ব্যবস্থাপনা | dev-bricks | অনাথ MCP process পরীক্ষা করার ঐচ্ছিক Windows সরঞ্জাম। সমর্থিত `node_modules/ellmos-filecommander-mcp/dist/index.js` entrypoint দিয়ে চালালে FileCommander একটি কনফিগার করা candidate; এরপরও process ও apply-সংক্রান্ত সব অতিরিক্ত যাচাই প্রযোজ্য। |
+| [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray) | process ব্যবস্থাপনা | dev-bricks | অনাথ MCP process পরীক্ষা করার ঐচ্ছিক Windows সরঞ্জাম। সমর্থিত `node_modules/filecommander-mcp/dist/index.js` / `node_modules/ellmos-filecommander-mcp/dist/index.js` entrypoint দিয়ে চালালে FileCommander একটি কনফিগার করা candidate; এরপরও process ও apply-সংক্রান্ত সব অতিরিক্ত যাচাই প্রযোজ্য। |
 
 ---
 

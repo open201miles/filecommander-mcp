@@ -646,7 +646,7 @@ npm install -g filecommander-mcp
 | [CodeBox](https://github.com/dev-bricks/CodeBox) | محرر الشيفرة | dev-bricks | محرر شيفرة متعدد اللغات مع تعزيز بنماذج LLM |
 | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | الأمان والتدقيق | dev-bricks | بيئة تشغيل مُحصّنة ومدقق ما قبل التشغيل لـ Codex |
 | [automation-master](https://github.com/dev-bricks/automation-master) | أتمتة المهام | dev-bricks | مشغّل جدولة أتمتة خلفية عالي الموثوقية |
-| [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray) | إدارة العمليات | dev-bricks | أداة اختيارية لنظام Windows للتحقق من عمليات MCP اليتيمة. يُعد FileCommander مرشحاً مُهيّأً عند تشغيله عبر نقطة الدخول المدعومة `node_modules/ellmos-filecommander-mcp/dist/index.js`؛ وتظل جميع فحوصات العمليات والتطبيق الإضافية سارية. |
+| [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray) | إدارة العمليات | dev-bricks | أداة اختيارية لنظام Windows للتحقق من عمليات MCP اليتيمة. يُعد FileCommander مرشحاً مُهيّأً عند تشغيله عبر نقطة الدخول المدعومة `node_modules/filecommander-mcp/dist/index.js` / `node_modules/ellmos-filecommander-mcp/dist/index.js`؛ وتظل جميع فحوصات العمليات والتطبيق الإضافية سارية. |
 
 ---
 

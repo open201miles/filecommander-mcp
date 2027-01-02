@@ -637,7 +637,7 @@ npm install -g filecommander-mcp
 | [CodeBox](https://github.com/dev-bricks/CodeBox) | 代码编辑器 | dev-bricks | 支持 LLM 增强的多语言代码编辑器 |
 | [safe-start-for-codex](https://github.com/dev-bricks/safe-start-for-codex) | 安全与审计 | dev-bricks | 面向 Codex 的强化运行时环境与飞行前检查器 |
 | [automation-master](https://github.com/dev-bricks/automation-master) | 任务自动化 | dev-bricks | 高可靠性的后台自动化运行器与调度器 |
-| [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray) | 进程管理 | dev-bricks | 用于检查孤立 MCP 进程的可选 Windows 工具。通过受支持的 `node_modules/ellmos-filecommander-mcp/dist/index.js` 入口启动时，FileCommander 是已配置的候选项；所有其他进程与应用检查仍然适用。 |
+| [Zombie Killer Tray](https://github.com/dev-bricks/zombie-killer-tray) | 进程管理 | dev-bricks | 用于检查孤立 MCP 进程的可选 Windows 工具。通过受支持的 `node_modules/filecommander-mcp/dist/index.js` / `node_modules/ellmos-filecommander-mcp/dist/index.js` 入口启动时，FileCommander 是已配置的候选项；所有其他进程与应用检查仍然适用。 |
 
 ---
 
